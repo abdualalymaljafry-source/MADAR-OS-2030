@@ -1,0 +1,100 @@
+[
+  {
+    "repository": "openfoodfacts/smooth-app",
+    "ref": "635a982372d5a17578e95336c276e55a46049adf",
+    "default_branch": "develop",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "declared": "Apache-2.0"
+    },
+    "readme_blob_sha": "fd9aeedab38a8d3be19ee9e64418906afa6cc5c4",
+    "disposition": "reference_only_flutter",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "openfoodfacts/openfoodfacts-kotlin",
+    "ref": "db846e40c304648a854f3f848542d608a5195165",
+    "default_branch": "main",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "declared": "Apache-2.0"
+    },
+    "readme_blob_sha": "1102b988a00625cb00ea59b6062e2cf36db9cc18",
+    "disposition": "candidate_kotlin_adapter",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "zxing/zxing",
+    "ref": "9ffe6068c4d625d43d137f3dbac864336a472a02",
+    "default_branch": "master",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "blob_sha": "510991edab065c65cbbad6a78355f230542348dc",
+      "declared": "Apache-2.0"
+    },
+    "readme_blob_sha": "dadba1fc036791f4855ad8f9cac64f07ddd24124",
+    "disposition": "core_library_only_legacy_app_incompatible",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+    "ref": "56f371fa88c37a2b5388dc623ef6374852a9de75",
+    "default_branch": "main",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "status": "not_found",
+      "decision": "hold_redistribution"
+    },
+    "readme_blob_sha": "8d4ca8dcf5edbe7446cfe075b399c70e3492a724",
+    "disposition": "hold_data_license_and_claim_verification",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+    "ref": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638",
+    "default_branch": "main",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "status": "not_found",
+      "decision": "hold_redistribution"
+    },
+    "readme_blob_sha": "b97590c687d9b82bbbdff9364bbc5dc3fefe52a1",
+    "disposition": "hold_data_license_and_claim_verification",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "tesseract-ocr/tesseract",
+    "ref": "a924623e6fde8a75bbbec4c642c9eea509b231e1",
+    "default_branch": "main",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "declared": "Apache-2.0"
+    },
+    "readme_blob_sha": "c9520b260d23e941a91ad3f023bd81c634f8fd8e",
+    "disposition": "optional_ocr_candidate",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  },
+  {
+    "repository": "openfoodfacts/openbeautyfacts",
+    "ref": "89fcee881b0fd205dc17e3e58b34228a1f0a6238",
+    "default_branch": "develop",
+    "archived": false,
+    "license_file": {
+      "path": "LICENSE",
+      "status": "not_found",
+      "decision": "hold_redistribution"
+    },
+    "readme_blob_sha": "1d422d1c49550bb46de179f12d3823207305da2b",
+    "disposition": "meta_project_data_api_only",
+    "verification": "GitHub commit and selected file metadata only; no full checkout or build"
+  }
+]
