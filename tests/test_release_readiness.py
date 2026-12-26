@@ -97,9 +97,16 @@ class ExportGateTests(unittest.TestCase):
             (tools / "aapt2").write_text("#!/bin/sh\ncat <<'REPORT'\n" + f"package: name='{package}' versionCode='3' versionName='0.3.0-dev'\n{minimum}\ntargetSdkVersion:'{target}'\nREPORT\n")
             for path in tools.iterdir():
                 path.chmod(0o755)
-            result = subprocess.run(["bash", "scripts/circleci_verify_apk.sh"], cwd=base, env={**os.environ, "ANDROID_SDK_ROOT": str(base / "sdk")}, capture_output=True)
+            # CircleCI sources BASH_ENV for every noninteractive bash, overriding
+            # the fixture SDK with the real SDK if inherited. Isolate the mock.
+            env = {**os.environ, "ANDROID_SDK_ROOT": str(base / "sdk")}
+            env.pop("BASH_ENV", None)
+            env.pop("ENV", None)
+            result = subprocess.run(["bash", "scripts/circleci_verify_apk.sh"], cwd=base, env=env, capture_output=True)
             exported = (base / "verified-artifacts/MADAR-OS-2030-v0.3-debug.apk").exists()
             self.assertEqual(result.returncode == 0, exported, result.stdout.decode() + result.stderr.decode())
+            if minimum in ("minSdkVersion:'26'", "sdkVersion:'26'") and package == "com.madar.os" and target == "36" and signature:
+                self.assertTrue(exported, result.stdout.decode() + result.stderr.decode())
             return exported
 
     def test_aapt2_modern_min_sdk(self):
