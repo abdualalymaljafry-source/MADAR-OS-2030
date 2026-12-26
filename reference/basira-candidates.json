@@ -1,0 +1,37 @@
+[
+  {
+    "repository": "openfoodfacts/smooth-app",
+    "branch": "develop",
+    "sha": "635a982372d5a17578e95336c276e55a46049adf"
+  },
+  {
+    "repository": "openfoodfacts/openfoodfacts-kotlin",
+    "branch": "main",
+    "sha": "db846e40c304648a854f3f848542d608a5195165"
+  },
+  {
+    "repository": "zxing/zxing",
+    "branch": "master",
+    "sha": "9ffe6068c4d625d43d137f3dbac864336a472a02"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+    "branch": "main",
+    "sha": "56f371fa88c37a2b5388dc623ef6374852a9de75"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+    "branch": "main",
+    "sha": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638"
+  },
+  {
+    "repository": "tesseract-ocr/tesseract",
+    "branch": "main",
+    "sha": "a924623e6fde8a75bbbec4c642c9eea509b231e1"
+  },
+  {
+    "repository": "openfoodfacts/openbeautyfacts",
+    "branch": "develop",
+    "sha": "89fcee881b0fd205dc17e3e58b34228a1f0a6238"
+  }
+]
