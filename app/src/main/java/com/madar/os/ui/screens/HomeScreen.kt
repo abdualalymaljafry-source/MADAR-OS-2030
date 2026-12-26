@@ -15,6 +15,7 @@ data class Section(val id: String, val title: String, val subtitle: String)
 
 val sections = listOf(
     Section("amanah", "أمانة", "الإدارة المالية"),
+    Section("amanah-tx", "المعاملات", "الدخل والمصروفات"),
     Section("nahda", "نهضة", "الإنتاجية والمشاريع"),
     Section("lisan", "لسان الأمة", "الترجمة واللغات"),
     Section("iktifa", "اكتفاء", "المخزون المنزلي"),

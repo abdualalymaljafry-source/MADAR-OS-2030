@@ -1,6 +1,7 @@
 package com.madar.os.data
 
 import kotlinx.coroutines.flow.Flow
+import androidx.room.withTransaction
 
 class AmanahRepository(private val db: AppDatabase) {
     fun wallets(): Flow<List<Wallet>> = db.walletDao().all()
@@ -94,6 +95,10 @@ class BasiraRepository(private val db: AppDatabase) {
     fun products(): Flow<List<Product>> = db.productDao().all()
     fun scans(): Flow<List<ScanHistory>> = db.scanHistoryDao().all()
     suspend fun byBarcode(code: String): Product? = db.productDao().byBarcode(code)
-    suspend fun upsert(p: Product) = db.productDao().upsert(p)
+    suspend fun upsert(p: Product): Long = db.withTransaction {
+        require(com.madar.core.Domain.validGtin(p.barcode))
+        val existing = db.productDao().byBarcode(p.barcode)
+        db.productDao().upsert(p.copy(id=existing?.id ?: 0L))
+    }
     suspend fun logScan(s: ScanHistory) = db.scanHistoryDao().insert(s)
 }

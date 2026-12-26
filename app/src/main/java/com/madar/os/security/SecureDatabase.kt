@@ -12,11 +12,12 @@ object SecureDatabase {
     }
 
     fun <T : RoomDatabase> build(context: Context, klass: Class<T>, name: String): T {
+        require(name == "madar-room.db") { "Room must never open the legacy LocalStore database" }
         val passphrase = DatabaseKeyManager.getOrCreateKey(context)
         val factory = SupportFactory(passphrase, null, false)
         return Room.databaseBuilder(context.applicationContext, klass, name)
             .openHelperFactory(factory)
-            .fallbackToDestructiveMigrationOnDowngrade()
+            // No destructive fallback: explicit migrations only.
             .build()
     }
 }

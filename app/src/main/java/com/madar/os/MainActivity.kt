@@ -45,6 +45,8 @@ import com.google.zxing.common.HybridBinarizer
 import com.madar.core.Domain
 import com.madar.core.BackupCrypto
 import com.madar.core.StarterCatalog
+import com.madar.os.catalog.CardCatalogLoader
+import com.madar.os.ui.screens.TranslationPanel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -140,6 +142,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
     var ready by remember {mutableStateOf(false)}
     var notice by remember {mutableStateOf("")}
     var scanValue by remember {mutableStateOf("")}
+    var financeFilter by rememberSaveable { mutableStateOf("all") }
     var productCode by rememberSaveable {mutableStateOf("")}
     var productConsent by remember {mutableStateOf<String?>(null)}
     var productBusy by remember {mutableStateOf(false)}
@@ -170,7 +173,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
     LaunchedEffect(Unit){refresh()}
     LaunchedEffect(starterRetry) {
         starterLoading=true; starterError=false
-        try {starter=withContext(Dispatchers.IO){StarterCatalog.read(context.assets.open(StarterCatalog.ASSET))}}
+        try {starter=CardCatalogLoader.load(context)}
         catch(e:CancellationException){throw e}
         catch(_:Exception){starterError=true}
         finally{starterLoading=false}
@@ -276,7 +279,12 @@ private fun MadarApp(context:Context,store:LocalStore) {
                             if(section!=null&&query.isBlank()) item(key="offline-tools-"+section.name) {SectionOfflineTools(section,ar)}
                             if(section==Section.MADRASA&&query.isBlank()) item(key="math-drill") {MathDrill(ar)}
                             if(section==Section.LISAN&&query.isBlank()) item {
-                                Text(tr(ar,"قاموس عبارات جاهز بالعربية والإنجليزية. ابحث عن عبارة في شريط البحث؛ ليس محرك ترجمة آلية للنصوص الحرة.","Offline Arabic–English phrasebook. Search for a phrase above; this is not a free-text machine translator."))
+                                TranslationPanel(arabic=ar, enabled=ready&&!busy) { sourceText, translatedText, from, to ->
+                                    val row = IntegrationRecords.translation(sourceText,translatedText,from,to)
+                                    withContext(Dispatchers.IO){store.save(row)}
+                                    entries=withContext(Dispatchers.IO){store.all()}
+                                }
+                                Text(tr(ar,"قاموس العبارات المرفق يعمل دون تنزيل؛ ابحث في المكتبة.","The bundled phrasebook works without downloads; search the library."))
                             }
                             if(section==Section.AMANAH) item {
                                 val balances=Domain.balances(entries)
@@ -285,13 +293,33 @@ private fun MadarApp(context:Context,store:LocalStore) {
                                         Text(tr(ar,"الأرصدة حسب العملة","Balances by currency"),fontWeight=FontWeight.Bold)
                                         if(balances.isEmpty())Text(tr(ar,"لا توجد حركات مسجلة","No transactions recorded"))
                                         balances.forEach{(currency,total)->Text("$currency  ${total.toPlainString()}",fontSize=21.sp)}
+                                        Text(tr(ar,"المعاملات","Transactions"),fontWeight=FontWeight.Bold)
+                                        Row(horizontalArrangement=Arrangement.spacedBy(6.dp)){
+                                            FilterChip(financeFilter=="all",{financeFilter="all"},{Text(tr(ar,"الكل","All"))})
+                                            FilterChip(financeFilter=="income",{financeFilter="income"},{Text(tr(ar,"دخل","Income"))})
+                                            FilterChip(financeFilter=="expense",{financeFilter="expense"},{Text(tr(ar,"مصروف","Expense"))})
+                                        }
                                     }
                                 }
                             }
                             if(section==Section.BASIRA)item {
                                 Text(tr(ar,"سجلات بصيرة خاصة بالجهاز. البحث الخارجي منفصل وبموافقتك؛ حالة المقاطعة والسلامة الصحية غير معروفة دون دليل ومراجعة.","Basira private records stay on device. External lookup is separate and opt-in; boycott and health suitability remain unknown without verified evidence."))
                                 OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
-                                ProductLookupPanel(ar,productCode,{productCode=it.take(14);productResult=null},productBusy,productResult){
+                                ProductLookupPanel(ar,productCode,{productCode=it.take(14);productResult=null},productBusy,productResult,
+                                    canSave=ready&&!busy,
+                                    onSave={ p ->
+                                        work {
+                                            val row = IntegrationRecords.product(p)
+                                            val added = withContext(Dispatchers.IO){
+                                                synchronized(store) {
+                                                    if(IntegrationRecords.hasProduct(store.all(),row.value)) false
+                                                    else {store.save(row);true}
+                                                }
+                                            }
+                                            if(!added) snack.showSnackbar(tr(ar,"المنتج موجود في سجلاتك؛ لم نستبدله.","Product already saved; no record replaced."))
+                                            else snack.showSnackbar(tr(ar,"حُفظ المنتج محليًا","Product saved locally"))
+                                        }
+                                    }){
                                     try {productConsent=ProductLookup.normalize(productCode)}
                                     catch(_:IllegalArgumentException){scope.launch{snack.showSnackbar(tr(ar,"أدخل باركود GTIN صحيحًا.","Enter a valid GTIN barcode."))}}
                                 }
@@ -302,7 +330,9 @@ private fun MadarApp(context:Context,store:LocalStore) {
                             }
                             if(query.isNotBlank()&&visibleStarter.isEmpty()&&!starterLoading&&!starterError)item{Text(tr(ar,"لا توجد نتائج مطابقة في المكتبة.","No matching library content."))}
                             if(ready)item{Text(tr(ar,"سجلاتي الخاصة","My private records"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
-                            val visible=if(ready)visibleEntries else emptyList()
+                            val visible=if(!ready) emptyList() else if(section==Section.AMANAH) {
+                                IntegrationRecords.finance(visibleEntries,financeFilter)
+                            } else visibleEntries
                             if(ready&&visible.isEmpty()&&!busy)item{Text(tr(ar,if(query.isBlank())"لم تُنشئ سجلات شخصية بعد. أضف سجلًا من زر + داخل القسم." else "لا توجد سجلات شخصية مطابقة.",if(query.isBlank())"No private records yet. Use + within a section to create one." else "No matching private records."))}
                             items(visible,key={it.id}){entry ->
                                 RecordCard(entry,ar,enabled=!busy,onEdit={editing=entry;creating=true;scanValue=""},onDelete={deleting=entry},onToggle={
@@ -315,7 +345,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
             }
             productConsent?.let { code ->
                 AlertDialog(onDismissRequest={productConsent=null},title={Text(tr(ar,"بحث عبر Open Food Facts؟","Search Open Food Facts online?"))},
-                    text={Text(tr(ar,"سيُرسل رمز المنتج فقط إلى خدمة خارجية؛ قد ترى عنوان اتصالك بالإنترنت. لا تُرسل صور أو سجلات خاصة ولا تُحفظ النتيجة تلقائيًا.","Only the product code is sent to an external service, which may see your IP address. No photos or private records are sent, and the result is not automatically saved."))},
+                    text={Text(tr(ar,"سيُرسل رمز المنتج فقط إلى خدمة خارجية؛ قد ترى عنوان اتصالك بالإنترنت. لا تُرسل صور أو سجلات خاصة ولا تُحفظ النتيجة إلا بطلبك.","Only the product code is sent to an external service, which may see your IP address. No photos or private records are sent, and the result is saved only at your request."))},
                     confirmButton={TextButton(onClick={
                         productConsent=null;productBusy=true;productResult=null
                         scope.launch {
@@ -386,7 +416,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
         }
     }
 }
-@Composable private fun ProductLookupPanel(ar:Boolean,code:String,onChange:(String)->Unit,busy:Boolean,result:ProductLookup.Result?,onSearch:()->Unit){
+@Composable private fun ProductLookupPanel(ar:Boolean,code:String,onChange:(String)->Unit,busy:Boolean,result:ProductLookup.Result?,canSave:Boolean,onSave:(ProductLookup.Product)->Unit,onSearch:()->Unit){
     ElevatedCard(Modifier.fillMaxWidth()){
         Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
             Text(tr(ar,"البحث عن منتج عبر الإنترنت","Online product lookup"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)
@@ -404,6 +434,9 @@ private fun MadarApp(context:Context,store:LocalStore) {
                     Text(tr(ar,"الباركود: ","Barcode: ")+p.code)
                     Text("Open Food Facts • ODbL / DbCL",style=MaterialTheme.typography.labelMedium)
                     SelectionContainer {Text("https://world.openfoodfacts.org/product/"+p.code,style=MaterialTheme.typography.bodySmall)}
+                    OutlinedButton(enabled=canSave&&!busy,onClick={onSave(p)},modifier=Modifier.fillMaxWidth()){
+                        Text(tr(ar,"حفظ المنتج لهذا الجهاز","Save product on this device"))
+                    }
                 }
                 ProductLookup.Result.NotFound->Text(tr(ar,"لم يُعثر على المنتج في المصدر. حالته غير معروفة.","Product not found in this source. Its status is unknown."))
                 ProductLookup.Result.RateLimited->Text(tr(ar,"الطلب مؤجل بسبب حد الخدمة؛ حاول لاحقًا.","Request limited by the service; try later."))

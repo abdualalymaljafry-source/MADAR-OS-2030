@@ -12,6 +12,7 @@ fun MadarNavHost(navController: NavHostController, database: AppDatabase) {
     NavHost(navController, startDestination = "home") {
         composable("home") { HomeScreen(navController) }
         composable("amanah") { AmanahScreen(AmanahRepository(database)) }
+        composable("amanah-tx") { AmanahTransactionsScreen(AmanahRepository(database)) }
         composable("nahda") { NahdaScreen(NahdaRepository(database)) }
         composable("lisan") { LisanScreen(LisanRepository(database)) }
         composable("iktifa") { IktifaScreen(IktifaRepository(database)) }

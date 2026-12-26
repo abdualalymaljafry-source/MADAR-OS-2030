@@ -21,17 +21,9 @@ class OnnxTranslationEngine(private val context: Context) : TranslationEngine {
     override fun installedPacks(): List<String> =
         modelsDir.listFiles()?.filter { it.isDirectory }?.map { it.name } ?: emptyList()
 
-    override fun isReady(source: String, target: String): Boolean {
-        val dir = File(modelsDir, "$source-$target")
-        return File(dir, "encoder.onnx").exists() &&
-            File(dir, "decoder.onnx").exists() &&
-            File(dir, "vocab.json").exists()
-    }
+    override fun isReady(source: String, target: String): Boolean = false
 
     override suspend fun translate(text: String, source: String, target: String): String {
-        if (!isReady(source, target)) return text
-        // TODO: Load ONNX session + SentencePiece tokenizer for actual translation.
-        // Structure is ready; actual translation requires downloading a model pack.
-        return text
+        throw UnsupportedOperationException("ONNX inference is not implemented; use ML Kit")
     }
 }
