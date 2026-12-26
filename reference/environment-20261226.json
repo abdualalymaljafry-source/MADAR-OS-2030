@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "java_runtime": true,
+    "jdk_compiler": false,
+    "android_sdk": false,
+    "android_platform": false,
+    "build_tools": false,
+    "gradle_available": true,
+    "adb_available": false,
+    "git": true,
+    "git_lfs": true
+  },
+  "platforms": [],
+  "build_tools": [],
+  "missing": [
+    "jdk_compiler",
+    "android_sdk",
+    "android_platform",
+    "build_tools",
+    "adb_available"
+  ],
+  "android_tooling_present": false,
+  "caution": "Presence only; versions, project wrapper, dependency resolution, build and device tests remain unverified."
+}
