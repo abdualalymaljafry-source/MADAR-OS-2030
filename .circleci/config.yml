@@ -1,0 +1,68 @@
+version: 2.1
+
+# All workflows default to OFF. Explicit pipeline parameters are required.
+parameters:
+  verify_source:
+    type: boolean
+    default: false
+  build_apk:
+    type: boolean
+    default: false
+
+executors:
+  android:
+    docker:
+      - image: cimg/android:2026.12
+    resource_class: medium
+    working_directory: ~/madar
+
+commands:
+  prepare_android:
+    steps:
+      - checkout
+      - run:
+          name: Prepare JDK 21 and Android SDK 36
+          command: bash scripts/circleci_prepare_android.sh
+      - run:
+          name: Confirm project tools
+          command: |
+            java -version
+            ./gradlew --version
+
+jobs:
+  verify:
+    executor: android
+    steps:
+      - prepare_android
+      - run:
+          name: Host tests and source compilation (no APK)
+          command: |
+            sh scripts/test_core.sh
+            ./gradlew --no-daemon :app:compileDebugKotlin :app:compileDebugJavaWithJavac :app:compileReleaseKotlin :app:compileReleaseJavaWithJavac
+
+  build_debug:
+    executor: android
+    steps:
+      - prepare_android
+      - run:
+          name: Run host regression tests
+          command: sh scripts/test_core.sh
+      - run:
+          name: Build test-only debug APK
+          command: ./gradlew --no-daemon :app:assembleDebug
+      - run:
+          name: Verify APK, size and package identity
+          command: bash scripts/circleci_verify_apk.sh
+      - store_artifacts:
+          path: verified-artifacts
+          destination: MADAR-Android-debug
+
+workflows:
+  verify_source_only:
+    when: << pipeline.parameters.verify_source >>
+    jobs:
+      - verify
+  build_debug_on_request:
+    when: << pipeline.parameters.build_apk >>
+    jobs:
+      - build_debug
