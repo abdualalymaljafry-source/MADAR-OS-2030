@@ -1,0 +1,20 @@
+{
+  "unit": "decimal bytes (1 MB = 1000000 bytes)",
+  "universal_apk_hard_limit_bytes": 100000000,
+  "engineering_target_bytes": 80000000,
+  "reserve_bytes": 20000000,
+  "category_targets_bytes": {
+    "runtime_compose_navigation": 20000000,
+    "eight_sections_both_languages": 16000000,
+    "basira_barcode_and_local_camera": 9000000,
+    "local_storage_security_pdf": 11000000,
+    "design_icons_fonts_animations": 8000000,
+    "small_verified_starter_data": 8000000,
+    "other_manifest_resources_native_overhead": 8000000
+  },
+  "max_uncompressed_apk_bytes": 400000000,
+  "package_id": "com.madar.os",
+  "supported_native_abis_if_present": ["arm64-v8a", "armeabi-v7a"],
+  "optional_data_extensions": [".zim", ".onnx", ".tflite", ".traineddata", ".sqlite", ".db", ".safetensors"],
+  "notes": "One universal APK with both Arabic and English and all eight sections plus Basira; no optional models, bulk databases, or content packs bundled. The limit is a gate on actual APK bytes, not installed size or a measurement. ABI support is a proposed release scope; test before commitment."
+}

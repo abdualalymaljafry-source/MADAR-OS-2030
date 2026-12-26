@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "java_runtime": true,
+    "jdk_compiler": true,
+    "android_sdk": true,
+    "android_platform": true,
+    "build_tools": true,
+    "gradle_available": true,
+    "adb_available": true,
+    "git": true,
+    "git_lfs": true
+  },
+  "platforms": [
+    "android-36"
+  ],
+  "build_tools": [
+    "36.0.0"
+  ],
+  "missing": [],
+  "android_tooling_present": true,
+  "caution": "Presence only; versions, project wrapper, dependency resolution, build and device tests remain unverified."
+}

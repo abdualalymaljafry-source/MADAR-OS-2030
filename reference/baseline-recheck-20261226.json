@@ -1,0 +1,150 @@
+[
+  {
+    "repository": "moneymanagerex/android-money-manager-ex",
+    "expected_sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "actual_sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "tracked_files": 1970,
+    "status": "verified"
+  },
+  {
+    "repository": "oppia/oppia-android",
+    "expected_sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "actual_sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "tracked_files": 3222,
+    "status": "verified"
+  },
+  {
+    "repository": "kiwix/kiwix-android",
+    "expected_sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "actual_sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "tracked_files": 1324,
+    "status": "verified"
+  },
+  {
+    "repository": "getodk/collect",
+    "expected_sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "actual_sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "tracked_files": 2602,
+    "status": "verified"
+  },
+  {
+    "repository": "frappe/erpnext",
+    "expected_sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "actual_sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "tracked_files": 6163,
+    "status": "verified"
+  },
+  {
+    "repository": "decidim/decidim",
+    "expected_sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "actual_sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "tracked_files": 11872,
+    "status": "verified"
+  },
+  {
+    "repository": "learningequality/kolibri",
+    "expected_sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "lfs_objects": 145,
+    "actual_sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "tracked_files": 6474,
+    "status": "verified"
+  },
+  {
+    "repository": "android/nowinandroid",
+    "expected_sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "actual_sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "tracked_files": 715,
+    "status": "verified"
+  },
+  {
+    "repository": "argosopentech/argos-translate",
+    "expected_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "actual_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "tracked_files": 88,
+    "status": "verified"
+  },
+  {
+    "repository": "discourse/discourse",
+    "expected_sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "actual_sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "tracked_files": 29463,
+    "status": "verified"
+  },
+  {
+    "repository": "civicrm/civicrm-core",
+    "expected_sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "actual_sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "tracked_files": 8174,
+    "status": "verified"
+  },
+  {
+    "repository": "civicrm/org.civicrm.volunteer",
+    "expected_sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "actual_sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "tracked_files": 147,
+    "status": "verified"
+  },
+  {
+    "repository": "openfoodfacts/smooth-app",
+    "expected_sha": "635a982372d5a17578e95336c276e55a46049adf",
+    "actual_sha": "635a982372d5a17578e95336c276e55a46049adf",
+    "tracked_files": 2288,
+    "status": "verified"
+  },
+  {
+    "repository": "openfoodfacts/openfoodfacts-kotlin",
+    "expected_sha": "db846e40c304648a854f3f848542d608a5195165",
+    "actual_sha": "db846e40c304648a854f3f848542d608a5195165",
+    "tracked_files": 103,
+    "status": "verified"
+  },
+  {
+    "repository": "zxing/zxing",
+    "expected_sha": "9ffe6068c4d625d43d137f3dbac864336a472a02",
+    "actual_sha": "9ffe6068c4d625d43d137f3dbac864336a472a02",
+    "tracked_files": 3828,
+    "status": "verified"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+    "expected_sha": "56f371fa88c37a2b5388dc623ef6374852a9de75",
+    "actual_sha": "56f371fa88c37a2b5388dc623ef6374852a9de75",
+    "tracked_files": 1003,
+    "status": "verified"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+    "expected_sha": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638",
+    "actual_sha": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638",
+    "tracked_files": 21,
+    "status": "verified"
+  },
+  {
+    "repository": "tesseract-ocr/tesseract",
+    "expected_sha": "a924623e6fde8a75bbbec4c642c9eea509b231e1",
+    "submodules": [
+      {
+        "path": "test",
+        "repository": "tesseract-ocr/test",
+        "actual_sha": "232ff181c66516116ec0e84c4963f70de15050fd",
+        "status": "verified"
+      },
+      {
+        "path": "unittest/third_party/googletest",
+        "repository": "google/googletest",
+        "actual_sha": "7d76a231b0e29caf86e68d1df858308cd53b2a66",
+        "status": "verified"
+      }
+    ],
+    "actual_sha": "a924623e6fde8a75bbbec4c642c9eea509b231e1",
+    "tracked_files": 794,
+    "status": "verified"
+  },
+  {
+    "repository": "openfoodfacts/openbeautyfacts",
+    "expected_sha": "89fcee881b0fd205dc17e3e58b34228a1f0a6238",
+    "actual_sha": "89fcee881b0fd205dc17e3e58b34228a1f0a6238",
+    "tracked_files": 28,
+    "status": "verified"
+  }
+]

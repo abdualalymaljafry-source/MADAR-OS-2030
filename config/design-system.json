@@ -1,0 +1,29 @@
+{
+  "name": "MADAR Royal Future",
+  "default_locale": "ar",
+  "supported_locales": ["ar", "en"],
+  "direction": {"ar": "RTL", "en": "LTR"},
+  "themes": {
+    "dark": {"surface": "#0B1120", "card": "#172333", "text": "#F6E9D4", "muted_text": "#B9C6D5", "accent": "#D9B56D", "on_accent": "#0B1120", "success": "#77D9B5", "warning": "#F5C66E", "error": "#FFABAB"},
+    "light": {"surface": "#FAF8F3", "card": "#FFFFFF", "text": "#142030", "muted_text": "#45566C", "accent": "#826022", "on_accent": "#FFFFFF", "success": "#13664E", "warning": "#795000", "error": "#AB2222"}
+  },
+  "contrast_text_minimum": 4.5,
+  "minimum_touch_target_dp": 48,
+  "type_scale_sp": {"caption": 12, "body": 16, "title": 20, "headline": 28},
+  "font": "Noto Sans Arabic; subset only after verifying Arabic shaping and Latin glyph coverage",
+  "motion_ms": {"press": 100, "transition": 220, "section_enter": 260, "maximum_nonessential": 350},
+  "reduced_motion": "disable decorative motion and animated backgrounds; respect system animator duration scale",
+  "sections": [
+    {"id":"amanah","ar":"أمانة","icon":"wallet"},
+    {"id":"nahda","ar":"نهضة","icon":"trending-up"},
+    {"id":"lisan","ar":"لسان الأمة","icon":"languages"},
+    {"id":"iktifa","ar":"اكتفاء","icon":"sprout"},
+    {"id":"madrasa","ar":"مدرسة","icon":"graduation-cap"},
+    {"id":"aql","ar":"عقل الأمة","icon":"brain"},
+    {"id":"waqf","ar":"وقف المستقبل","icon":"heart-handshake"},
+    {"id":"sadaqa","ar":"صدقة مهارة","icon":"users"},
+    {"id":"basira","ar":"بصيرة","icon":"scan-barcode"}
+  ],
+  "navigation_icons": ["house","compass","user-round","bell","search","settings","arrow-left","chevron-left","check","x","info","wifi-off","download","shield-check","lock","camera","file-text","book-open","circle-exclamation-point","refresh-cw","trash","calendar","moon","sun","orbit"],
+  "implementation": "Material 3 and Compose; select only reviewed reusable components, no complete example app or unreviewed animation assets; icon labels and RTL semantics required."
+}

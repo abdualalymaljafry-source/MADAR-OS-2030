@@ -1,0 +1,446 @@
+[
+  {
+    "repository": "moneymanagerex/android-money-manager-ex",
+    "sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "root_license_notice_files": {
+      "License": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+    },
+    "dependency_manifest_sha256": {
+      "MMEX_Icon_Font/build.gradle": "a75fa8721b466ba8010d5abbd02ac0fdce317feb308326d1bb1291768cb63aea",
+      "app/build.gradle": "81113f9f0b73215d5a64220a315b00eef4931a537b94c08f23b36f90051ca91f",
+      "build.gradle": "af4c5b4ff317a71239c4596bff680014df133d48d71d324123c2a1d3be1441df",
+      "docs/Gemfile": "aa0ad13821986f498ed792e7db6c64a9744059d06dc72caf75ec113ebb722f63",
+      "gradle/libs.versions.toml": "555a5dd6c65bb27ddfcad50fd188b5736d4741fd05e6fec1874adf93aa30b099",
+      "gradle/wrapper/gradle-wrapper.properties": "8c1d71120704e6db8345d2596592ae6b3b2f1c3ec6768f6f5473251102157502",
+      "money/build.gradle": "7ef817b8ecf54289fc06599140e899a8a8856ecdac73540d1c78b7b0db62b9ea",
+      "scripts/package.json": "0571e3fc63eac7941fb4e9454973797580e8cfcd667d0334ff79b91ae87be0ff",
+      "settings.gradle": "306b340c662827997630b6a101681f8efafc48349fec46c1868a2b1ce91c882d"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "oppia/oppia-android",
+    "sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "root_license_notice_files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "NOTICE": "17726d628b2304b8c12ba28261c566a90693d07e1649fa2e389f8695be459a3a"
+    },
+    "dependency_manifest_sha256": {
+      "WORKSPACE": "326f8b8ad5de2a64f7cf3528f20a8791343802fbd25dcf121bb4dec5e74c1a3c"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "kiwix/kiwix-android",
+    "sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "root_license_notice_files": {
+      "COPYING": "fc82ca8b6fdb18d4e3e85cfd8ab58d1bcd3f1b29abe782895abd91d64763f8e7"
+    },
+    "dependency_manifest_sha256": {
+      "app/build.gradle.kts": "6f236f121da0d71150cb5dfac56871f387062e91782d3d56c2fd0cc572701498",
+      "benchmark/build.gradle.kts": "4e2bdce54492b58a02a761fe971c02862250faf7fe8b1caa7c1cd53084483370",
+      "branded/build.gradle.kts": "f81b40bb52671bbb4b92fb2dee87cf72de92908d0dc5f0b7ee342d6a10c06c9a",
+      "build.gradle.kts": "aaa8ceb226fd43e0ffb60550d370532f418701f53ce981d97c382594b1484681",
+      "buildSrc/build.gradle.kts": "94136c2d1640b8a89ccb60f48770dc83dbc67bf8246d6471729e9a7508a9868e",
+      "buildSrc/settings.gradle.kts": "cb8698c1e249993a1d0647ba3844f1c8e52a4c07f7746caa6677e930750538f4",
+      "core/build.gradle.kts": "b061a557a7de4b59e2e1d3c48818556b7e55644914782ab8419c171e64a86c97",
+      "gradle/wrapper/gradle-wrapper.properties": "167684dd5d3408df3a4c62192d50c29f89bb2544cda2c783cfa9713d8a8fd80a",
+      "install_time_asset/build.gradle": "247a5c4610855f0686cebd59d91eb59bcef01dda62b0cb07efd878c011f0b0ed",
+      "playstoremodule/build.gradle.kts": "ae689e093a1d1f3b3a2cf1c90a2a23f2bd1dd12b0e8b2164c3e02b883167be8d",
+      "settings.gradle.kts": "f8b728e0076ca2584b4083253244a8609fe5ae964ed3b10caf0bac69377d2119",
+      "standalonemodule/build.gradle.kts": "8a23f3f8cf851f9492afbef622d3749a48c3bf4eb29d2124b49539293ac081b9"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "getodk/collect",
+    "sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "root_license_notice_files": {
+      "LICENSE.md": "d1ee81266b96305cdec883e60fad804aa1d04b4698dccb5942ca51816b10df57"
+    },
+    "dependency_manifest_sha256": {
+      "analytics/build.gradle.kts": "95d2040742eb82656431287be9ebbc6e8c9ca295da2a14a6d64875ab85c7349d",
+      "androidshared/build.gradle.kts": "1fb1724efd3da31cc326da595883544d220f43ef3c9ac06a04eb9ea2a72fabb0",
+      "androidtest/build.gradle.kts": "7ac6cccdd082cfb48c9748fb39e2f5bc1df173b6062ef809f61a36000d5d18cb",
+      "async/build.gradle.kts": "81bb2a86277382d334bca893d8651eb1993fc001e4ae4ca83cc125f1cd0181a2",
+      "audio-clips/build.gradle.kts": "551b795880cf4482f90f53c73f6f6725c57f49ea661d87ed7b7784c2c7df7843",
+      "audio-recorder/build.gradle.kts": "2745533b45724048682d6b6d5da495f09d7775dd2173227ee8470719f8e60705",
+      "benchmarking/setup.py": "3fdfbb8b30eea63032ec3cf2e8bb7abd407186038bb564a57c4d504233889eb3",
+      "build.gradle.kts": "1fbe24c2601b028e1697cdefa4792b7dc394509dd87e8db542ba56f03e3f11e8",
+      "collect_app/build.gradle": "466af9410634860510e47c6271a74037fd96e949b56925a590b5003d3ab712b1",
+      "crash-handler/build.gradle.kts": "71cdb23eed87df6da8e4b00d1e7ce7dee56a57fa10193e5182aa0e0794c0d4e7",
+      "db/build.gradle.kts": "ff706169e4c28780ab7b52aa62fdd1f2a0e96b248a84a5c1cc09e12fdf5c68c9",
+      "draw/build.gradle.kts": "db9e5407567f1cf51856fecad07a8888246da3645a7d8becd28a62737d9a1071",
+      "entities/build.gradle.kts": "180bbdc84863ec600ce7d974fe7b5113d7c57eea59321386a92835f70aa65828",
+      "errors/build.gradle.kts": "94dcb456fd5832c387ab699d6122c6178130e4532320b614339dcc502ea643bd",
+      "external-app/build.gradle.kts": "70735bffec8e69f85285b9daf8bbe344463ce7aba72a498414545c5165cd7dfd",
+      "forms-test/build.gradle.kts": "6b2614da7ea1697ef99286ff59f62cc4e0bed6ae2b7ae1db9993f01b04d839ac",
+      "forms/build.gradle.kts": "04e4f3431a6c7109d344cf882bf45f4bc2850d0d9fc449718a0fdf1fe5d0cd0c",
+      "fragments-test/build.gradle.kts": "99f5ad7ee9822005600453ccd963e820083a73ae60a3ceabad210af1cf8443da",
+      "geo/build.gradle.kts": "40a46c4e2d24d66247d1c0c153424c6ea206f7dfe9d8a60253e34c6e8cae9eda",
+      "google-maps/build.gradle.kts": "89432f292dd425effc79f86fb227493cf9bb0e4a78014d7f60372d972deeddbb",
+      "gradle/libs.versions.toml": "50cc9d0069120872fd7cf85f924e51a2ef12a4087baa45bd7ab1fd33d0cf31d8",
+      "gradle/wrapper/gradle-wrapper.properties": "e0d27453fe160994494367df980512caf19cd4668848d79f349ee169b66a877b",
+      "icons/build.gradle.kts": "3035a5efb145c1b2dfa3f7ceda38be46ffc79aafbdd93f231ecaf557b1301f32",
+      "image-loader/build.gradle.kts": "804665d99a7630601771e69bd0a3ead26c91a4783c74cd62660364b35c6fd32a",
+      "lists/build.gradle.kts": "5b0937dac1b0d7a7967646de6313e0b22728ff9a150d5e599776a2ca545d6521",
+      "location/build.gradle.kts": "ac344c3478f3d8ab293e1d26aa5f096569b48b350fa6083630e852cacd8eaea0",
+      "maplibre/build.gradle.kts": "2c424be7de44a47818f695fa7b450311ba9988fd01a89553ce53a090918c9bf8",
+      "maps/build.gradle.kts": "c4653b638c84b1c6f9e3de8a5ae929b4adef7768905e81adc6f444defb74857f",
+      "material/build.gradle.kts": "aa853bac23d2cd49c97b3f0a0d29687588d2b447f42f6df4697ad22ec1555a99",
+      "metadata/build.gradle.kts": "fca7a41ae35a850fc5a5a9ae0a2767bf6b2720a47fd785c4366c39da9f93cdaa",
+      "mobile-device-management/build.gradle.kts": "30f484f85261f48af7056d022a520828bf74ca0f3abfa97e20ef0e93fb2a515d",
+      "nbistubs/build.gradle.kts": "cc766c3885d182b8fb9ea19ce44c109cb9a8cf1ef27fc9a7b8534f63f139bee9",
+      "open-rosa/build.gradle.kts": "301bc8038532137db808ecc87eeed5b5985a89ff55fdc7840ba15a3a58b664dd",
+      "permissions/build.gradle.kts": "d775e361c967fdeadd65a0ac07c52ec4c803caba41e99706ae248cbf808928c1",
+      "printer/build.gradle.kts": "af1a6f2bcf3b5bb7cdb69dde6984364a67fec883a8d9557ee8719f16f4e4eb07",
+      "projects/build.gradle.kts": "ba14f178407dafc799ca01afceb2ff9df0bbf967f7ff3e5ee8180c3b002b3349",
+      "qr-code/build.gradle.kts": "73ae613c83ef7a7b5b67644cbdb0ef8c8895e0b924781af28843149f63fa9a2a",
+      "selfie-camera/build.gradle.kts": "63b7d5bc64cc3dc9a094a4c2e086846478c94fee88067645b64f787e8066ef55",
+      "service-test/build.gradle.kts": "82200a0224ec925b5207fa938b868c5ae2f8a5b4db45ca5e00d072d2c2df134b",
+      "settings.gradle": "7fa9c19ac597150cd2a5f546f9c1f54dcb0696e063cafc633ec0b8a48d6aae84",
+      "settings/build.gradle.kts": "dc63f1731c8b39cfca5eaaa4598c7e7b6ea8ef9e2a3f52b8f2c3369da8641f17",
+      "shadows/build.gradle.kts": "304bf669e3677ac967af76a25579e12d96411e9e2483a2a92a04439367ac974d",
+      "shared/build.gradle.kts": "5b0bc2ef5cec372cb8dc2bfabf0ec2d04912ec3cbf022b75c3eae029d89f0c7e",
+      "strings/build.gradle.kts": "d013f9fd17bc09cea35ff50a0b4b30ee8b727d258e186825f15ac4c16562982f",
+      "test-forms/build.gradle.kts": "dafc8e2246b516e20c45b24ad923d86b2f7c6b775f0135d3f107dce4d3d269dd",
+      "test-shared/build.gradle.kts": "35d55b627586ecf7117e5e5e69c7629595839588d111802ea8720e347586502a",
+      "timedgrid/build.gradle.kts": "c7d237148a5f32958c011f64303f265a69c25199f9f7e566a3321f54de7d7cde",
+      "upgrade/build.gradle.kts": "18adcb27b92d7115c8f245c1044b3a07165f8bfef4ce97e45793ab4a843d3883",
+      "web-page/build.gradle.kts": "5a2c909b7a1c9d8b026f241f90cdb7e31f6a24f735319035b844dcc656d109fd"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "frappe/erpnext",
+    "sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "root_license_notice_files": {
+      "license.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "dependency_manifest_sha256": {
+      "banking/package.json": "853ae468b34241a50dd813c269457a199a2eb0bb1e340a11dcc6a6f7095c729d",
+      "banking/yarn.lock": "4c91333c6ec57ede7d712405e589d2ec7f728e31dc9ffa0d42db929c4b7a4e9c",
+      "islands/package.json": "f5e6659a0580f1165147e6226606f68fc7d5da6870ed8d74f50c931619dda527",
+      "islands/yarn.lock": "2d8f40d75e604745648720a3ac1f7034b550cab342a9cae0646562a52a6bfdfa",
+      "package.json": "991af04e43526783fc732b37b45461610623efaa69ed57d0830dda6b3e718c70",
+      "pyproject.toml": "cdb463d32cdc5ed89826aea00ed67de024a231ce71bfe752857863230e5b87c8",
+      "yarn.lock": "8c491da2857511b8eeb806c7922907c9b9d589c8313fe06f72d79ad11e7ad442"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "decidim/decidim",
+    "sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "root_license_notice_files": {
+      "LICENSE-AGPLv3.txt": "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    },
+    "dependency_manifest_sha256": {
+      "Gemfile": "5bea0e4bf60a8d93ef10edbb3499d281377f3d2db43159a07d6b2d319e20ad21",
+      "Gemfile.lock": "f77e9b308970bbeccce47396f826dc52bbee18b1b2bf4823bcbf8d18e07e7917",
+      "decidim-generators/Gemfile": "b0df4ca594ec5b00fdd4b59653223149eb954295875c48813fa307d0b1457b01",
+      "decidim-generators/Gemfile.lock": "93a4900e6fffeccf28b95eb24de92f2179dc37223d2efe9c2719daa16e1be1ec",
+      "package-lock.json": "6d3e05ba97bb8adc8b9d339e1ef3400843f1bc585cf38606c5f0557c3b343602",
+      "package.json": "a2df8359d6028b9cf7928699e3b4048b7dde1837ef0d49b0c1142b2e4539de66",
+      "packages/browserslist-config/package.json": "f5ccd11291df21a6f2d27f708ce4358dcd7988fcd4565e54fb6171c4acea1ab3",
+      "packages/core/package.json": "ee6d818587674c10c72bf3f57c1488f6bdcc3ead2dc4a73e34f0183518e56a60",
+      "packages/dev/package.json": "092237af8a4adf497bec17d01123b141c119d2d169f70cfd78cbb10b2b447ec5",
+      "packages/eslint-config/package.json": "74ced9aa77803d55f09d7afa59af7c30e8d867cae13b90fbc66a13fca2869e1f",
+      "packages/prettier-config/package.json": "51eb8ac8904ce79103aec289ae84b9eabe07f57015285ec6cdd1b875d9b1cdf5",
+      "packages/stylelint-config/package.json": "a182fc07021bdcca071ad7597ed4f72cb194772554e76b3d9f40422211191600",
+      "packages/webpacker/package.json": "311202370dcb580e67cb6c52f8cdd23654fd068f361c1d5476221facced26160"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "learningequality/kolibri",
+    "sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "root_license_notice_files": {
+      "LICENSE": "3c056b34a4762a9a33aad668c5f26ed628186e4435143c00e044c5ebd726c57e"
+    },
+    "dependency_manifest_sha256": {
+      "integration_testing/viewer_sandbox/package.json": "5308a9618698ccdcb8755bb14740cf7d5f14a9807e424e89559b6cb4a1100828",
+      "kolibri/core/package.json": "dc800a0350a8b35116a0bfb202776ae2983001b1f0d1cf21c989b8ce70bf5f7e",
+      "package.json": "50943fbfeee9e591d7fce8c7bd1f3d9549d20361f353f3149ba0763662fc9718",
+      "packages/browserslist-config-kolibri/package.json": "d7ec72a59be3e86f365a4fd03cac4b721acc0148102628ab75ebb1bd900b84e4",
+      "packages/eslint-plugin-kolibri/package.json": "3f0c80d150f5faf48dafb3b7b706904a2939031befaa756e9e95a0bca6338005",
+      "packages/kolibri-app/package.json": "56101dac7e5211704854afd6c6d72205cbeb342a0f28bf80abbeeae98be88f02",
+      "packages/kolibri-build/package.json": "3c07462261d926ca81e7e5d2b955a1c8b0e5741a78897b03e30a26f0fda93cb9",
+      "packages/kolibri-common/package.json": "31d8d9f77450166d0021bfe624a5062b7687ca560926d60b49db074afb149f56",
+      "packages/kolibri-css-variables/package.json": "34025fa3bd04eeddb7458972cb560164dd55e7140d3d8feb5a702172557b4b44",
+      "packages/kolibri-format/package.json": "94e2bf8b9d4bac5c9a40a246d3396576ff14bcf4dfcc01f3b82665471e543869",
+      "packages/kolibri-glob/package.json": "c3e5c02f74721b2f2dd6846a7f5fbb2d111b93a0850173a5522f55f51a9f0308",
+      "packages/kolibri-i18n/package.json": "87c5b3d1abbf860f41bdc36ebdca97c45ae781a1d7c2f530ee386a63261eefe4",
+      "packages/kolibri-jest-config/package.json": "329b7f2da41ee4e594025ff73515ddbef4bce19427b944ca1cf03b51d257c973",
+      "packages/kolibri-logging/package.json": "df6fc7e060c2ce1b0f76519a5bab0d7c5c29afb411ecda1004ac6852460c42ef",
+      "packages/kolibri-module/package.json": "7757416a23803bd2a4a79838b383f3733f6cb3c9f359eb18404ff4c436b16455",
+      "packages/kolibri-plugin-data/package.json": "2d9521df613f97806946f4bdd89625219dfcb28459301bb7873ce39cdb959557",
+      "packages/kolibri-sandbox/package.json": "4f56d2a680da467a8b4cffae77b6b5d06adf3ab6be0edeb8f409d0c4b395fcc6",
+      "packages/kolibri-viewer/package.json": "82093203be9b344223f34bf2aeb1545c1aeff4ed7bf1238389baed8da3978ecf",
+      "packages/kolibri-zip/package.json": "c4f98c9700478058a1ab689a680c074428483ef365abc5296bd484f79c40bfbb",
+      "packages/kolibri/package.json": "fb6f2ea50c13af60fe9b2a556111aae6664cc6f9a9e5085cba2e19cb447227fe",
+      "platforms/android/build.gradle": "b6bda60be2cd2e8581d9b9625ec4a42f02ca8a9b7a2b4ba60b7f361b849e304a",
+      "platforms/android/pyproject.toml": "71074d4a4a72e0669cb721fde4470177539f87dc33143668344dcb24b9983b4f",
+      "platforms/android/requirements.txt": "fbcedf9b663c9c2728c8312541fa8bc8723df3d18a1f7a0fa100774ba625a35a",
+      "platforms/android/settings.gradle": "55cfeb291609d5532947a9cca2c2ac386123b06b0b551a931c38799b17f3b1f8",
+      "platforms/debian-server/pyproject.toml": "dc0f124e911545555c03673042432c4d74da5567c1fb10e2e9828ef50a0f004d",
+      "platforms/debian/pyproject.toml": "c235487ac82a0567fae6ec585f227450ce55f7569bdf56e2e200985773191c34",
+      "platforms/desktop-app/pyproject.toml": "485767e7a0e78156a7f10f0fc62766941ffca96479c79ac15ebeaeb57c803bcf",
+      "pnpm-lock.yaml": "e851bfdae42c6a3b2e02402ffeae409a0a598a5cf6279543779e31dffeec7d3f",
+      "pyproject.toml": "a27500bbbd3eba400eb7f65d3a2eb00e40219a9c97ad9beb72ef181b11b12f19",
+      "python_packages/kolibri-context-translation-plugin/package.json": "4dc1b279551da7398838a62a23470897ea5a4e6bafb29773f34147b7a2a28061",
+      "python_packages/kolibri-context-translation-plugin/pyproject.toml": "df5d3609d95eb63afcda105e1efdc22d60730ecb19f93ea91926895edb79b194",
+      "python_packages/kolibri-demo-server-plugin/package.json": "0ded505c264236f6a20c006ed8a85500bcddde7891ca91e01f8ef0ea9fda6d5f",
+      "python_packages/kolibri-demo-server-plugin/pyproject.toml": "61f4a1610e1c30b569dafac7c1ca9b1cbd261815fec5d05620fdf7e285aa56b9",
+      "python_packages/kolibri-oidc-client-plugin/pyproject.toml": "f35076431289c021f5ffef9f10adcbfca4e78724ffc5fc90534db336c761a80f",
+      "python_packages/kolibri-oidc-provider-plugin/pyproject.toml": "769ba2430e8412cae8d0da9701a24da428a139c44ab3aa2e72961d0c2c78cef3",
+      "python_packages/kolibri-opensearch-plugin/pyproject.toml": "cb268122c8922930c6acd0579bbd4de6bf5cf21a485a9046474ac0ec53d890d1",
+      "python_packages/kolibri-sentry-plugin/package.json": "163c0e6be54cb2e4ecf4a7861a242b2d36a77271affb688a8ce218fc4c3cf99f",
+      "python_packages/kolibri-sentry-plugin/pyproject.toml": "5a1d5a60fdf111c072c67ada1e5bb95d07370e9ae9fe61f3e0e8a9b65848e557",
+      "python_packages/kolibri-sync-extras-plugin/pyproject.toml": "a3f6caf7f2244fe5215de13008a3baf7d619352f70a6b348f0be44e5dbf12d50",
+      "requirements.txt": "e112b0a9d3f2c5a65cec1c41cdadcc165c7aa4e3f07f54722be78be4803fdbcd",
+      "setup.py": "4763b52841b553d96546ecab783847aed8608fb69639a2f7471d511c578790b9"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "android/nowinandroid",
+    "sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "root_license_notice_files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "dependency_manifest_sha256": {
+      "app-nia-catalog/build.gradle.kts": "c08dc8ba543d5cdd08353b661eeafaecc10364acf6b76e6aa703369fe46f56d2",
+      "app/build.gradle.kts": "14617f3dc2016c3c0f283e55d3b070350acab7a62c581d231d219af2ee5745e9",
+      "benchmarks/build.gradle.kts": "d7cf82b9871bc13325d7f09c6034c98e596ddfe3c3f56bd23b89938dc8747fd1",
+      "build-logic/convention/build.gradle.kts": "73e40b8e07a2e5a9b6344602bb1d620594bc69caf076a94e789c4dbfefdc32f3",
+      "build-logic/settings.gradle.kts": "991c918bc8eda255059054c17f1bc402051753ddbfef2636802b70863af11be7",
+      "build.gradle.kts": "6506127cc13f998f0e7fefcab2629f19262132ff5e8b61fb2c1c9e62429c1730",
+      "core/analytics/build.gradle.kts": "d8479f028616bda040d4752ce9278829ab9a133be32c43afd41ab651f244636f",
+      "core/common/build.gradle.kts": "556582dc0c00f86ecca560e4d95f1430f30b8a42eb094dddbe5360cee0f09ee5",
+      "core/data-test/build.gradle.kts": "42227c715ac8404bb65f6251b448c106eb146ce3fc00fbe9f251007f2760092b",
+      "core/data/build.gradle.kts": "e5853cc485e4358dcd396c221a8c7dd7a12c9dcb724b59f0516ca8b6fbb0c76f",
+      "core/database/build.gradle.kts": "3d6f35a91709cf7769c8cb7513543cd9e023d3115dfcda31dc5256a0fa789e05",
+      "core/datastore-proto/build.gradle.kts": "9341c6774bb0beee7b36c931c73b525f445b5d23398d445119b866b6d0a95bdb",
+      "core/datastore-test/build.gradle.kts": "202766707ba63bb79ef3db526c578d796d91f48eaf0eb56b1a809d18c27a95ac",
+      "core/datastore/build.gradle.kts": "b14a09ba4670203f3676c0a07fbd439780315d8532abbbb323e82097db70bf4f",
+      "core/designsystem/build.gradle.kts": "8773c511dc02286ffdb6314f9c1cfabf345c8cb36572c9449ac55f36537a96da",
+      "core/domain/build.gradle.kts": "f7e66582957ee7c210e11b95139d1e011b9a6799584cee9eb68b4005f6621e42",
+      "core/model/build.gradle.kts": "319375dffe4e5a3c9def8eb02cd70ace6a70404d2dfdc861226d2327873839ba",
+      "core/navigation/build.gradle.kts": "39428b6afa68c2a83e4dfc3a70f9d43716af5c27b3e676be6302adf45b24b9dd",
+      "core/network/build.gradle.kts": "fd6fcc48d4123a3443bf556a60ef48f453da9886270db1ef6b07d4c9e290ef61",
+      "core/notifications/build.gradle.kts": "78539a137d5014097295754c1398538672981cf7292e6ae5e18a8bf5e980ba29",
+      "core/screenshot-testing/build.gradle.kts": "3f83b1cdf36d81423fcaf590508eea4b3997c7ca28028c67cf0a2d88a5aacade",
+      "core/testing/build.gradle.kts": "650a7f5cb33b724879476e7e166c50a40bb527f5f78dc99762a180c5df5e3539",
+      "core/ui/build.gradle.kts": "e7c8cf71f1dad20d4d769b73cc48c8e4e852ebaa7aa2cf2c3008963c36bab9e1",
+      "gradle/libs.versions.toml": "19fa5f0e821034290b0607c611b9776ae2fadfc6aa0af33057d1fa661f411ef5",
+      "gradle/wrapper/gradle-wrapper.properties": "d0bebe8133babb74ab29a31ee6616c56ef8985fc801e1fd16c61b5ed2189e907",
+      "lint/build.gradle.kts": "20315c96a0eaed248fc0fdcb0be171c1b27ba4f00c8cd9654fa8c98ef2fcc5c1",
+      "settings.gradle.kts": "4a6a375ab6ae98e9f794183a3f89f29017acd030f98b9c141e51ebc06754b1a7",
+      "sync/sync-test/build.gradle.kts": "1f7ac9a3b00f4dc8e6efb2fa3d5f05b60e7cd4cb59ff3b8006001dde7eb2bf35",
+      "sync/work/build.gradle.kts": "bf934042580ba3dad672cac69214e086908b00841b6b183b3cd7b2f567b886e6",
+      "ui-test-hilt-manifest/build.gradle.kts": "2d2ce806b705e369df268587e08c577598093176f76e6457635f09062fbd2fb2"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "argosopentech/argos-translate",
+    "sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "root_license_notice_files": {
+      "LICENSE": "f90866ab74c1b756cc6f7420aed109f598320c9b660aeadbcec6458d0c1a4e1f"
+    },
+    "dependency_manifest_sha256": {
+      "docs/requirements.txt": "430ff1d4d559a5dbed013f894461e2f426082662895863185d32643a0bdfa5e9",
+      "requirements.txt": "5845b7521332b3a0febe452d2355b0290b0b577a936f269abeeb8269fbe9e89b",
+      "scripts/requirements.txt": "18b001b9849d00d2904c3e133e1863f35b2d63e65fd334c8bdbddf7efd03cf08",
+      "setup.py": "025ad9704707a769a04f3e6701aaf95b08d9b954491a6045c74c5bfaadccea84"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "discourse/discourse",
+    "sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "root_license_notice_files": {
+      "LICENSE.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    "dependency_manifest_sha256": {
+      "Gemfile": "029786e3f72c8ee2bcd7ececc95bf25f9336268c5aff8a6d605a0bcf439e1cba",
+      "Gemfile.lock": "79f5a22e1a8e9168f997eef03c1527d9d7653b7e70e9e51f35fcee8087e3646c",
+      "docs/developer-guides/Gemfile": "93f55036163cd91acd469a573e39d7eb963faf5ff612a5331f543d406abd2735",
+      "docs/developer-guides/Gemfile.lock": "e69031c3e9faeb1e186ac3bbd2c5e058469ec5885d653ba1cd117f78c7e3d017",
+      "docs/developer-guides/package.json": "c3dc63cc379d923aa1ae612171482e7ea4b8b78c3397cc8e355b908a75d0786f",
+      "frontend/asset-processor/package.json": "b534f7d4ce291f7f7b15ac9ae0bfa8e19786df43b41e9b8341a35e73bc01d2b7",
+      "frontend/deprecation-silencer/package.json": "7b2fceff4174cf3a897e2e0846aef4cabd3eeccb515a0d7e5f239273a3f08538",
+      "frontend/discourse-i18n/package.json": "932cbc086a4f1f8ef04d2071b3a847f89cd1434a3a6a21a4df5430912eb12d11",
+      "frontend/discourse-markdown-it/package.json": "d9faf08b48112e9d8b3a92489f8981dd772edb57f4528a895b63a22d508a207c",
+      "frontend/discourse-types/package.json": "b08d2c6d1565c51fcadd841e05ab1418eba88dcdfaf0fde552254780ff0dde16",
+      "frontend/discourse/package.json": "39a8c60dda48003f2eca5aac5178ba9f4b141ea08445eba377e0758aa2409019",
+      "frontend/playwright-runner/package.json": "26c0d047ac67077f09fffef02be00ef9fce32bacf6b00b1de456a2419f215371",
+      "frontend/pretty-text-processor/package.json": "623ae05f5886a7a80fb78cd2f480e293e9c73a0bbdd54649c7b91643e5cfa1d3",
+      "package.json": "a05359d8532f162a5b17b848bc5352170e73503768229ac7ce9261efba5106b3",
+      "plugins/automation/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/blog/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/boards/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/chat/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/checklist/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-adplugin/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-affiliate/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-ai/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-apple-auth/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-assign/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-cakeday/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-captcha/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-chat-integration/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-data-explorer/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-details/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-events/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-gamification/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-github/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-graphviz/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-lazy-videos/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-local-dates/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-login-with-amazon/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-lti/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-math/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-microsoft-auth/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-narrative-bot/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-oauth2-basic/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-openid-connect/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-patreon/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-policy/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-post-voting/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-presence/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-reactions/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-rewind/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-rss-polling/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-solved/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-subscriptions/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-templates/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-topic-voting/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-user-notes/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/discourse-workflows/package.json": "10bb569ecf11cdc4511503165f590c11704566bab25ad9a2ec31dd07148d6196",
+      "plugins/discourse-zendesk-plugin/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/documentation/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/footnote/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/live/package.json": "87574ac352c86aabf87eee70ac77cc4315a707a7d392ce5d33b2dd30886b85f5",
+      "plugins/poll/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/spoiler-alert/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "plugins/styleguide/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "pnpm-lock.yaml": "da02b8d64ec7e89f68804a3038e9e03fbb23b233d4734840529717fd73992f16",
+      "themes/concord/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f",
+      "themes/horizon/package.json": "b6a87b973c24fcedf27b07c79cb4c990a32abcbc93a861978aee381d0adfcc2f"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "civicrm/civicrm-core",
+    "sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "root_license_notice_files": {
+      "LICENSE": "f581f4525818588b8cced39a5028d311d5403fc9bdaf50f5dbd681eca45ecd84"
+    },
+    "dependency_manifest_sha256": {
+      "composer.json": "97ca35fb4356f3d652ac9c8a6479f6509e868cbf7a3caa204a2b821c123caccd",
+      "composer.lock": "24d3c8994b388593d6b38217859bfeb38be74041285bef973509832e7114a3de",
+      "ext/riverlea/composer.json": "f2c81c4a0850e39a38b916eaddfb18dd80ff0c9f348f7b826a07e684560faa16"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "civicrm/org.civicrm.volunteer",
+    "sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "root_license_notice_files": {},
+    "dependency_manifest_sha256": {},
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "openfoodfacts/smooth-app",
+    "sha": "635a982372d5a17578e95336c276e55a46049adf",
+    "root_license_notice_files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "dependency_manifest_sha256": {
+      "packages/smooth_app/pubspec.lock": "dac32ffd5283c83dfa5fba8eec4b669c18e0a65552cda788fedd02bd35f4d828",
+      "packages/smooth_app/pubspec.yaml": "e71a15510e7b9902e4a6e2218eccc2f2ff430be236cefbf7c4b152049ba819aa"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "openfoodfacts/openfoodfacts-kotlin",
+    "sha": "db846e40c304648a854f3f848542d608a5195165",
+    "root_license_notice_files": {
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "dependency_manifest_sha256": {
+      "build-system/build.gradle.kts": "677fec94c4b3777513d7b22daa505afa641c0d3d0aef772f58bbbb4608ad6cb7",
+      "build-system/gradle/libs.versions.toml": "d6c8f26d3059b6dece3b8b763d1eb6fef5a27b5526c9071af167c117ca68394b",
+      "build-system/settings.gradle.kts": "879356400fcc53debc9d65d8e3e751a9c4095d82ebfa7ffad9fff1c1a0fee021",
+      "openfoodfacts-composite/build.gradle.kts": "5aadad30d02fd46e821185fcfb0dc8f599e9d6997d49049aacd431725d70cc1a",
+      "openfoodfacts-composite/settings.gradle.kts": "16a999ba7fc7f9378f3c0876a65646d68c66a58912634b93763d0de751ecd37f",
+      "openfoodfacts-kotlin-dev-app/android/build.gradle.kts": "4636f74df2ab32f19adc4256eb3550a324a3956186b6dd4b7223703e46a90341",
+      "openfoodfacts-kotlin-dev-app/build.gradle.kts": "e34b0bf11cc0f560fa591fbbcde74143f892c3cf52317b747dc58ff55d4c5310",
+      "openfoodfacts-kotlin-dev-app/desktop/build.gradle.kts": "ca2cdceb86be4f8444f3a2d4681d89e6272f1945e20ac78e401d5e2bbe67e2c0",
+      "openfoodfacts-kotlin-dev-app/settings.gradle.kts": "07238e841923a77f56b38c1870f5640561532cb9ab5c8c0d61dd515444be5cc2",
+      "openfoodfacts-kotlin-dev-app/shared/build.gradle.kts": "d2fdc913f048b2531e7656e15e24711c4f5b54bc8fe139e59ad78d3ce8533067",
+      "openfoodfacts-kotlin/build.gradle.kts": "dcec2c36b0edf368849ea86d22d9532fe57d0d4afb21d6e026e46bcab285ca25",
+      "openfoodfacts-kotlin/settings.gradle.kts": "703eadae6da5d6c9ba6b19fd630b495ca0765b4219a1c5d1f6427fc3e93cbd3e"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "zxing/zxing",
+    "sha": "9ffe6068c4d625d43d137f3dbac864336a472a02",
+    "root_license_notice_files": {
+      "LICENSE": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f",
+      "NOTICE": "4db4b60aace29ec6c5c4f13ca9cac1930d3c0c54bcc67dceead0c10771120e66"
+    },
+    "dependency_manifest_sha256": {
+      "android-core/pom.xml": "0fb8d7a9a5e44944f426016dab217d9e07bd86b218ff16f969a24aaadc7786f9",
+      "android-integration/pom.xml": "3ac9c19a927df1ad7ae51d35040415fe28702277c632ef9ac95e7020eb3e4a6d",
+      "android/pom.xml": "0035be7d5d70f66e8be26cacecb91cd97dd74719a0f612c6e18fde1eb7bc6874",
+      "core/pom.xml": "f2b4ebf8f9de6fa2cc26517c8a5eed3125f357781b4c33b6b3bde2494cda5e6d",
+      "javase/pom.xml": "adb8a722c404be36b8e835217b18c20f672d8b52886a00a96d262269cb81a6a1",
+      "pom.xml": "9669a5d6a6e4bf925e2ca97af902a8850a4eb2f22d65a0cd78efcf9994f7637d",
+      "zxing.appspot.com/pom.xml": "3eae0d22e04f18df63438b25037374acf885d22c58cb51e4a2d85153a79c577b",
+      "zxingorg/pom.xml": "9c5d7400ae258ee5919f16b01f16eeeb427f6cb4a1962da8a8368588a95b1301"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+    "sha": "56f371fa88c37a2b5388dc623ef6374852a9de75",
+    "root_license_notice_files": {},
+    "dependency_manifest_sha256": {
+      "requirements.txt": "b0c50da42719f20e1f6f7414f7cd005c0ccf4c95ac6f7d8953778fc4d1c02d9c"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+    "sha": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638",
+    "root_license_notice_files": {},
+    "dependency_manifest_sha256": {
+      "package-lock.json": "b8460ba16c6c03e601f7a9a1824b0591f3817e13fe7770b77c94650b7f68c0bb",
+      "package.json": "ae046b2514c6e507daefe5841052f596aa64b4feb1b87aac0fb9780144561287"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "tesseract-ocr/tesseract",
+    "sha": "a924623e6fde8a75bbbec4c642c9eea509b231e1",
+    "root_license_notice_files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "dependency_manifest_sha256": {
+      "CMakeLists.txt": "71f1e1036793fae90fe5a4844243b760d669a9cce0b4e73d0d03678fcd5b9c5b",
+      "src/training/CMakeLists.txt": "831cff3a6a96b33ad2632d8aef51cb4401a35ea230d42df07817483ff518b0a3",
+      "unittest/CMakeLists.txt": "c3ad3fbc8e04dae72aeffdbd87c2b8d53daced8fa9bd3a4c49dbdad1b2f3c26d"
+    },
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  },
+  {
+    "repository": "openfoodfacts/openbeautyfacts",
+    "sha": "89fcee881b0fd205dc17e3e58b34228a1f0a6238",
+    "root_license_notice_files": {},
+    "dependency_manifest_sha256": {},
+    "scope": "tracked files <=3 path components; not resolved dependencies"
+  }
+]

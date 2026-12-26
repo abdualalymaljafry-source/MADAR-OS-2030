@@ -1,0 +1,109 @@
+[
+  {
+    "repository": "moneymanagerex/android-money-manager-ex",
+    "branch": "master",
+    "sha": "f6541444726586f0773c4c7bd670901b31e77508"
+  },
+  {
+    "repository": "oppia/oppia-android",
+    "branch": "develop",
+    "sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e"
+  },
+  {
+    "repository": "kiwix/kiwix-android",
+    "branch": "main",
+    "sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb"
+  },
+  {
+    "repository": "getodk/collect",
+    "branch": "master",
+    "sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b"
+  },
+  {
+    "repository": "frappe/erpnext",
+    "branch": "develop",
+    "sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748"
+  },
+  {
+    "repository": "decidim/decidim",
+    "branch": "develop",
+    "sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af"
+  },
+  {
+    "repository": "learningequality/kolibri",
+    "branch": "develop",
+    "sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7"
+  },
+  {
+    "repository": "android/nowinandroid",
+    "branch": "main",
+    "sha": "2982e63cb691ad49cd009aab43dc206fee6699c2"
+  },
+  {
+    "repository": "argosopentech/argos-translate",
+    "branch": "master",
+    "sha": "5d65831325b9a7971431e532d2e8c98e0c577090"
+  },
+  {
+    "repository": "discourse/discourse",
+    "branch": "main",
+    "sha": "0251c030af58829c98771eb4434427f2b7f71fde"
+  },
+  {
+    "repository": "civicrm/civicrm-core",
+    "branch": "master",
+    "sha": "59ce5022274c9dfd11638fc455d772707274259e"
+  },
+  {
+    "repository": "civicrm/org.civicrm.volunteer",
+    "branch": "master",
+    "sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a"
+  },
+  {
+    "repository": "openfoodfacts/smooth-app",
+    "branch": "develop",
+    "sha": "635a982372d5a17578e95336c276e55a46049adf"
+  },
+  {
+    "repository": "openfoodfacts/openfoodfacts-kotlin",
+    "branch": "main",
+    "sha": "db846e40c304648a854f3f848542d608a5195165"
+  },
+  {
+    "repository": "zxing/zxing",
+    "branch": "master",
+    "sha": "9ffe6068c4d625d43d137f3dbac864336a472a02"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+    "branch": "main",
+    "sha": "56f371fa88c37a2b5388dc623ef6374852a9de75"
+  },
+  {
+    "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+    "branch": "main",
+    "sha": "3a8e18bc7d6e5d109169a9a2d37203ea99d2c638"
+  },
+  {
+    "repository": "tesseract-ocr/tesseract",
+    "branch": "main",
+    "sha": "a924623e6fde8a75bbbec4c642c9eea509b231e1",
+    "submodules": [
+      {
+        "path": "test",
+        "repository": "tesseract-ocr/test",
+        "sha": "232ff181c66516116ec0e84c4963f70de15050fd"
+      },
+      {
+        "path": "unittest/third_party/googletest",
+        "repository": "google/googletest",
+        "sha": "7d76a231b0e29caf86e68d1df858308cd53b2a66"
+      }
+    ]
+  },
+  {
+    "repository": "openfoodfacts/openbeautyfacts",
+    "branch": "develop",
+    "sha": "89fcee881b0fd205dc17e3e58b34228a1f0a6238"
+  }
+]

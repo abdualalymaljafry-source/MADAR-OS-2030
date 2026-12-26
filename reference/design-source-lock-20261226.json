@@ -1,0 +1,262 @@
+{
+  "scope": "reference selection and local artifact integrity only, not app integration or runtime QA",
+  "sources": [
+    {
+      "repository": "android/compose-samples",
+      "checkout_folder": "compose-samples",
+      "tag": "v2026.12.00",
+      "commit": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "license_sha256": "0a3428546fa34277a64d60b372f74f880a1aa9a30b6c96ac76d30740b6ad9326",
+      "git_fsck": "passed",
+      "tracked_clean": true
+    },
+    {
+      "repository": "airbnb/lottie-android",
+      "checkout_folder": "lottie-android",
+      "tag": "v6.7.1",
+      "commit": "c8addcb776f6cd940abaf55ae6b471e55b626eb9",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "license_sha256": "c5accbbd8546e94c34aed24afe689a617627d18eed5a6c48277e48db57c23851",
+      "git_fsck": "passed",
+      "tracked_clean": true
+    },
+    {
+      "repository": "lucide-icons/lucide",
+      "checkout_folder": "lucide",
+      "tag": "1.96.0",
+      "commit": "92e9f3192b35c5ef10375626234e68bf29afde52",
+      "license": "ISC and retained Feather MIT notices",
+      "license_path": "LICENSE",
+      "license_sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "git_fsck": "passed",
+      "tracked_clean": true
+    },
+    {
+      "repository": "notofonts/arabic",
+      "checkout_folder": "arabic",
+      "tag": "NotoSansArabic-v2.012",
+      "commit": "6c8320740db19efbb3127c3697b0ee5d0fa62319",
+      "license": "OFL-1.1",
+      "license_path": "OFL.txt",
+      "license_sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+      "git_fsck": "passed",
+      "tracked_clean": true
+    }
+  ],
+  "compose_sample_compatibility": {
+    "sample": "Jetsnack",
+    "compileSdk": 37,
+    "compileSdkMinor": 2,
+    "minSdk": 24,
+    "targetSdk": 36,
+    "kotlin": "2.5.0",
+    "decision": "reference reusable components only, choose stable compatible dependencies separately; installed SDK36 not sufficient to compile exact sample"
+  },
+  "icons": [
+    {
+      "path": "icons/house.svg",
+      "sha256": "28216c479005731ef5e382e7d8627eda2b129b019eb1f3d9de9f5915576d448e",
+      "bytes": 383
+    },
+    {
+      "path": "icons/compass.svg",
+      "sha256": "c5a4d147bf48424f48b514712dd61c1b07cb689612a7baef87c88870092c1659",
+      "bytes": 351
+    },
+    {
+      "path": "icons/user-round.svg",
+      "sha256": "84870f26f3faf8da45da84174517519e81b9e8f00319c78954fcbb74f50038a1",
+      "bytes": 279
+    },
+    {
+      "path": "icons/bell.svg",
+      "sha256": "394889e9631fe3a9a63be9a479a95b451b708e432d895978d21d9130b5ee5dbe",
+      "bytes": 393
+    },
+    {
+      "path": "icons/search.svg",
+      "sha256": "283d371c2e433817bb9c0c8310caa6c77fa4177c0f4f1168d9c83b97af7389dc",
+      "bytes": 275
+    },
+    {
+      "path": "icons/settings.svg",
+      "sha256": "0ae27fd0f81999229e3127ac96c5b32edfea448e291d509e76212b917551d66b",
+      "bytes": 586
+    },
+    {
+      "path": "icons/arrow-left.svg",
+      "sha256": "c5f4b88076108eb1a0d95336e1aa7e7bb1419a3a92af96f6247d88cd3456f933",
+      "bytes": 262
+    },
+    {
+      "path": "icons/chevron-left.svg",
+      "sha256": "83b0681aa38bf55e9d52a1e4b4cced624abe1fe7678ecafda133a574f1161d93",
+      "bytes": 238
+    },
+    {
+      "path": "icons/check.svg",
+      "sha256": "7f33acc9a77a61659531044525fc008edebe215bf4dcf1c789c8674ad3277db0",
+      "bytes": 239
+    },
+    {
+      "path": "icons/x.svg",
+      "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117",
+      "bytes": 260
+    },
+    {
+      "path": "icons/info.svg",
+      "sha256": "bc977a64eb96f3e9c1041ffd09a3fceb70e3e65c02b571f76064062ed31f3cb9",
+      "bytes": 294
+    },
+    {
+      "path": "icons/wifi-off.svg",
+      "sha256": "318b290106e55c3505933f434d3663524206c7a44165a89508774fba4fdbaadd",
+      "bytes": 494
+    },
+    {
+      "path": "icons/download.svg",
+      "sha256": "3daeee13ded5a3afa2198b1bb4e2262d163922f97d96ac6ff9953e8ed4fe039d",
+      "bytes": 318
+    },
+    {
+      "path": "icons/shield-check.svg",
+      "sha256": "8d4fcdbde5bba4abb1a2f6fe53e37ceb6343a1d5449a9d88f6f97c1971d26c4e",
+      "bytes": 415
+    },
+    {
+      "path": "icons/lock.svg",
+      "sha256": "d2cfe60cac8deaef36442b5c8218c1e61abe18222784b2a370ea090d13fca840",
+      "bytes": 309
+    },
+    {
+      "path": "icons/camera.svg",
+      "sha256": "ebbb3178dd80dfd942770a2237fe7bfc3515c55c7daa9d3666933a656d2790e3",
+      "bytes": 437
+    },
+    {
+      "path": "icons/file-text.svg",
+      "sha256": "52ca55846c202335fb870c8aa23e9345630ec10489303756d62e750f7109605c",
+      "bytes": 444
+    },
+    {
+      "path": "icons/book-open.svg",
+      "sha256": "b9098657785d03b85d2b51edbd373ba63c8326551fc9677014562ec5bb1de2ae",
+      "bytes": 400
+    },
+    {
+      "path": "icons/circle-exclamation-point.svg",
+      "sha256": "ce3e98b7a03b78c0071131df42466e4e1ff5187fccad30e739ec9ce951cf685a",
+      "bytes": 332
+    },
+    {
+      "path": "icons/refresh-cw.svg",
+      "sha256": "2e10dd403c85a24f163d59fc6151aa21147fe9402e1305dfc8979208caee8944",
+      "bytes": 392
+    },
+    {
+      "path": "icons/trash.svg",
+      "sha256": "27299f69ad7c6272be64b1b8e2d48cbd6dcf0ef0d4f92827a1affa945c91700e",
+      "bytes": 389
+    },
+    {
+      "path": "icons/calendar.svg",
+      "sha256": "312ac8e715ac2b71bcc942dec2e8de9c1929085474f08885af35b563f6aa7a0b",
+      "bytes": 329
+    },
+    {
+      "path": "icons/moon.svg",
+      "sha256": "205b959e940d5841f0ce1d09c933153da9d9c94130a54d5cc0c68c2af1d403da",
+      "bytes": 334
+    },
+    {
+      "path": "icons/sun.svg",
+      "sha256": "a3955c8b0425fcc5c9ba12d2bdd77fe53b2cd5dd05e7742a56f342e996fb2ef8",
+      "bytes": 485
+    },
+    {
+      "path": "icons/orbit.svg",
+      "sha256": "e2b8b7d7f82044181860cbc2dab9b7e8d3c4778fbbce9a62f5c4038175f4faf4",
+      "bytes": 418
+    },
+    {
+      "path": "icons/wallet.svg",
+      "sha256": "76c9596f629a2abf9cfabb573452f3113ed7e9502c699aa811e630f156eb7556",
+      "bytes": 387
+    },
+    {
+      "path": "icons/trending-up.svg",
+      "sha256": "c86a4afe20ceccd7a28e829a2cd83dbc40a8af51ffa9547332a9bac9a50a90ae",
+      "bytes": 271
+    },
+    {
+      "path": "icons/languages.svg",
+      "sha256": "ae9048feb2c7b19855da9a8f5414f68125573039777a89b9c253cceed5dc5075",
+      "bytes": 362
+    },
+    {
+      "path": "icons/sprout.svg",
+      "sha256": "cf4cd97166b3239348dfe2a94dad045bf788883c32292b16fd8c953f619a4f7b",
+      "bytes": 397
+    },
+    {
+      "path": "icons/graduation-cap.svg",
+      "sha256": "326b4a1c18429509a697cbc0c49fdfcf9316da34bcf581569c2fc73cc772b86f",
+      "bytes": 412
+    },
+    {
+      "path": "icons/brain.svg",
+      "sha256": "efa248faf981aa5b153a3ce7e0ba6c67ce1f4c125c4bf375bb909135e6f7535a",
+      "bytes": 609
+    },
+    {
+      "path": "icons/heart-handshake.svg",
+      "sha256": "4b891b9c7f394643f540f9ff96fb8054bc6891a6aee427b0227743ec3098a82e",
+      "bytes": 563
+    },
+    {
+      "path": "icons/users.svg",
+      "sha256": "eeed488a1ec95ba730dd69996536fb65061d6ea273afb2429ae47e65eebf401c",
+      "bytes": 383
+    },
+    {
+      "path": "icons/scan-barcode.svg",
+      "sha256": "1d9ed9ea0da73c30d1b02738c774262ec1123cd95274aae28c774b5e83de35e6",
+      "bytes": 437
+    }
+  ],
+  "icon_bytes": 12877,
+  "lottie_artifacts": [
+    {
+      "coordinate": "com.airbnb.android:lottie:6.7.1",
+      "url": "https://repo.maven.apache.org/maven2/com/airbnb/android/lottie/6.7.1/lottie-6.7.1.aar",
+      "bytes": 433503,
+      "sha1_published": "64c26f4a46077dc00acda38b1b2523d17f0be378",
+      "sha256": "4423cb34732018f0ef7262fdf6c4ae0b5aaea0ec05f55c3eef7e90cb100f1da9",
+      "zip_test": "passed"
+    },
+    {
+      "coordinate": "com.airbnb.android:lottie-compose:6.7.1",
+      "url": "https://repo.maven.apache.org/maven2/com/airbnb/android/lottie-compose/6.7.1/lottie-compose-6.7.1.aar",
+      "bytes": 133598,
+      "sha1_published": "13aa9b7e6c77d1ed0d2810e15f493d69164c8b25",
+      "sha256": "81afc4348473741aa61d35495f6a5e08cc9fda9a0fd84a573ed463d10a6f8ac8",
+      "zip_test": "passed"
+    }
+  ],
+  "font_artifact": {
+    "url": "https://github.com/notofonts/arabic/releases/download/NotoSansArabic-v2.012/NotoSansArabic-v2.012.zip",
+    "archive_filename": "NotoSansArabic-v2.012.zip",
+    "archive_sha256_local": "65bceb5106ca17e8e0b4660bacec4d362afd56e0251e71fedf83f76dfe9f4abe",
+    "archive_bytes": 20494293,
+    "published_digest": "not provided by release API",
+    "member": "NotoSansArabic/full/slim-variable-ttf/NotoSansArabic[wght].ttf",
+    "member_sha256": "3dc1d562a82d237c899fb684ff0deafd8e56b09b093e6d23a1651df56d4c0cd1",
+    "member_bytes": 285000,
+    "license_member": "OFL.txt",
+    "license_sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+    "coverage": "tested sample Arabic labels and Latin MADAR/decimal digits; GSUB/GPOS/fvar present; actual shaping/device rendering not tested"
+  }
+}
