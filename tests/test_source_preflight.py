@@ -60,6 +60,17 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(result["status"], "failed")
         self.assertIn("SHA mismatch", result["error"])
 
+    def test_bad_submodule_path(self):
+        rows = self.entries()
+        rows[0]["submodules"] = [{"path": "../escape", "repository": "owner/sub", "sha": "b"*40}]
+        with self.assertRaises(ValueError):
+            preflight.validate_manifest(rows)
+
+    def test_declared_submodule_pin_mismatch_fails(self):
+        declared = [{"path": "sub", "repository": "owner/sub", "sha": "b"*40}]
+        with self.assertRaises(ValueError):
+            preflight.verify_submodules(pathlib.Path("/tmp"), ["160000 "+"c"*40+" 0\tsub"], declared, False)
+
     def test_gitlink_fails_closed(self):
         with patch.object(preflight, "git", side_effect=["a"*40, "", "160000 x 0\tsubmodule"]):
             result = preflight.process(self.entries()[0], pathlib.Path("/tmp"), False)
