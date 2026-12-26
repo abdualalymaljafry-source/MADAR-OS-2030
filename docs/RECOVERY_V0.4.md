@@ -1,4 +1,6 @@
 # MADAR v0.4 recovery — 2026-12-26
+
+> Historical recovery log: the first 53-card milestone was superseded by the second 143-card milestone below. The current audited inventory is [config/content-inventory.json](../config/content-inventory.json); see [PROGRESS.md](../PROGRESS.md) and [TEST_REPORT.md](../TEST_REPORT.md). The inventory does not claim that Android UI, APK, online API, external datasets or models are validated.
 ## Root cause
 The debug APK delivered by CircleCI v0.3 was 10,898,236 bytes, and its archive contained only license files under assets. PROJECT_STATE and IMPLEMENTATION_V0.3 describe a local-record foundation, with real AI, translation, OCR, licensed product/catalog/knowledge data, and pack installation unimplemented. LocalStore.onCreate creates an empty private entries table. This is expected on a fresh install, not evidence of a compression fault. The audited third-party repositories were source candidates, not integrated modules. The older 100 MB artifact was not found; its contents cannot be reconstructed or claimed restored.
 ## Implemented
@@ -29,3 +31,6 @@ The debug APK delivered by CircleCI v0.3 was 10,898,236 bytes, and its archive c
 - Host Java compiler module with -source/-target 17: 309 SectionTools checks passed, 28 prior core checks plus StarterCatalogSmoke passed, 53 Python tests passed. Android Kotlin/Compose compile and emulator UI are NOT executed in this workspace. CI YAML parsed and shell syntax checked.
 - Added optional CircleCI qa_device=false by default, Android machine image android:2026.12.1, API30 x86_64 emulator, no network on emulator during instrumentation, Gradle connectedDebugAndroidTest and test report capture. Added first-launch/math Compose UI test. No APK published; device workflow only when explicitly requested. Machine large may consume more CircleCI credits; no workflow triggered, no billing changes. Android device build, live product API, full knowledge packs, model translation/AI/OCR and approved data licensing remain open release gates.
 - Official CircleCI Android machine/virtualization documentation: https://circleci.com/docs/guides/server/execute/android-machine-image/ and https://circleci.com/developer/machine/image/android.
+
+## v0.5 P0 follow-up (statistics only)
+The 143-card source asset is unchanged. A deterministic inventory is generated from its actual UTF-8 bytes and compiled SectionTools runtime; committed inventory is validated during host QA and content export checks. Historical 53/53 host Python results refer to v0.4; current results are in TEST_REPORT.md. Device and production gates remain blocked. No new content, APK, or Android build was produced in this phase.

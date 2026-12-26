@@ -1,0 +1,104 @@
+{
+  "content": {
+    "bytes": 27896,
+    "cards": 143,
+    "header_bytes": 17,
+    "kinds": {
+      "CHECKLIST": 16,
+      "FLASHCARD": 92,
+      "GUIDE": 35
+    },
+    "section_bytes": {
+      "AMANAH": 1844,
+      "AQL": 6380,
+      "BASIRA": 2031,
+      "IKTIFA": 1622,
+      "LISAN": 10232,
+      "MADRASA": 983,
+      "NAHDA": 1493,
+      "SADAQA": 1622,
+      "WAQF": 1672
+    },
+    "section_kinds": {
+      "AMANAH": {
+        "CHECKLIST": 2,
+        "FLASHCARD": 0,
+        "GUIDE": 3
+      },
+      "AQL": {
+        "CHECKLIST": 1,
+        "FLASHCARD": 0,
+        "GUIDE": 19
+      },
+      "BASIRA": {
+        "CHECKLIST": 1,
+        "FLASHCARD": 0,
+        "GUIDE": 4
+      },
+      "IKTIFA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 2
+      },
+      "LISAN": {
+        "CHECKLIST": 0,
+        "FLASHCARD": 85,
+        "GUIDE": 0
+      },
+      "MADRASA": {
+        "CHECKLIST": 0,
+        "FLASHCARD": 7,
+        "GUIDE": 1
+      },
+      "NAHDA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 2
+      },
+      "SADAQA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 2
+      },
+      "WAQF": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 2
+      }
+    },
+    "sections": {
+      "AMANAH": 5,
+      "AQL": 20,
+      "BASIRA": 5,
+      "IKTIFA": 5,
+      "LISAN": 85,
+      "MADRASA": 8,
+      "NAHDA": 5,
+      "SADAQA": 5,
+      "WAQF": 5
+    },
+    "sha256": "81c5395224143584781fb26a504327b0d78ac50481bb987ba1a2973b49248486"
+  },
+  "runtime": {
+    "distinct_drill_prompts": 144,
+    "drills_by_level": {
+      "1": 48,
+      "2": 48,
+      "3": 48
+    },
+    "drills_total": 144,
+    "tools": 9,
+    "tools_by_section": {
+      "AMANAH": 1,
+      "AQL": 1,
+      "BASIRA": 1,
+      "IKTIFA": 2,
+      "LISAN": 0,
+      "MADRASA": 1,
+      "NAHDA": 1,
+      "SADAQA": 1,
+      "WAQF": 1
+    }
+  },
+  "schema": 1
+}

@@ -8,5 +8,6 @@ trap 'rm -rf "$classes"' EXIT HUP INT TERM
 "$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.CoreSmoke
 "$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.StarterCatalogSmoke
 "$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.SectionToolsSmoke
-python3 scripts/check_starter_content.py
+"$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.SectionToolsInventory > "$classes/runtime-inventory.json"
+python3 scripts/check_starter_content.py --runtime-report "$classes/runtime-inventory.json"
 python3 -m unittest discover -s tests -v

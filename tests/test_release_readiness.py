@@ -87,6 +87,7 @@ class ExportGateTests(unittest.TestCase):
             for filename in ("circleci_verify_apk.sh", "check_release_size.py", "check_starter_content.py", "check_recovery_readiness.py"):
                 shutil.copyfile(ROOT / "scripts" / filename, base / "scripts" / filename)
             shutil.copyfile(ROOT / "config/release-budget.json", base / "config/release-budget.json")
+            shutil.copyfile(ROOT / "config/content-inventory.json", base / "config/content-inventory.json")
             readiness = json.loads((ROOT / "config/recovery-readiness.json").read_text())
             # Synthetic test-only evidence for exercising later export checks.
             for row in readiness["gates"]:
