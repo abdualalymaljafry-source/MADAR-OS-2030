@@ -6,9 +6,9 @@ apk="app/build/outputs/apk/debug/app-debug.apk"
 tools="$ANDROID_SDK_ROOT/build-tools/36.0.0"
 test -s "$apk"
 mkdir -p verified-artifacts
-python3 scripts/check_release_size.py "$apk" > verified-artifacts/size-report.json
-"$tools/apksigner" verify --verbose --print-certs "$apk" > verified-artifacts/signature-report.txt
-"$tools/aapt2" dump badging "$apk" > verified-artifacts/package-report.txt
+python3 scripts/check_release_size.py "$apk" | tee verified-artifacts/size-report.json
+"$tools/apksigner" verify --verbose --print-certs "$apk" | tee verified-artifacts/signature-report.txt
+"$tools/aapt2" dump badging "$apk" | tee verified-artifacts/package-report.txt
 grep -F "package: name='com.madar.os'" verified-artifacts/package-report.txt
 grep -Fx "sdkVersion:'26'" verified-artifacts/package-report.txt
 grep -Fx "targetSdkVersion:'36'" verified-artifacts/package-report.txt
