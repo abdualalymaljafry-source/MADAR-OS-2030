@@ -1,0 +1,296 @@
+{
+  "note": "Latest GitHub releases or numeric tag candidates; not a transitive dependency lock or verified build.",
+  "releases": [
+    {
+      "repository": "moneymanagerex/android-money-manager-ex",
+      "tag": "5.6.3",
+      "sha": "f6541444726586f0773c4c7bd670901b31e77508",
+      "published_at": "2026-12-22T17:01:34Z",
+      "url": "https://github.com/moneymanagerex/android-money-manager-ex/releases/tag/5.6.3",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "oppia/oppia-android",
+      "tag": "v0.20",
+      "sha": "dc51c82b4a0fbc990f87aa476e996c3343c711ca",
+      "published_at": "2026-12-18T15:57:00Z",
+      "url": "https://github.com/oppia/oppia-android/releases/tag/v0.20",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "kiwix/kiwix-android",
+      "tag": "4.1.0",
+      "sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+      "published_at": "2026-12-25T12:33:30Z",
+      "url": "https://github.com/kiwix/kiwix-android/releases/tag/4.1.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "getodk/collect",
+      "tag": "v2026.4.1",
+      "sha": "234a8db3dd971df7fb8e55ce11cca27ce6d123ff",
+      "published_at": "2026-12-04T02:44:00Z",
+      "url": "https://github.com/getodk/collect/releases/tag/v2026.4.1",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "frappe/erpnext",
+      "tag": "v15.129.5",
+      "sha": "208e9fd2b8e773413d5ff00c86dc39283496d8f7",
+      "published_at": "2026-12-24T15:52:36Z",
+      "url": "https://github.com/frappe/erpnext/releases/tag/v15.129.5",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "decidim/decidim",
+      "tag": "v0.32.3",
+      "sha": "3f3c20683d32562dc2c4aa88ec7076f16ceeea77",
+      "published_at": "2026-11-24T09:59:22Z",
+      "url": "https://github.com/decidim/decidim/releases/tag/v0.32.3",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "learningequality/kolibri",
+      "tag": "v0.19.5",
+      "sha": "f7cafd40f5c339b0ffadc36aa8de10ea79a9175b",
+      "published_at": "2026-07-13T19:44:32Z",
+      "url": "https://github.com/learningequality/kolibri/releases/tag/v0.19.5",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "android/nowinandroid",
+      "tag": "0.1.1",
+      "sha": "7f62b725a6e3cb0a607af62d06ea6583b463912b",
+      "published_at": "2023-07-13T11:09:53Z",
+      "url": "https://github.com/android/nowinandroid/releases/tag/0.1.1",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "argosopentech/argos-translate",
+      "tag": "v1.4.0",
+      "sha": "652616dd0b5b0af8bdfdd391628009bef4dfd36b",
+      "published_at": "2021-08-24T13:12:37Z",
+      "url": "https://github.com/argosopentech/argos-translate/releases/tag/v1.4.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "discourse/discourse",
+      "status": "no_verified_latest_release",
+      "error": "Command '['curl', '-fsSL', '--max-time', '25', 'https://api.github.com/repos/discourse/discourse/releases/latest']' returned non-zero exit status 22."
+    },
+    {
+      "repository": "civicrm/civicrm-core",
+      "status": "no_verified_latest_release",
+      "error": "Command '['curl', '-fsSL', '--max-time', '25', 'https://api.github.com/repos/civicrm/civicrm-core/releases/latest']' returned non-zero exit status 22."
+    },
+    {
+      "repository": "civicrm/org.civicrm.volunteer",
+      "tag": "v2.4.6",
+      "sha": "c8db929785898d2e66809d0dd6c7aa5534c8e694",
+      "published_at": "2024-10-24T15:58:57Z",
+      "url": "https://github.com/civicrm/org.civicrm.volunteer/releases/tag/v2.4.6",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "openfoodfacts/smooth-app",
+      "tag": "v4.25.0",
+      "sha": "ff9c0f444048fa72c0ff77c922f02a0d3e527165",
+      "published_at": "2026-12-15T08:47:26Z",
+      "url": "https://github.com/openfoodfacts/smooth-app/releases/tag/v4.25.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "openfoodfacts/openfoodfacts-kotlin",
+      "tag": "v1.0.0",
+      "sha": "6e2dbe4a231284c057929ccbc933a9d40bfb0071",
+      "published_at": "2024-09-26T10:35:47Z",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-kotlin/releases/tag/v1.0.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "zxing/zxing",
+      "tag": "zxing-3.6.0",
+      "sha": "438c36208697bc18759c287beab582d2288ebc21",
+      "published_at": "2026-12-19T23:42:04Z",
+      "url": "https://github.com/zxing/zxing/releases/tag/zxing-3.6.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "TechForPalestine/boycott-israeli-consumer-goods-dataset",
+      "status": "no_verified_latest_release",
+      "error": "Command '['curl', '-fsSL', '--max-time', '25', 'https://api.github.com/repos/TechForPalestine/boycott-israeli-consumer-goods-dataset/releases/latest']' returned non-zero exit status 22."
+    },
+    {
+      "repository": "TechForPalestine/boycott-israeli-tech-companies-dataset",
+      "status": "no_verified_latest_release",
+      "error": "Command '['curl', '-fsSL', '--max-time', '25', 'https://api.github.com/repos/TechForPalestine/boycott-israeli-tech-companies-dataset/releases/latest']' returned non-zero exit status 22."
+    },
+    {
+      "repository": "tesseract-ocr/tesseract",
+      "tag": "5.5.6",
+      "sha": "fd17c671c51d6f752f5497345b8cd789297042a6",
+      "published_at": "2026-12-19T18:45:26Z",
+      "url": "https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "openfoodfacts/openbeautyfacts",
+      "status": "no_verified_latest_release",
+      "error": "Command '['curl', '-fsSL', '--max-time', '25', 'https://api.github.com/repos/openfoodfacts/openbeautyfacts/releases/latest']' returned non-zero exit status 22."
+    },
+    {
+      "repository": "zxing-cpp/zxing-cpp",
+      "tag": "v3.2.2",
+      "sha": "16f1d281f280700abb73ea14b16f6af197a98a09",
+      "published_at": "2026-12-10T08:28:26Z",
+      "url": "https://github.com/zxing-cpp/zxing-cpp/releases/tag/v3.2.2",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "openfoodfacts/openfoodfacts-server",
+      "tag": "v2.132.0",
+      "sha": "80dd1a4d621264820528e5d60a0ebd071167c5b3",
+      "published_at": "2026-12-11T15:27:04Z",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/releases/tag/v2.132.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    },
+    {
+      "repository": "wikidata/Wikidata-Toolkit",
+      "tag": "v0.18.0",
+      "sha": "8bf376f6e41668d5f3b633c57500205be8bfe2c6",
+      "published_at": "2026-06-01T07:54:22Z",
+      "url": "https://github.com/Wikidata-Toolkit/Wikidata-Toolkit/releases/tag/v0.18.0",
+      "prerelease": false,
+      "status": "tag_resolved"
+    }
+  ],
+  "numeric_tags": [
+    {
+      "repository": "discourse/discourse",
+      "top_numeric_tags": [
+        {
+          "tag": "v2026.12.0",
+          "sha": "91846bed3bfe4b0f928fb43d015ab65abbe6ee48"
+        },
+        {
+          "tag": "v2026.11.1",
+          "sha": "fc776d6c6184e0c8708b56e45999ad039393834c"
+        },
+        {
+          "tag": "v2026.11.0",
+          "sha": "d452f325649fb2daae49cdc103180b10a3bd0f14"
+        },
+        {
+          "tag": "v2026.10.4",
+          "sha": "56c1c2e72f58c9f198e7786a74d74d82c8297dbd"
+        },
+        {
+          "tag": "v2026.10.3",
+          "sha": "4a0be3c2fd043ce0fe43330fb0139ab723ab2781"
+        },
+        {
+          "tag": "v2026.10.2",
+          "sha": "fb51a71e2e1422fd0cf7e59c5cbbaf60f719e1f9"
+        },
+        {
+          "tag": "v2026.10.1",
+          "sha": "8de4f93734dfc8682855dc9d85dd1294e0109f6c"
+        },
+        {
+          "tag": "v2026.10.0",
+          "sha": "05445c3bf999c5502ccbe1e13539a15e88d9c9a9"
+        }
+      ]
+    },
+    {
+      "repository": "civicrm/civicrm-core",
+      "top_numeric_tags": [
+        {
+          "tag": "6.21.3",
+          "sha": "0d4b48aca21e03cb11916b3a4ddca9a4ef4ed958"
+        },
+        {
+          "tag": "6.21.2",
+          "sha": "a540a6a45316a31b6293567a98b93c66debd26c6"
+        },
+        {
+          "tag": "6.21.1",
+          "sha": "6116f22917c82bae72795738e0485c00405446f2"
+        },
+        {
+          "tag": "6.21.0",
+          "sha": "93606533f7b2d499f90f0199948111af76cec7c2"
+        },
+        {
+          "tag": "6.20.4",
+          "sha": "e9096da8e8f9558b3c29c11448fdcd0e61d9d8a6"
+        },
+        {
+          "tag": "6.20.3",
+          "sha": "cf2c6fdc557f2573df70a00bc53a6ffb16f2100a"
+        },
+        {
+          "tag": "6.20.2",
+          "sha": "630e789e3fdffe10f9a16232517c5bf56a6eb767"
+        },
+        {
+          "tag": "6.20.1",
+          "sha": "50f307c7751a279cd7851ed0f9e7c8d3233438f1"
+        }
+      ]
+    },
+    {
+      "repository": "argosopentech/argos-translate",
+      "top_numeric_tags": [
+        {
+          "tag": "v1.11.0",
+          "sha": "63b84ecb46c740c7a7c066d58636434d3e893ebf"
+        },
+        {
+          "tag": "v1.10.0",
+          "sha": "561369af792133585b4284785eb92e9baf1d632e"
+        },
+        {
+          "tag": "v1.9.6",
+          "sha": "e32ef619c920e718bf54247132d1e425b5d96a08"
+        },
+        {
+          "tag": "v1.9.5",
+          "sha": "d45eee6542f72285a6b72982ac3434046d010cc1"
+        },
+        {
+          "tag": "v1.9.4",
+          "sha": "f0644d9af7cc8b8a24ead8df0ec4e02c646b827e"
+        },
+        {
+          "tag": "v1.9.3",
+          "sha": "c5645c3f5fe71470216380a40ff8c7ad11ec58a3"
+        },
+        {
+          "tag": "v1.9.2",
+          "sha": "ba128508f5cf973c2dffd8280b1276e19a400cf8"
+        },
+        {
+          "tag": "v1.9.1",
+          "sha": "4bf4aeae2985b56610774b6e299766218bdc526b"
+        }
+      ]
+    }
+  ]
+}
