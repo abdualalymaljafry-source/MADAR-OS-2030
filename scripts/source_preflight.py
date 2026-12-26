@@ -13,9 +13,11 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO_RE = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 SHA_RE = re.compile(r"[0-9a-f]{40}")
 
-def validate_manifest(rows):
-    if not isinstance(rows, list) or len(rows) != 12:
-        raise ValueError("expected exactly 12 source entries")
+def validate_manifest(rows, expected_count=12):
+    if not isinstance(expected_count, int) or expected_count not in (7, 12, 19):
+        raise ValueError("expected count must be 7, 12 or 19")
+    if not isinstance(rows, list) or len(rows) != expected_count:
+        raise ValueError(f"expected exactly {expected_count} source entries")
     names = set()
     for row in rows:
         if not isinstance(row, dict):
@@ -92,9 +94,12 @@ def main():
     parser.add_argument("--sources", type=pathlib.Path, required=True)
     parser.add_argument("--output", type=pathlib.Path, required=True)
     parser.add_argument("--fetch", action="store_true", help="retrieve before verification")
+    parser.add_argument("--expected-count", type=int, choices=(7, 12, 19), default=12)
+    parser.add_argument("--jobs", type=int, choices=(1, 2, 3, 4), default=2,
+                        help="limit concurrent operations to conserve bandwidth and memory")
     args = parser.parse_args()
-    rows = validate_manifest(json.loads(args.manifest.read_text(encoding="utf-8")))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    rows = validate_manifest(json.loads(args.manifest.read_text(encoding="utf-8")), args.expected_count)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(lambda row: process(row, args.sources, args.fetch), rows))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
