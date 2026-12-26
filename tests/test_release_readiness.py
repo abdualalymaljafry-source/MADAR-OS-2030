@@ -58,8 +58,17 @@ class SizeTests(unittest.TestCase):
     def test_partial_abi_rejected(self):
         self.assertFalse(inspect_apk(self.fixture([("lib/arm64-v8a/libfoo.so", b"x")]), POLICY)["passed"])
 
-    def test_both_native_abis(self):
-        self.assertTrue(inspect_apk(self.fixture([(f"lib/{abi}/libfoo.so", b"x") for abi in POLICY["supported_native_abis_if_present"]]), POLICY)["passed"])
+    def test_four_native_abis(self):
+        abis = ("arm64-v8a", "armeabi-v7a", "x86", "x86_64")
+        self.assertEqual(set(POLICY["supported_native_abis_if_present"]), set(abis))
+        self.assertTrue(inspect_apk(self.fixture([(f"lib/{abi}/libfoo.so", b"x") for abi in abis]), POLICY)["passed"])
+
+    def test_arm_only_abi_rejected(self):
+        self.assertFalse(inspect_apk(self.fixture([(f"lib/{abi}/libfoo.so", b"x") for abi in ("arm64-v8a", "armeabi-v7a")]), POLICY)["passed"])
+
+    def test_unexpected_abi_rejected(self):
+        abis = (*POLICY["supported_native_abis_if_present"], "unexpected")
+        self.assertFalse(inspect_apk(self.fixture([(f"lib/{abi}/libfoo.so", b"x") for abi in abis]), POLICY)["passed"])
 
     def test_invalid_archive(self):
         self.path.write_bytes(b"invalid")
