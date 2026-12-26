@@ -1,6 +1,8 @@
 import copy
 import hashlib
 import json
+import os
+import shutil
 import pathlib
 import subprocess
 import sys
@@ -74,6 +76,49 @@ class SizeTests(unittest.TestCase):
         self.path.write_bytes(b"invalid")
         with self.assertRaises(zipfile.BadZipFile):
             inspect_apk(self.path, POLICY)
+
+class ExportGateTests(unittest.TestCase):
+    """Exercise the full shell export flow using synthetic APK/tool output."""
+    def verify(self, minimum, package="com.madar.os", target="36", signature=True):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = pathlib.Path(tmp)
+            for directory in ("scripts", "config", "app/build/outputs/apk/debug", "sdk/build-tools/36.0.0"):
+                (base / directory).mkdir(parents=True)
+            for filename in ("circleci_verify_apk.sh", "check_release_size.py"):
+                shutil.copyfile(ROOT / "scripts" / filename, base / "scripts" / filename)
+            shutil.copyfile(ROOT / "config/release-budget.json", base / "config/release-budget.json")
+            with zipfile.ZipFile(base / "app/build/outputs/apk/debug/app-debug.apk", "w") as apk:
+                apk.writestr("AndroidManifest.xml", b"synthetic")
+                apk.writestr("classes.dex", b"synthetic")
+                for abi in POLICY["supported_native_abis_if_present"]:
+                    apk.writestr(f"lib/{abi}/libfixture.so", b"synthetic")
+            tools = base / "sdk/build-tools/36.0.0"
+            (tools / "apksigner").write_text("#!/bin/sh\necho 'Verifies'\nexit " + ("0" if signature else "1") + "\n")
+            (tools / "aapt2").write_text("#!/bin/sh\ncat <<'REPORT'\n" + f"package: name='{package}' versionCode='3' versionName='0.3.0-dev'\n{minimum}\ntargetSdkVersion:'{target}'\nREPORT\n")
+            for path in tools.iterdir():
+                path.chmod(0o755)
+            result = subprocess.run(["bash", "scripts/circleci_verify_apk.sh"], cwd=base, env={**os.environ, "ANDROID_SDK_ROOT": str(base / "sdk")}, capture_output=True)
+            exported = (base / "verified-artifacts/MADAR-OS-2030-v0.3-debug.apk").exists()
+            self.assertEqual(result.returncode == 0, exported, result.stdout.decode() + result.stderr.decode())
+            return exported
+
+    def test_aapt2_modern_min_sdk(self):
+        self.assertTrue(self.verify("minSdkVersion:'26'"))
+
+    def test_aapt2_legacy_min_sdk(self):
+        self.assertTrue(self.verify("sdkVersion:'26'"))
+
+    def test_reject_wrong_min_sdk(self):
+        self.assertFalse(self.verify("minSdkVersion:'25'"))
+
+    def test_reject_wrong_target_sdk(self):
+        self.assertFalse(self.verify("minSdkVersion:'26'", target="35"))
+
+    def test_reject_wrong_identity(self):
+        self.assertFalse(self.verify("minSdkVersion:'26'", package="other.app"))
+
+    def test_reject_signature_failure(self):
+        self.assertFalse(self.verify("minSdkVersion:'26'", signature=False))
 
 class PackTests(unittest.TestCase):
     def manifest(self):
