@@ -1,3 +1,18 @@
+# MADAR OS 2030 — v0.5 P0-2 progress
+Date: 2026-12-26.
+Base: `d8f70fdd8215d4d97e79ce9ad96976c8607e6ae0`.
+Branch: development/v0.5-complete-integration.
+
+## Authorized scope: problem 2 only
+- 143 → 940 bundled bilingual cards; +797 actual rows, original prefix unchanged.
+- 164,060 source bytes (previously 27,896); all nine section targets satisfied. Asset SHA-256: 8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e.
+- 415 vocabulary/phrase cards (83 words, four practice variants each), 142 numeric arithmetic flashcards, 240 micro-guides (80 knowledge definitions). Original AI-assisted editorial material, not a restored dataset or a machine translation system.
+- Reproducible generator; normalized prompt duplicates and existing exact-content/ID checks; 142 new numeric answers independently checked against both their workings and prompt operands; per-section byte budgets enforced.
+- Review source and license decisions in DATA_SOURCES.md and LICENSE_REPORT.md. No external dataset approved or imported. No new permissions, user data mutations, app runtime changes, or release gate changes.
+- Host QA: 68 Python tests, 28 Java core checks, StarterCatalogSmoke (940 cards), 309 SectionTools checks. No APK or Android test run; human bilingual and pedagogical review pending.
+- Stop before problem 3. No CircleCI workflow or APK export triggered.
+
+## Historical P0-1 (statistics only)
 # MADAR OS 2030 — v0.5 P0 progress
 Date: 2026-12-26.
 Base commit: `b53fa4b59f1a32b34deddd3985ed49b44520aec8` on development/v0.4-recovery-20261226.

@@ -1,3 +1,20 @@
+# MADAR OS 2030 — release readiness (P0-2)
+Date: 2026-12-26.
+
+**Not approved for APK export or production distribution.** Development branch v0.5, app version unchanged.
+
+| Acceptance area | Status |
+|---|---|
+| Bundled source coverage | 940 cards / 164,060 B; verified on host; original 143 unchanged. |
+| Content QA | Exact normalized duplicates rejected, reproducibility and arithmetic verification passed; independent human editorial/translation review pending. |
+| Host QA | 68 Python tests, 28 Java core checks, 309 SectionTools checks, StarterCatalogSmoke passed. |
+| External content licensing | No external dataset approved or imported; see LICENSE_REPORT.md. |
+| Android Gradle/UI/device | Not run. |
+| Production release; identity/signature/ABI/actual size | Not verified; no APK created. |
+
+All four recovery gates are false; export deliberately blocked. 100,000,000-byte APK ceiling unchanged. The TSV byte count is not APK size. No original 100 MB package recovered. Stop before problem 3.
+
+## Historical P0-1 (statistics only)
 # MADAR OS 2030 — release readiness (P0 statistics)
 Date: 2026-12-26.
 

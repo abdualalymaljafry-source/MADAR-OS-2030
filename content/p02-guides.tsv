@@ -1,0 +1,240 @@
+AMANAH|دخل غير منتظم|سجّل تاريخ كل دخل ومصدره وافصل المبالغ المتوقعة عن المستلمة.|Irregular income|Record each receipt date and source; distinguish expected from received money.
+AMANAH|النفقات السنوية|اكتب المصروفات السنوية المعروفة ومواعيدها في قائمة مستقلة للمراجعة الشهرية.|Annual expenses|List known annual expenses and due dates for monthly review.
+AMANAH|التحويل بين المحافظ|سجّل طرفي التحويل بالمعرّف نفسه حتى لا يظهر التحويل دخلًا إضافيًا.|Wallet transfers|Link both transfer entries by one identifier so a transfer is not counted as new income.
+AMANAH|فرق سعر الصرف|احفظ المبلغ الأصلي وسعر الصرف وتاريخه عند التحويل بدل تعديل السجل السابق.|Exchange rate record|Keep the original amount, conversion rate and date instead of rewriting past records.
+AMANAH|المدفوعات المجزأة|اربط كل دفعة بالالتزام الأصلي وسجّل الرصيد المتبقي بعد المطابقة.|Partial payments|Link each payment to its original obligation and reconcile the remaining balance.
+AMANAH|فاتورة غير مدفوعة|سجّل الفاتورة كمستحق منفصل عن المصروف المدفوع حتى لا تخلط التوقيت.|Unpaid invoice|Track an unpaid bill separately from cash already spent.
+AMANAH|عمولة التحويل|سجّل رسوم التحويل في خانة مستقلة لمعرفة كلفة العملية الفعلية.|Transfer fees|Record the fee separately to identify the transaction's actual cost.
+AMANAH|استرداد مبلغ|اربط الاسترداد بالشراء الأصلي وسجّل تاريخ وصول المبلغ.|Refund tracking|Link a refund to the original purchase and record when it arrives.
+AMANAH|مصاريف مشتركة|وثّق حصة كل شخص وما دُفع فعليًا، دون نشر بيانات الآخرين.|Shared expenses|Record each share and actual payment without publishing other people's information.
+AMANAH|سند مفقود|علّم العملية بأنها تحتاج مستندًا بدل إنشاء سند غير حقيقي.|Missing receipt|Flag a transaction as missing supporting evidence rather than inventing a receipt.
+AMANAH|سجل اشتراكات|دوّن تاريخ التجديد والقيمة والعملة وطريقة إلغاء كل اشتراك.|Subscription register|Note renewal date, amount, currency and cancellation method.
+AMANAH|مراجعة يومية|قارن عمليات اليوم بالإيصالات وأجّل تصنيف العمليات الملتبسة إلى حين التحقق.|Daily review|Compare today's entries with receipts and defer uncertain classifications.
+AMANAH|تقارير حسب العملة|اعرض الإجماليات لكل عملة على حدة ما لم يتوافر تحويل مؤرخ وواضح.|Currency reports|Show totals separately by currency unless a documented dated conversion is available.
+AMANAH|هدف ادخار|اكتب الهدف والمبلغ المستهدف وما تحقق وتاريخ المراجعة دون افتراض عائد مضمون.|Savings goal|Record the goal, target, progress and review date without assuming guaranteed returns.
+AMANAH|مبلغ متوقع|ضع المبالغ المنتظرة في قائمة توقعات لا في رصيد النقد المتاح.|Expected money|Keep anticipated funds in a forecast, not in available cash.
+AMANAH|تصحيح سجل|احفظ سبب التصحيح والقيمة الصحيحة بدل إخفاء الخطأ بصمت.|Correct an entry|Keep the correction reason and correct value instead of silently hiding an error.
+AMANAH|تصنيف مشتريات متعددة|وزّع الفاتورة حسب بنودها وتحقق أن مجموع التصنيفات يساوي الإجمالي.|Split purchase categories|Allocate invoice items by category and ensure the splits match its total.
+AMANAH|توثيق سلفة|سجّل السلفة والطرف والتسوية في سجل مترابط، مع الحد من البيانات الشخصية.|Advance record|Link an advance, counterparty and settlement while minimizing personal data.
+AMANAH|متابعة التكرار|استخدم مرجعًا ثابتًا لكل دفعة دورية وتحقق قبل إضافة نسخة أخرى.|Recurring payment review|Use a stable reference for each recurring payment and check before duplicating it.
+AMANAH|أرصدة افتتاحية|وثّق تاريخ البداية والرصيد الفعلي لكل محفظة على حدة.|Opening balances|Document start date and actual opening balance for each wallet.
+AMANAH|تصفية حسب فترة|حدّد تاريخ بداية ونهاية التقرير واذكر إن كان يشمل اليوم الأخير.|Date-range report|Define the report start and end and whether the last day is included.
+AMANAH|مراجعة مصروف متكرر|حدّد الغرض والتواتر وتاريخ آخر دفع لتكتشف الرسوم المنسية.|Recurring expense review|Record purpose, frequency and last payment to identify overlooked charges.
+AMANAH|إجمالي الفواتير|طابق جمع بنود الفاتورة والرسوم والخصم مع المبلغ النهائي.|Invoice total check|Reconcile line items, fees and discounts with the final total.
+AMANAH|نسخة من سجل المال|احفظ نسخة مشفرة في مكان مستقل واختبر فتحها دون مشاركة كلمة المرور.|Finance backup|Keep an encrypted independent copy and test access without sharing its password.
+AMANAH|تقرير قابل للمراجعة|دوّن الفترة والعملة ومصدر الأرقام والعمليات غير المطابقة في التقرير.|Auditable report|State period, currency, source and unreconciled entries.
+NAHDA|تعريف الإنجاز|اكتب شرطًا يمكن ملاحظته يحدد متى تنتهي المهمة فعلًا.|Definition of done|Write an observable condition that indicates the task is actually complete.
+NAHDA|تقسيم مهمة كبيرة|قسّمها إلى خطوات لها مخرجات واضحة ورتّبها حسب الاعتماد.|Break down a task|Split it into steps with outputs and order them by dependency.
+NAHDA|لوحة العمل|ميّز ما لم يبدأ وما يجري وما انتهى وانقل المهمة بحسب واقعها.|Work board|Separate not started, in progress and done; move items according to reality.
+NAHDA|مهمة معلقة|دوّن سبب التعطيل والشخص أو المعلومة اللازمة للمتابعة.|Blocked task|Record the blockage and the person or information needed to proceed.
+NAHDA|ترتيب الأولويات|قارن أثر المهمة وموعدها والجهد وابدأ بالضروري الواضح.|Prioritize tasks|Compare impact, due date and effort; start with clearly essential work.
+NAHDA|مراجعة التقويم|راجع التعارض بين المواعيد واترك انتقالًا مناسبًا بينها.|Calendar review|Check overlapping appointments and allow transition time.
+NAHDA|جلسة تركيز|اختر مخرجًا واحدًا للجلسة وأوقف المشتتات غير الضرورية ثم راجع ما تحقق.|Focus session|Choose one output, silence unnecessary distractions and review progress.
+NAHDA|سجل عادة|سجّل اليوم الذي أنجزت فيه العادة ولا تملأ الأيام الناقصة تخمينًا.|Habit log|Record days actually completed; do not guess missing days.
+NAHDA|اجتماع قصير|حدّد الموضوع والقرار المطلوب والوقت ثم وثّق الإجراءات المتفق عليها.|Short meeting|Set topic, decision and time; save agreed actions.
+NAHDA|موعد تسليم|اتفق على المخرجات والموعد ومسؤول الاستلام قبل بدء العمل.|Delivery date|Agree on output, deadline and recipient before starting.
+NAHDA|تقدير الجهد|سجّل تقديرًا أوليًا وقارنه بالوقت الفعلي لتحسين تقديرات المستقبل.|Effort estimate|Compare an initial estimate with actual time to improve future estimates.
+NAHDA|قائمة انتظار|احفظ الأفكار المؤجلة خارج قائمة المهام النشطة وراجعها دوريًا.|Backlog|Keep deferred ideas outside active tasks and revisit regularly.
+NAHDA|تسليم مهمة|وثّق الحالة الحالية والملفات اللازمة والخطوة التالية لمن سيتابع.|Task handoff|Document current state, required files and next step for the next owner.
+NAHDA|تغيير نطاق المشروع|سجّل الطلب وأثره على الوقت والمخرجات قبل اعتماده.|Scope change|Record the request and its time and deliverable impact before approval.
+NAHDA|معلم المشروع|اجعل كل مرحلة ترتبط بمخرج يمكن قبوله لا بتاريخ فقط.|Milestone|Tie each milestone to an acceptable output, not just a date.
+NAHDA|مراجعة يوم العمل|اذكر المنجز وما توقف وما يجب البدء به غدًا.|Daily work review|Note completed work, blockers and tomorrow's first action.
+NAHDA|وقت احتياطي|اترك هامشًا للمهام غير المتوقعة ولا تملأ اليوم بالتزامات متداخلة.|Schedule buffer|Leave room for unexpected work and avoid overlapping commitments.
+NAHDA|قالب مشروع قابل لإعادة الاستخدام|احذف التفاصيل الشخصية من القالب واحتفظ بالخطوات العامة فقط.|Reusable project template|Remove personal details and retain only general steps.
+NAHDA|تعلم من التأخير|وثّق السبب المؤثر في الموعد واختر تعديلًا واحدًا قابلًا للتجربة.|Learn from delays|Identify the cause and choose one testable adjustment.
+NAHDA|قائمة تحقق للتسليم|راجع أسماء الملفات وإمكانية فتحها والمتطلبات قبل الإرسال.|Delivery checklist|Check file names, readability and requirements before sending.
+NAHDA|تفويض واضح|حدّد صاحب المهمة وصلاحياته والمخرج المتوقع وموعد المتابعة.|Clear delegation|Define owner, authority, output and follow-up date.
+NAHDA|أرشفة مشروع|احفظ المخرجات النهائية والقرارات والدروس وميّز النسخ القديمة.|Archive a project|Save final outputs, decisions and lessons; mark obsolete drafts.
+NAHDA|مراجعة هدف طويل|قسّم الهدف إلى نتائج مرحلية وراجع المؤشر بدل الاكتفاء بقائمة نشاط.|Long-term goal review|Define intermediate outcomes and review the indicator rather than activity alone.
+NAHDA|تجربة صغيرة|حدّد فرضية ومعيارًا للنتيجة وجرّب تعديلًا محدودًا قبل التوسع.|Small experiment|Define a hypothesis and outcome criterion; test a limited change before scaling.
+NAHDA|إغلاق المهمة|تحقق من معيار الإنجاز وسجّل رابط المخرج قبل إغلاقها.|Close a task|Verify the completion condition and record the output link before closing.
+IKTIFA|وحدة قياس ثابتة|اختر وحدة لكل صنف وسجّل التحويل عند شراء عبوة بوحدة مختلفة.|Consistent units|Choose a unit per item and record conversions for different package sizes.
+IKTIFA|مكان التخزين|سجّل الغرفة والرف أو الصندوق لتسهيل العثور على الصنف.|Storage location|Record room, shelf or box to locate each item.
+IKTIFA|تجميع الأصناف|صنّف المتشابهات حسب الاستخدام لا حسب اسم المتجر وحده.|Item categories|Group items by use rather than store name alone.
+IKTIFA|سجل دخول المخزون|وثّق الكمية والتاريخ والمصدر عند إضافة صنف.|Stock intake|Record quantity, date and source when adding stock.
+IKTIFA|سجل خروج المخزون|دوّن الكمية الخارجة والغرض ولا تعدّل الرصيد دون أثر.|Stock removal|Log quantity removed and purpose without silently changing the balance.
+IKTIFA|العبوة المفتوحة|ميّز العبوات المفتوحة وسجّل تاريخ فتحها حسب تعليمات الملصق.|Opened packages|Identify opened packages and note opening dates according to labels.
+IKTIFA|دفعات مختلفة|افصل الدفعات التي تحمل تواريخ صلاحية أو رموزًا مختلفة.|Separate batches|Separate batches with different expiry dates or batch codes.
+IKTIFA|الأقرب موعدًا|رتّب المراجعة حسب أقرب تاريخ صلاحية مسجل مع اتباع تعليمات التخزين.|Earliest dated items|Review by earliest recorded expiry, following storage instructions.
+IKTIFA|مخزون تالف|اعزل التالف عن الكمية المتاحة وسجّل سبب استبعاده.|Damaged stock|Separate damaged items from available stock and record the reason.
+IKTIFA|كمية محجوزة|ميّز الكمية المخصصة لمهمة عن الكمية المتاحة للاستخدام.|Reserved quantity|Distinguish allocated units from available units.
+IKTIFA|مشتريات مخططة|قارن القائمة باحتياجك والكمية المتبقية قبل الخروج.|Planned purchases|Compare the shopping list with needs and remaining stock before leaving.
+IKTIFA|أصناف غير متوفرة|سجّل البدائل المقبولة وميّزها من الصنف المطلوب أصلًا.|Unavailable items|List acceptable alternatives separately from the original item.
+IKTIFA|سعر الوحدة|اقسم السعر على الكمية بوحدة موحدة قبل مقارنة عبوتين.|Unit price|Divide price by quantity in a common unit before comparing packages.
+IKTIFA|تاريخ مقارنة السعر|احتفظ بتاريخ السعر والمتجر والعبوة لأن السعر قد يتغير.|Price date|Keep date, store and package details because prices can change.
+IKTIFA|المخزون المستعار|دوّن الصنف وموعد إعادته ولا تصنفه ملكية دائمة.|Borrowed inventory|Record the item and return date without treating it as owned.
+IKTIFA|الأغراض المعارة|سجّل ما خرج وما عاد دون نشر بيانات المستعير.|Loaned items|Track what left and returned without publishing borrower data.
+IKTIFA|رقم تسلسلي|سجّل الرقم التسلسلي للأجهزة التي تحتاج تمييز كل قطعة منفردة.|Serial number|Record serial numbers where individual devices need distinguishing.
+IKTIFA|رمز صنف محلي|أنشئ معرّفًا داخليًا فريدًا عند عدم وجود باركود ولا تدّعِ أنه GTIN.|Local item code|Assign a unique internal identifier if a barcode is absent; do not call it a GTIN.
+IKTIFA|صورة الصنف|التقط صورة توضّح العبوة دون إظهار مستندات أو أشخاص بالخلفية.|Item photo|Photograph the package without exposing documents or people in the background.
+IKTIFA|تغيير مكان صنف|حدّث الموقع عند نقل الصنف بين الرفوف مع بقاء هوية الصنف.|Stock relocation|Update location when moving items while retaining their identity.
+IKTIFA|عبوات بالجملة|سجّل عدد العبوات وما تحتويه كل عبوة للتحويل إلى الوحدة الأساسية.|Bulk packages|Record package count and contents per package for conversion to base units.
+IKTIFA|اختلاف الجرد|أعد العد وافحص الوحدات والحركات الأخيرة قبل تصحيح الرصيد.|Stock discrepancy|Recount and check units and recent movements before correcting balances.
+IKTIFA|الحد الأعلى|حدّد مساحة التخزين والكمية القابلة للاستخدام بدل التكديس غير المدروس.|Maximum stock|Consider storage space and usable quantity rather than uncontrolled accumulation.
+IKTIFA|متوسط الاستهلاك|استخدم كمية الاستهلاك الفعلي خلال فترة معروفة لتقدير الاحتياج.|Consumption rate|Use actual consumption over a known period to estimate need.
+IKTIFA|مدة التوريد|دوّن الزمن بين طلب الصنف واستلامه لاختيار موعد المراجعة.|Lead time|Record time between ordering and receipt to schedule reviews.
+IKTIFA|تسليم طلب ناقص|طابق ما استلمته مع الطلب وسجّل البنود الناقصة منفصلة.|Partial delivery|Compare delivered items with the order and list missing lines separately.
+IKTIFA|استبدال صنف|احتفظ بمرجع الصنف السابق والجديد عند الاستبدال.|Item replacement|Retain references to old and replacement items.
+IKTIFA|أدوات الصيانة|اجمع سجل الأدوات والملحقات اللازمة لكل جهاز بدل خلطها.|Maintenance supplies|Group tools and accessories by the device they support.
+IKTIFA|سجل ضمان|احفظ موعد انتهاء الضمان ورابط الفاتورة وشروط الجهة المصدرة.|Warranty record|Keep warranty end date, invoice reference and issuer conditions.
+IKTIFA|مواد موسمية|راجع الأصناف المرتبطة بموسم محدد قبل بدء الموسم وبعد انتهائه.|Seasonal items|Review season-specific items before and after their season.
+IKTIFA|مستند تعليمات|اربط دليل الاستخدام بالصنف الصحيح وميّز إصدار الدليل.|Instruction record|Link instructions to the correct item and identify the manual version.
+IKTIFA|جرد غرفة واحدة|راجع مساحة محدودة في كل جلسة وحدد تاريخ إكمالها.|Room-by-room inventory|Review one area at a time and record its completion date.
+IKTIFA|صنف متعدد الأحجام|استخدم سجلًا منفصلًا عندما تختلف الكمية أو العبوة أو الاستخدام.|Size variants|Use separate entries when package size, quantity or use differs.
+IKTIFA|تصدير قائمة الجرد|دوّن تاريخ استخراج القائمة ووحداتها وافصل البيانات الشخصية.|Inventory export|Note extraction date and units; exclude personal details.
+IKTIFA|مراجعة قائمة مكررة|قارن المعرّف والحجم والدفعة قبل دمج سجلين متشابهين.|Duplicate stock review|Check identity, size and batch before merging similar entries.
+WAQF|تحديد المستفيدين|صف الفئة المستهدفة دون نشر أسماء أو معلومات شخصية غير لازمة.|Beneficiary scope|Describe the intended group without exposing unnecessary personal data.
+WAQF|تحقق من الحاجة|اسأل أصحاب المصلحة عن المشكلة قبل اختيار النشاط وسجّل ما وجدته.|Needs assessment|Ask stakeholders about the problem before choosing activities; document findings.
+WAQF|خطة نتائج|اربط كل نشاط بنتيجة متوقعة قابلة للملاحظة.|Results plan|Link each activity to an observable intended outcome.
+WAQF|خط أساس|سجّل قيمة المؤشر قبل بداية النشاط للمقارنة لاحقًا.|Baseline|Record an indicator before activity begins for later comparison.
+WAQF|مؤشر مخرجات|احسب المخرجات التي يمكن إثباتها ولا تساوها بالأثر طويل المدى.|Output indicator|Count demonstrable outputs without equating them to long-term impact.
+WAQF|مصدر القياس|وثّق طريقة جمع المؤشر ومن راجعه وتاريخ القياس.|Measurement source|Record collection method, reviewer and measurement date.
+WAQF|جدول موارد عينية|افصل المواد المتاحة عن المواد المطلوبة وسجّل مكانها.|In-kind resources|Separate available and requested materials and record locations.
+WAQF|أدوار الفريق|حدّد المسؤول عن كل مخرج ونقطة التواصل.|Team roles|Assign responsibility for each output and a contact point.
+WAQF|خطة مخاطر المبادرة|حدّد خطرًا محتملًا وإجراء تقليل أثره ومسؤول المتابعة.|Initiative risks|Identify a risk, mitigation action and follow-up owner.
+WAQF|موافقة على المشاركة|وضّح الغرض من جمع المعلومات واطلب الموافقة قبل تسجيلها.|Participation consent|Explain why information is collected and seek consent before recording it.
+WAQF|اجتماع أصحاب المصلحة|وثّق المسائل المفتوحة والقرارات دون إسناد قول لمشارك لم يقله.|Stakeholder meeting|Document open issues and decisions without inventing participant statements.
+WAQF|خطة مرحلة تجريبية|ابدأ بنطاق صغير ومعيار تقييم واضح قبل التوسع.|Pilot plan|Start with a limited scope and clear evaluation criterion.
+WAQF|تغذية راجعة|وفّر قناة آمنة للملاحظات وسجّل الردود دون كشف الهوية بلا حاجة.|Feedback|Provide a safe feedback channel and avoid unnecessary identity disclosure.
+WAQF|سجل قرارات|دوّن القرار وتاريخه والمسوغ والمسؤول عن تنفيذه.|Decision register|Record decision, date, rationale and implementation owner.
+WAQF|مقارنة النتائج|قارن قيمة المؤشر في فترتين بالطريقة نفسها واذكر القيود.|Outcome comparison|Compare an indicator consistently across periods and state limitations.
+WAQF|إدارة تغيير|وضح أثر تغيير النشاط على المستفيدين والموارد والموعد.|Change management|Explain how an activity change affects people, resources and timing.
+WAQF|خطة صيانة|حدّد المسؤول عن متابعة الموجودات بعد تسليم المبادرة.|Maintenance plan|Assign follow-up responsibility for assets after handover.
+WAQF|تقرير دوري|ميّز ما أُنجز وما تأخر وما لم يُتحقق منه.|Periodic report|Distinguish finished, delayed and unverified work.
+WAQF|تسليم المبادرة|وثّق الموجودات والإجراءات ونقاط التواصل اللازمة للاستمرار.|Initiative handover|Document assets, processes and contacts needed for continuity.
+WAQF|دروس مستفادة|سجّل التحسينات المقترحة والأدلة التي قادت إليها.|Lessons learned|Record proposed improvements and evidence supporting them.
+SADAQA|وصف خدمة مهارية|حدّد ما تستطيع تقديمه وما يقع خارج خبرتك.|Skill service scope|State what you can offer and what is outside your expertise.
+SADAQA|تحديد التوافر|دوّن الفترات المناسبة ومدة الالتزام دون مشاركة عنوان المنزل.|Availability|Record suitable time slots and commitment length without sharing a home address.
+SADAQA|تجهيز مواد جلسة|جهّز ملفات يمكن فتحها وراجع حقوق استخدامها قبل المشاركة.|Session materials|Prepare accessible files and check usage rights before sharing.
+SADAQA|هدف تعلم محدد|اتفق على مهارة يمكن للمشارك تطبيقها في نهاية الجلسة.|Learning objective|Agree on a skill the participant can apply by the end.
+SADAQA|تقييم نقطة البداية|اطلب من المتعلم تنفيذ مثال بسيط لتحديد المستوى المناسب.|Starting assessment|Ask the learner to try a simple example to identify a suitable level.
+SADAQA|شرح خطوة خطوة|اعرض خطوة واحدة ثم دع المتعلم يجربها قبل الانتقال.|Step-by-step teaching|Show one step and let the learner try before moving on.
+SADAQA|تطوع عن بعد|اتفق على قناة التواصل والملفات اللازمة واختبرها قبل الموعد.|Remote volunteering|Agree on communication channel and files; test them before the session.
+SADAQA|حدود المشاركة|اطلب الإذن قبل مشاركة صورة أو تسجيل جلسة مع الآخرين.|Sharing boundaries|Ask permission before sharing images or recordings of sessions.
+SADAQA|تأكيد حضور|ميّز الحضور المؤكد عن الدعوة ولا تفترض مشاركة من لم يحضر.|Attendance confirmation|Distinguish confirmed attendance from invitations.
+SADAQA|قياس تعلم|اطلب تطبيقًا عمليًا قصيرًا مرتبطًا بهدف الجلسة.|Learning check|Ask for a brief practical task tied to the session goal.
+SADAQA|ملاحظات بناءة|صف السلوك أو العمل القابل للتحسين واقترح خطوة محددة.|Constructive feedback|Describe improvable work or behavior and suggest a concrete step.
+SADAQA|مواد بديلة|وفّر شرحًا نصيًا مختصرًا إذا تعذر عرض المادة المرئية.|Alternative materials|Provide a short text explanation if visual material cannot be shown.
+SADAQA|تسليم مهمة تطوعية|دوّن ما أتممته وما يحتاج متابعة دون كشف بيانات المستفيدين.|Volunteer handoff|Record completed and pending work without exposing beneficiaries.
+SADAQA|إلغاء موعد|أبلغ الأطراف عبر قناة متفق عليها وحدد خيار إعادة الجدولة.|Cancel a session|Notify participants through the agreed channel and offer rescheduling.
+SADAQA|مراجعة فرص التطوع|تحقق من الجهة والوصف والالتزام قبل الموافقة على فرصة.|Opportunity review|Verify organizer, description and commitment before accepting.
+SADAQA|عمل جماعي|قسّم الأدوار وحدّد مخرجًا مشتركًا وطريقة لتبادل الملفات.|Group volunteering|Assign roles, a shared output and a file exchange method.
+SADAQA|إتاحة الجلسة|اسأل عن احتياج الوصول وقدّم خيارات مناسبة للمواد والوقت.|Accessible session|Ask about accessibility needs and offer suitable material and timing options.
+SADAQA|توثيق نتيجة|سجّل المخرج الذي يمكن التحقق منه بدل ادعاء أثر غير مقاس.|Document a result|Record verifiable outputs rather than claiming unmeasured impact.
+SADAQA|تحسين مهارة المدرب|راجع سؤالًا لم يتضح للمتعلم وأعد صياغة شرحه.|Improve teaching|Review a confusing question and revise its explanation.
+SADAQA|إغلاق الالتزام|أكّد انتهاء العمل والمهام المتبقية واحفظ ملخصًا خاليًا من البيانات الحساسة.|Close a volunteer commitment|Confirm completion and outstanding tasks; retain a non-sensitive summary.
+BASIRA|الرمز ليس شهادة|معرّف المنتج لا يثبت الجودة أو الأصل أو سلامة الاستعمال بمفرده.|Identifier is not certification|A product identifier alone does not establish quality, origin or safe use.
+BASIRA|اسم المنتج الكامل|انسخ الاسم التجاري والوصف كما يظهران على العبوة دون استنتاج.|Full product name|Copy the commercial name and description as printed without inference.
+BASIRA|حجم العبوة|سجّل الوزن أو السعة ووحدتها قبل مقارنة السعر.|Package quantity|Record weight or volume and its unit before price comparison.
+BASIRA|تمييز الإصدار|قارن النكهة أو اللون أو الحجم لتجنب ربط سجل بعبوة مختلفة.|Variant identity|Compare flavor, color or size to avoid attaching the wrong record.
+BASIRA|رقم الدفعة|احفظ رمز الدفعة كما هو إذا كان مطلوبًا وميّزه من الباركود.|Batch code|Record the batch code as printed when needed; distinguish it from the barcode.
+BASIRA|الملصق متعدد اللغات|اختر النص المطابق للعبوة واذكر لغة النسخة المقتبسة.|Multilingual label|Use text matching the package and note the quoted language.
+BASIRA|تاريخ قراءة العبوة|أضف تاريخ الملاحظة لأن التصميم والمكونات قد تتغير.|Observation date|Date the observation because packaging and ingredients may change.
+BASIRA|بيانات ناقصة|اعرض الحقل على أنه غير معروف بدل ملئه بخانة تخمينية.|Missing data|Mark an absent field unknown instead of guessing it.
+BASIRA|مصدر معلومة|دوّن اسم المصدر ورابطه وتاريخ الاطلاع لكل ادعاء خارجي.|Information provenance|Record source name, URL and access date for external claims.
+BASIRA|اختلاف مصادر|اعرض الاختلاف ووقت الاطلاع ولا تختَر نتيجة اعتمادًا على عدد المصادر فقط.|Conflicting sources|Show disagreement and access dates; do not decide by source count alone.
+BASIRA|مقارنة بوحدة واحدة|وحّد وحدة الكمية قبل مقارنة القيم الرقمية المسجلة.|Comparable units|Normalize quantity units before comparing recorded numeric values.
+BASIRA|خطأ في المسح|أعد التقاط الرمز بإضاءة جيدة وقارنه بالأرقام المطبوعة.|Scan error|Rescan in good light and compare with printed digits.
+BASIRA|رمز غير مقروء|سجّل الرقم الظاهر يدويًا إن أمكن دون استنتاج الأرقام المفقودة.|Unreadable code|Enter visible digits manually when possible; never infer missing digits.
+BASIRA|صورة واضحة|التقط صورة مستقيمة للملصق من دون انعكاس أو تفاصيل شخصية.|Clear label photo|Capture the label straight on, without glare or personal details.
+BASIRA|مراجعة نص مستخرج|طابق النص المستخرج مع الملصق خصوصًا الأرقام والوحدات.|Extracted text review|Compare extracted text with the label, especially digits and units.
+BASIRA|وصف مكونات|انقل النص كما هو ولا تحوله تلقائيًا إلى حكم صحي.|Ingredients transcription|Transcribe the text without turning it automatically into a health verdict.
+BASIRA|تحذير العبوة|احتفظ بعبارة التحذير كما وردت وحدد مصدرها وتاريخه.|Package warning|Preserve the warning as written and identify source and date.
+BASIRA|بلد منشأ معلن|سجّل النص المعلن على العبوة ولا تستنتج بلد التصنيع من بادئة الرمز.|Declared origin|Record the package statement; do not infer manufacturing country from a barcode prefix.
+BASIRA|عنوان الشركة|ميّز عنوان الجهة المسؤولة عن التسويق من مكان تصنيع المنتج.|Company address|Distinguish a marketer's address from production location.
+BASIRA|سعر محلي|سجّل عملة السعر والمتجر والتاريخ ولا تعمم عينة واحدة.|Local price|Record currency, store and date; do not generalize one observation.
+BASIRA|العرض الترويجي|ميّز السعر المؤقت من السعر المعتاد وسجّل شروط العرض المعلنة.|Promotional price|Distinguish temporary and regular prices and record stated conditions.
+BASIRA|العبوة الجديدة|أنشئ ملاحظة جديدة عند تغير العبوة بدل محو الملاحظات السابقة.|New packaging|Create a new observation when packaging changes instead of deleting history.
+BASIRA|استعلام دون اتصال|ميّز نتيجة محفوظة سابقًا من نتيجة حديثة جلبت من الشبكة.|Offline lookup|Distinguish a cached result from a fresh network lookup.
+BASIRA|فشل الاستعلام|الاستجابة الفارغة لا تعني أن المنتج مزيف أو غير موجود عالميًا.|Lookup failure|An empty response does not establish that a product is fake or absent worldwide.
+BASIRA|رابط QR|اقرأ عنوان الوجهة قبل فتحه ولا تدخل معلومات حساسة في صفحة مجهولة.|QR destination|Inspect the destination before opening; avoid sensitive input on unknown pages.
+BASIRA|وصف نطاق البيانات|اعرض ما إذا كان الحقل بيانات عبوة أو ملاحظة شخصية أو مصدرًا خارجيًا.|Data scope|Label fields as package evidence, personal observation or external source.
+BASIRA|ترخيص صورة|تحقق من حق إعادة نشر الصورة ولا تفترض أن ظهورها في موقع يجيز نسخها.|Image permission|Verify redistribution permission; public visibility does not authorize copying.
+BASIRA|معلومة ملكية|ابحث عن وثيقة حديثة ومحددة للجهة قبل إسناد ملكية علامة تجارية.|Ownership evidence|Seek a current document identifying the entity before attributing brand ownership.
+BASIRA|ادعاء مقاطعة|ميّز الدليل الموثق من الرأي ولا تصنف المنتجات بلا أساس محدد.|Boycott claim|Distinguish documented evidence from opinion; avoid unsupported classification.
+BASIRA|سجل تعديل|احتفظ بسبب تصحيح بيانات المنتج ومصدر المعلومات الجديدة.|Correction history|Keep the correction reason and source for updated product information.
+BASIRA|مطابقة رقم المنتج|قارن رقم العبوة كاملًا مع رقم السجل بدل الاعتماد على تشابه الاسم.|Code matching|Compare the complete package code with the record, not just a similar name.
+BASIRA|وحدة الحصة|لا تخلط قيمة لحصة واحدة بقيمة لكل مئة وحدة وزن أو حجم.|Serving basis|Do not mix per-serving figures with values per hundred weight or volume units.
+BASIRA|كتابة اسم العلامة|احفظ الاسم كما يظهر مع تهجئة بديلة للبحث دون دمج العلامات تلقائيًا.|Brand spelling|Keep printed spelling and search aliases without automatically merging brands.
+BASIRA|التحقق من المصدر الأصلي|ارجع إلى الملصق أو الوثيقة الأصلية عند اقتباس ادعاء من مصدر ثانوي.|Primary product evidence|Consult original packaging or documents when a secondary source repeats a claim.
+BASIRA|لقطة مقارنة|سجّل تاريخ المقارنة ونطاقها وحقولها المفقودة كي يمكن مراجعتها.|Comparison snapshot|Record comparison date, scope and missing fields so it can be reviewed.
+AQL|الفرضية|اقتراح قابل للاختبار يربط توقعًا بدليل يمكن جمعه.|Hypothesis|A testable proposal connecting a prediction with evidence that can be collected.
+AQL|الملاحظة|وصف لما قيس أو شوهد، يختلف عن تفسير سبب حدوثه.|Observation|A description of what was measured or observed, distinct from explanation.
+AQL|العينة|جزء من مجموعة يُدرس لفهمها؛ طريقة الاختيار تؤثر في التمثيل.|Sample|A subset studied to understand a population; selection affects representativeness.
+AQL|المتغير المستقل|عامل يُغيّر أو يُقارن في دراسة لفحص ارتباطه بنتيجة.|Independent variable|A factor varied or compared to investigate its relation to an outcome.
+AQL|المتغير التابع|النتيجة التي تقاس في دراسة مقارنة.|Dependent variable|The outcome measured in a comparative study.
+AQL|مجموعة مقارنة|مجموعة مرجعية تساعد في فصل أثر التدخل عن عوامل أخرى.|Comparison group|A reference group that helps distinguish intervention effects from other factors.
+AQL|الارتباط والسببية|تزامن متغيرين لا يثبت أن أحدهما سبب الآخر.|Correlation and causation|Variables moving together do not establish that one causes the other.
+AQL|قابلية التكرار|توثيق الخطوات والظروف يتيح إعادة التجربة وفحص النتائج.|Repeatability|Documenting steps and conditions enables repetition and examination.
+AQL|حدود القياس|لكل أداة دقة ونطاق؛ لا تكتب منازل عشرية أكثر مما يدعمه القياس.|Measurement limits|Every instrument has accuracy and range; avoid unsupported decimal precision.
+AQL|المصدر الأولي|شهادة أو وثيقة أو نتيجة مباشرة من الحدث أو الدراسة نفسها.|Primary source|Direct evidence or documentation from the event or original study.
+AQL|المصدر الثانوي|مادة تشرح أو تحلل مصادر أولية ويجب تتبع إسنادها.|Secondary source|Material interpreting primary sources whose attribution should be traceable.
+AQL|الاقتباس|انقل الجزء المحدد بوضوح وانسبه إلى صاحبه ضمن حدود الإذن.|Quotation|Clearly identify quoted material and attribute it within applicable permission.
+AQL|إعادة الصياغة|عبّر عن المعنى بأسلوبك مع إسناد الفكرة إلى مصدرها عند الحاجة.|Paraphrase|Express the meaning in your own words while crediting its source when needed.
+AQL|فهرس الموضوعات|قائمة مرتبة تربط الكلمات المهمة بمواضعها في مجموعة وثائق.|Subject index|An organized list linking important terms to locations in documents.
+AQL|البيانات الوصفية|معلومات تصف المادة، مثل عنوانها ومؤلفها وتاريخها وترخيصها.|Metadata|Information describing material, such as title, creator, date and license.
+AQL|معرّف دائم|مرجع ثابت لمادة يساعد في تمييزها حتى إن تغير موضعها.|Persistent identifier|A stable reference distinguishing an item even if its location changes.
+AQL|المراجعة النظيرة|فحص عمل علمي على يد مختصين؛ لا يضمن وحده صحة كل نتيجة.|Peer review|Examination of research by specialists; it alone cannot guarantee every finding.
+AQL|التحيز في الاختيار|ينشأ عندما تؤثر طريقة اختيار البيانات على تمثيل المجموعة.|Selection bias|Occurs when data selection affects how well the population is represented.
+AQL|السياق التاريخي|الزمن والظروف المحيطة بحدث تساعد في فهم وثائقه وتفسيره.|Historical context|Time and circumstances help interpret an event and its records.
+AQL|الخط الزمني|تسلسل أحداث بحسب تاريخها مع تمييز التواريخ غير المؤكدة.|Timeline|An ordered sequence of events distinguishing uncertain dates.
+AQL|الوسيط الحسابي|رتّب القيم وخذ الوسطى؛ للعدد الزوجي خذ متوسط القيمتين الوسطيتين.|Median|Sort values and take the middle; for an even count average the middle pair.
+AQL|المنوال|القيمة الأكثر تكرارًا في مجموعة وقد توجد أكثر من قيمة منوالية.|Mode|The most frequent value; a dataset may have multiple modes.
+AQL|المدى|الفرق بين أكبر قيمة وأصغر قيمة في قائمة رقمية غير فارغة.|Range|The difference between maximum and minimum in a nonempty numeric list.
+AQL|النسبة|مقارنة بين كميتين بقسمة إحداهما على الأخرى إذا كان المقسوم عليه غير صفر.|Ratio|A comparison by division when the denominator is nonzero.
+AQL|المقياس على الخريطة|نسبة تربط المسافة على الرسم بالمسافة الحقيقية وفق وحدة محددة.|Map scale|A ratio relating map distance to actual distance in specified units.
+AQL|المساحة|قياس امتداد سطح ثنائي الأبعاد بوحدات مربعة.|Area|The extent of a two-dimensional surface measured in square units.
+AQL|الحجم الهندسي|قياس الحيز ثلاثي الأبعاد بوحدات مكعبة.|Volume|Three-dimensional space measured in cubic units.
+AQL|الكتلة|كمية فيزيائية تقاس بالكيلوغرام في النظام الدولي.|Mass|A physical quantity measured in kilograms in SI.
+AQL|الكثافة|الكتلة مقسومة على الحجم؛ تختلف الوحدات باختلاف مقياسهما.|Density|Mass divided by volume, with units determined by both quantities.
+AQL|السرعة المتوسطة|المسافة الكلية مقسومة على الزمن الكلي غير الصفري.|Average speed|Total distance divided by nonzero total time.
+AQL|الطاقة|كمية فيزيائية تُقاس بالجول ويمكن انتقالها أو تحولها بين أشكال.|Energy|A physical quantity measured in joules that can transfer or change form.
+AQL|الحرارة ودرجة الحرارة|الحرارة انتقال طاقة بسبب فرق درجة الحرارة؛ درجة الحرارة مقياس للحالة الحرارية.|Heat and temperature|Heat is energy transfer due to temperature difference; temperature measures thermal state.
+AQL|التبخر|انتقال جزيئات من سطح سائل إلى الطور الغازي.|Evaporation|Transfer of molecules from a liquid surface into the gaseous phase.
+AQL|التكاثف|تحول مادة من الحالة الغازية إلى السائلة.|Condensation|A change from gas to liquid.
+AQL|الانصهار|تحول مادة من الحالة الصلبة إلى السائلة.|Melting|A change from solid to liquid.
+AQL|التجمد|تحول مادة من الحالة السائلة إلى الصلبة.|Freezing|A change from liquid to solid.
+AQL|المحلول|خليط متجانس من مذاب ومذيب.|Solution|A homogeneous mixture of solute and solvent.
+AQL|المخلوط|مادتان أو أكثر ممزوجة دون اشتراط اتحاد كيميائي بينها.|Mixture|Two or more substances combined without necessarily forming chemical bonds between them.
+AQL|الذرة|وحدة من عنصر تحتفظ بهويته الكيميائية، لها نواة وإلكترونات.|Atom|A unit of an element retaining its chemical identity, with a nucleus and electrons.
+AQL|الجزيء|مجموعة ذرات مرتبطة كيميائيًا تشكل وحدة مميزة.|Molecule|A distinct unit of chemically bonded atoms.
+AQL|الدورة المائية|حركة الماء بين الجو والسطح والتربة عبر عمليات مثل التبخر والهطول.|Water cycle|Movement of water among atmosphere, surface and soil through processes such as evaporation and precipitation.
+AQL|الهطول|وصول الماء من الغلاف الجوي إلى السطح كالمطر أو الثلج.|Precipitation|Water falling from the atmosphere to the surface as rain, snow or other forms.
+AQL|الطقس والمناخ|الطقس حالة الجو خلال وقت قصير؛ المناخ أنماطها على مدد طويلة.|Weather and climate|Weather describes short-term atmospheric conditions; climate describes long-term patterns.
+AQL|خطوط العرض|إحداثيات زاوية تحدد الموضع شمال خط الاستواء أو جنوبه.|Latitude|Angular coordinates defining position north or south of the equator.
+AQL|خطوط الطول|إحداثيات زاوية شرق خط الطول المرجعي أو غربه.|Longitude|Angular coordinates east or west of the reference meridian.
+AQL|السلسلة الغذائية|تمثيل لتتابع انتقال الطاقة بين كائنات عبر التغذي.|Food chain|A representation of energy transfer among organisms through feeding.
+AQL|النظام البيئي|مجتمع الكائنات وتفاعلاته مع البيئة المادية المحيطة.|Ecosystem|A community of organisms interacting with its physical environment.
+AQL|التنوع الحيوي|تنوع الكائنات على مستويات مثل الجينات والأنواع والأنظمة البيئية.|Biodiversity|Variety of life at levels such as genes, species and ecosystems.
+AQL|الموطن|البيئة التي يعيش فيها كائن وتوفر ظروف وجوده.|Habitat|The environment where an organism lives and finds conditions for survival.
+AQL|التمثيل الضوئي|عملية تستخدم فيها كائنات معينة الضوء لصنع مركبات عضوية من مصادر غير عضوية.|Photosynthesis|A process in certain organisms using light to make organic compounds from inorganic sources.
+AQL|الجذر النباتي|عضو يثبت كثيرًا من النباتات ويمتص الماء والأملاح من الوسط.|Plant root|An organ that anchors many plants and absorbs water and minerals from their surroundings.
+AQL|التلقيح النباتي|انتقال حبوب اللقاح إلى الأجزاء المناسبة للتكاثر في النباتات البذرية.|Pollination|Transfer of pollen to reproductive structures in seed plants.
+AQL|الصوت|موجة ميكانيكية تنتقل عبر وسط مادي.|Sound|A mechanical wave traveling through a material medium.
+AQL|الضوء المرئي|النطاق من الإشعاع الكهرومغناطيسي الذي تستطيع العين البشرية إدراكه.|Visible light|The range of electromagnetic radiation perceptible to the human eye.
+AQL|الانعكاس|ارتداد موجة عند سطح فاصل أو حد بين وسطين.|Reflection|The return of a wave at a boundary or interface.
+AQL|الانكسار|تغير اتجاه انتشار موجة عند عبور حد تتغير عنده سرعتها بزاوية غير عمودية.|Refraction|A change in wave direction across a speed-changing boundary at non-normal incidence.
+AQL|المغناطيس|جسم يولّد مجالًا مغناطيسيًا ويتفاعل مع مواد ومجالات معينة.|Magnet|An object producing a magnetic field and interacting with certain materials and fields.
+AQL|الدائرة الكهربائية|مسار يمكن أن يسري فيه تيار عندما تتوافر شروطه.|Electric circuit|A path in which current can flow when its necessary conditions are met.
+AQL|الموصل والعازل|الموصل يسمح بانتقال الشحنة بسهولة نسبية، بينما يعيق العازل ذلك.|Conductor and insulator|A conductor permits relatively easy charge movement; an insulator resists it.
+AQL|الاحتكاك|قوة تعارض الحركة النسبية أو ميلها بين سطحين متلامسين.|Friction|A force opposing relative motion or its tendency between contacting surfaces.
+AQL|الخوارزمية|سلسلة خطوات محددة لمعالجة مشكلة أو إنتاج نتيجة.|Algorithm|A defined sequence of steps for solving a problem or producing a result.
+AQL|قاعدة البيانات|مجموعة بيانات منظمة بإمكانات تخزين واسترجاع ومعالجة.|Database|An organized collection of data supporting storage, retrieval and processing.
+AQL|المفتاح الأساسي|حقل أو مجموعة حقول تميز سجلًا بشكل فريد داخل جدول.|Primary key|A field or set of fields uniquely identifying a row within a table.
+AQL|الفهرس الرقمي|بنية تساعد في تسريع العثور على سجلات بتكلفة تخزين وصيانة.|Digital index|A structure speeding record lookup with storage and maintenance costs.
+AQL|صيغة CSV|ملف نصي جدولي تفصل حقوله فواصل وفق قواعد اقتباس محددة.|CSV format|A text-based table with comma-separated fields following quoting conventions.
+AQL|ترميز UTF-8|طريقة لترميز محارف Unicode إلى بايتات بأطوال متغيرة.|UTF-8 encoding|A variable-length byte encoding of Unicode characters.
+AQL|بصمة الملف|قيمة تحسب من محتواه للتحقق من تغيره؛ ليست تشفيرًا قابلًا للفك.|File hash|A value computed from content to detect changes; it is not reversible encryption.
+AQL|التوقيع الرقمي|آلية بمفتاح خاص وعام لفحص ارتباط رسالة بالمفتاح وسلامة محتواها.|Digital signature|A private/public key mechanism to verify message integrity and association with a key.
+AQL|المصادقة|التحقق من هوية طرف قبل التعامل مع الطلبات المرتبطة به.|Authentication|Verification of an actor's identity before handling its associated requests.
+AQL|التفويض|تحديد ما يحق للهوية فعله بعد التحقق من هويتها.|Authorization|Determining what an identity is allowed to do.
+AQL|المزامنة|مواءمة بيانات نسخ متعددة وفق قواعد تحديث وحل تعارض.|Synchronization|Aligning multiple data copies using update and conflict-resolution rules.
+AQL|تعارض سجل|حالة تتغير فيها نسختان بشكل يحتاج اختيارًا أو دمجًا موثقًا.|Record conflict|A situation where changed copies require a documented choice or merge.
+AQL|الذاكرة المؤقتة|نسخة سريعة الوصول قد تصبح قديمة وتحتاج سياسة تحديث.|Cache|A quickly accessible copy that may become stale and require refresh rules.
+AQL|المصدر المفتوح للبيانات|توافر البيانات مع ترخيص واضح لإعادة الاستخدام، وليس مجرد ظهورها للعامة.|Open data|Data available under clear reuse permission, not merely public visibility.
+AQL|نموذج تعلم آلي|نظام يستخلص أنماطًا من بيانات أو أمثلة لإنتاج توقعات أو مخرجات.|Machine learning model|A system deriving patterns from data or examples to produce predictions or outputs.
+AQL|بيانات التدريب|الأمثلة المستخدمة لتعلم نموذج؛ جودتها تؤثر في نتائجه.|Training data|Examples used for model learning; their quality affects outputs.
+AQL|اختبار مستقل|مجموعة لم تستخدم لضبط النموذج تفحص سلوكه على أمثلة جديدة.|Independent test|A set not used for model tuning that examines behavior on new examples.
+AQL|عدم اليقين|حدود ما نعرفه عن نتيجة؛ ينبغي التصريح بها بدل الجزم بلا دليل.|Uncertainty|Limits of what is known about an outcome, which should be stated rather than hidden.
+AQL|التحقق البشري|مراجعة الشخص لنتيجة آلية بمقارنتها بدليل أو معيار واضح.|Human verification|A person's review of an automated output against evidence or a defined criterion.
+AQL|إتاحة المعلومات|تصميم المحتوى ليكون قابلًا للاستخدام بوسائل متنوعة كالنص وقارئ الشاشة.|Information accessibility|Designing content for different access methods such as text and screen readers.

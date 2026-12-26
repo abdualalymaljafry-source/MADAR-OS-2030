@@ -1,83 +1,83 @@
 {
   "content": {
-    "bytes": 27896,
-    "cards": 143,
+    "bytes": 164060,
+    "cards": 940,
     "header_bytes": 17,
     "kinds": {
       "CHECKLIST": 16,
-      "FLASHCARD": 92,
-      "GUIDE": 35
+      "FLASHCARD": 649,
+      "GUIDE": 275
     },
     "section_bytes": {
-      "AMANAH": 1844,
-      "AQL": 6380,
-      "BASIRA": 2031,
-      "IKTIFA": 1622,
-      "LISAN": 10232,
-      "MADRASA": 983,
-      "NAHDA": 1493,
-      "SADAQA": 1622,
-      "WAQF": 1672
+      "AMANAH": 8420,
+      "AQL": 24753,
+      "BASIRA": 10737,
+      "IKTIFA": 9917,
+      "LISAN": 71502,
+      "MADRASA": 18538,
+      "NAHDA": 7555,
+      "SADAQA": 6377,
+      "WAQF": 6244
     },
     "section_kinds": {
       "AMANAH": {
         "CHECKLIST": 2,
         "FLASHCARD": 0,
-        "GUIDE": 3
+        "GUIDE": 28
       },
       "AQL": {
         "CHECKLIST": 1,
         "FLASHCARD": 0,
-        "GUIDE": 19
+        "GUIDE": 99
       },
       "BASIRA": {
         "CHECKLIST": 1,
         "FLASHCARD": 0,
-        "GUIDE": 4
+        "GUIDE": 39
       },
       "IKTIFA": {
         "CHECKLIST": 3,
         "FLASHCARD": 0,
-        "GUIDE": 2
+        "GUIDE": 37
       },
       "LISAN": {
         "CHECKLIST": 0,
-        "FLASHCARD": 85,
+        "FLASHCARD": 500,
         "GUIDE": 0
       },
       "MADRASA": {
         "CHECKLIST": 0,
-        "FLASHCARD": 7,
+        "FLASHCARD": 149,
         "GUIDE": 1
       },
       "NAHDA": {
         "CHECKLIST": 3,
         "FLASHCARD": 0,
-        "GUIDE": 2
+        "GUIDE": 27
       },
       "SADAQA": {
         "CHECKLIST": 3,
         "FLASHCARD": 0,
-        "GUIDE": 2
+        "GUIDE": 22
       },
       "WAQF": {
         "CHECKLIST": 3,
         "FLASHCARD": 0,
-        "GUIDE": 2
+        "GUIDE": 22
       }
     },
     "sections": {
-      "AMANAH": 5,
-      "AQL": 20,
-      "BASIRA": 5,
-      "IKTIFA": 5,
-      "LISAN": 85,
-      "MADRASA": 8,
-      "NAHDA": 5,
-      "SADAQA": 5,
-      "WAQF": 5
+      "AMANAH": 30,
+      "AQL": 100,
+      "BASIRA": 40,
+      "IKTIFA": 40,
+      "LISAN": 500,
+      "MADRASA": 150,
+      "NAHDA": 30,
+      "SADAQA": 25,
+      "WAQF": 25
     },
-    "sha256": "81c5395224143584781fb26a504327b0d78ac50481bb987ba1a2973b49248486"
+    "sha256": "8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e"
   },
   "runtime": {
     "distinct_drill_prompts": 144,

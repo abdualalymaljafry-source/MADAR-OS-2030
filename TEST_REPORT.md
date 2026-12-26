@@ -1,3 +1,40 @@
+# MADAR OS 2030 — P0-2 test report
+Date: 2026-12-26. Base d8f70fdd8215d4d97e79ce9ad96976c8607e6ae0.
+
+## Actual host QA
+Commands executed from project root:
+```sh
+mkdir -p p02-classes
+java -m jdk.compiler/com.sun.tools.javac.Main -source 17 -target 17 -d p02-classes core/src/main/java/com/madar/core/*.java core/src/test/java/com/madar/core/*.java
+java -cp p02-classes com.madar.core.CoreSmoke
+java -cp p02-classes com.madar.core.StarterCatalogSmoke
+java -cp p02-classes com.madar.core.SectionToolsSmoke
+java -cp p02-classes com.madar.core.SectionToolsInventory > p02-classes/runtime-inventory.json
+python3 scripts/check_starter_content.py --runtime-report p02-classes/runtime-inventory.json --write-inventory
+python3 scripts/check_starter_content.py --runtime-report p02-classes/runtime-inventory.json
+python3 scripts/expand_starter_content.py
+python3 -m unittest discover -s tests -v
+sh -n scripts/test_core.sh
+python3 scripts/check_recovery_readiness.py
+```
+Observed excerpts:
+```text
+warning: [options] system modules path not set in conjunction with -source 17
+PASS 28 Java host domain and backup checks
+StarterCatalogSmoke: coverage, Arabic/English search, scope, malformed header, empty, duplicate and unknown section passed; 940 actual cards.
+PASS 309 SectionTools checks
+P0-2 source verified: 940 cards, 164060 bytes; baseline intact
+Ran 68 tests in 0.690s
+
+OK
+APK export blocked: licensed_product_catalog_and_provenance, real_translation_knowledge_and_advanced_workflows, android_offline_ui_storage_upgrade_device_acceptance, privacy_security_and_distribution_review
+readiness exit=1
+```
+Inventory verified true, runtime verified true, APK verified false. Content SHA-256 8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e. Added eight Python tests: reproducibility and unchanged baseline; targets and budgets; group counts; arithmetic equation verification; arithmetic prompt verification; reverse language pair; duplicate normalized prompt rejection; changed baseline rejection. Existing 60 tests retained. Arithmetic examples are generated, not a national curriculum. Normalized prompt and exact content deduplication are not proof of semantic uniqueness or editorial quality.
+
+Host toolchain uses Java 21 compiler module with -source/-target 17, not full JDK --release path. Gradle, Android SDK and emulator unavailable in this workspace. Device startup/search UI, APK, runtime performance, external APIs, production signing, security review and independent human language/content validation were NOT performed. No CircleCI run. The release check returning 1 is intentional (fail closed).
+
+## Historical P0-1 report (not current counts)
 # MADAR v0.5 P0 — host verification
 Date: 2026-12-26.
 Scope: reviewed source baseline b53fa4b59f1a32b34deddd3985ed49b44520aec8 plus P0 inventory/validation changes. Full Android toolchain unavailable; Java 21 compiler module available but javac wrapper/ct.sym, Gradle and Android SDK are not available. No APK was created and no CircleCI workflow was started.

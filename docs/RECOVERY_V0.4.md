@@ -34,3 +34,6 @@ The debug APK delivered by CircleCI v0.3 was 10,898,236 bytes, and its archive c
 
 ## v0.5 P0 follow-up (statistics only)
 The 143-card source asset is unchanged. A deterministic inventory is generated from its actual UTF-8 bytes and compiled SectionTools runtime; committed inventory is validated during host QA and content export checks. Historical 53/53 host Python results refer to v0.4; current results are in TEST_REPORT.md. Device and production gates remain blocked. No new content, APK, or Android build was produced in this phase.
+
+## v0.5 P0-2 (bundled source expansion)
+940 total bilingual editorial cards, 164,060 bytes, original 143 unchanged. See DATA_SOURCES.md, LICENSE_REPORT.md, config/content-inventory.json and TEST_REPORT.md at repository root. No external dataset or Android production release approved. The preceding 53/143 figures are historical.

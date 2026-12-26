@@ -142,3 +142,800 @@ AQL	knowledge-012	GUIDE	التشفير وكلمة المرور	التشفير ي
 AQL	knowledge-013	GUIDE	المصادر المفتوحة	شيفرة المصدر المتاحة قد تخضع لشروط ترخيص متنوعة. افحص الترخيص قبل إعادة التوزيع.	Open source	Available source code can have different license terms. Check the license before redistribution.
 AQL	knowledge-014	GUIDE	الفرق بين الرمز الشريطي وQR	الرمز الشريطي الخطي يستخدم خطوطًا متوازية، بينما QR يمثل المعلومات في شبكة ثنائية الأبعاد.	Barcode vs QR	A linear barcode uses parallel lines, while QR encodes information in a two-dimensional grid.
 AQL	knowledge-015	GUIDE	مبدأ أقل صلاحية	اطلب فقط الصلاحيات اللازمة للوظيفة المحددة، وتجنب الوصول غير الضروري.	Least privilege	Request only permissions needed for the specific function and avoid unnecessary access.
+LISAN	p02-vocab-001-1	FLASHCARD	جواز السفر	the passport	the passport	جواز السفر
+LISAN	p02-vocab-001-2	FLASHCARD	أحتاج إلى جواز السفر	I need the passport	I need the passport	أحتاج إلى جواز السفر
+LISAN	p02-vocab-001-3	FLASHCARD	أين يمكنني العثور على جواز السفر؟	Where can I find the passport?	Where can I find the passport?	أين يمكنني العثور على جواز السفر؟
+LISAN	p02-vocab-001-4	FLASHCARD	هل لديك جواز السفر؟	Do you have the passport?	Do you have the passport?	هل لديك جواز السفر؟
+LISAN	p02-vocab-001-5	FLASHCARD	أبحث عن جواز السفر	I am looking for the passport	I am looking for the passport	أبحث عن جواز السفر
+LISAN	p02-vocab-002-1	FLASHCARD	التذكرة	the ticket	the ticket	التذكرة
+LISAN	p02-vocab-002-2	FLASHCARD	أحتاج إلى التذكرة	I need the ticket	I need the ticket	أحتاج إلى التذكرة
+LISAN	p02-vocab-002-3	FLASHCARD	أين يمكنني العثور على التذكرة؟	Where can I find the ticket?	Where can I find the ticket?	أين يمكنني العثور على التذكرة؟
+LISAN	p02-vocab-002-4	FLASHCARD	هل لديك التذكرة؟	Do you have the ticket?	Do you have the ticket?	هل لديك التذكرة؟
+LISAN	p02-vocab-002-5	FLASHCARD	أبحث عن التذكرة	I am looking for the ticket	I am looking for the ticket	أبحث عن التذكرة
+LISAN	p02-vocab-003-1	FLASHCARD	حقيبة السفر	the suitcase	the suitcase	حقيبة السفر
+LISAN	p02-vocab-003-2	FLASHCARD	أحتاج إلى حقيبة السفر	I need the suitcase	I need the suitcase	أحتاج إلى حقيبة السفر
+LISAN	p02-vocab-003-3	FLASHCARD	أين يمكنني العثور على حقيبة السفر؟	Where can I find the suitcase?	Where can I find the suitcase?	أين يمكنني العثور على حقيبة السفر؟
+LISAN	p02-vocab-003-4	FLASHCARD	هل لديك حقيبة السفر؟	Do you have the suitcase?	Do you have the suitcase?	هل لديك حقيبة السفر؟
+LISAN	p02-vocab-003-5	FLASHCARD	أبحث عن حقيبة السفر	I am looking for the suitcase	I am looking for the suitcase	أبحث عن حقيبة السفر
+LISAN	p02-vocab-004-1	FLASHCARD	بطاقة الصعود	the boarding pass	the boarding pass	بطاقة الصعود
+LISAN	p02-vocab-004-2	FLASHCARD	أحتاج إلى بطاقة الصعود	I need the boarding pass	I need the boarding pass	أحتاج إلى بطاقة الصعود
+LISAN	p02-vocab-004-3	FLASHCARD	أين يمكنني العثور على بطاقة الصعود؟	Where can I find the boarding pass?	Where can I find the boarding pass?	أين يمكنني العثور على بطاقة الصعود؟
+LISAN	p02-vocab-004-4	FLASHCARD	هل لديك بطاقة الصعود؟	Do you have the boarding pass?	Do you have the boarding pass?	هل لديك بطاقة الصعود؟
+LISAN	p02-vocab-004-5	FLASHCARD	أبحث عن بطاقة الصعود	I am looking for the boarding pass	I am looking for the boarding pass	أبحث عن بطاقة الصعود
+LISAN	p02-vocab-005-1	FLASHCARD	الرصيف	the platform	the platform	الرصيف
+LISAN	p02-vocab-005-2	FLASHCARD	أحتاج إلى الرصيف	I need the platform	I need the platform	أحتاج إلى الرصيف
+LISAN	p02-vocab-005-3	FLASHCARD	أين يمكنني العثور على الرصيف؟	Where can I find the platform?	Where can I find the platform?	أين يمكنني العثور على الرصيف؟
+LISAN	p02-vocab-005-4	FLASHCARD	هل لديك الرصيف؟	Do you have the platform?	Do you have the platform?	هل لديك الرصيف؟
+LISAN	p02-vocab-005-5	FLASHCARD	أبحث عن الرصيف	I am looking for the platform	I am looking for the platform	أبحث عن الرصيف
+LISAN	p02-vocab-006-1	FLASHCARD	جدول المواعيد	the timetable	the timetable	جدول المواعيد
+LISAN	p02-vocab-006-2	FLASHCARD	أحتاج إلى جدول المواعيد	I need the timetable	I need the timetable	أحتاج إلى جدول المواعيد
+LISAN	p02-vocab-006-3	FLASHCARD	أين يمكنني العثور على جدول المواعيد؟	Where can I find the timetable?	Where can I find the timetable?	أين يمكنني العثور على جدول المواعيد؟
+LISAN	p02-vocab-006-4	FLASHCARD	هل لديك جدول المواعيد؟	Do you have the timetable?	Do you have the timetable?	هل لديك جدول المواعيد؟
+LISAN	p02-vocab-006-5	FLASHCARD	أبحث عن جدول المواعيد	I am looking for the timetable	I am looking for the timetable	أبحث عن جدول المواعيد
+LISAN	p02-vocab-007-1	FLASHCARD	الخريطة	the map	the map	الخريطة
+LISAN	p02-vocab-007-2	FLASHCARD	أحتاج إلى الخريطة	I need the map	I need the map	أحتاج إلى الخريطة
+LISAN	p02-vocab-007-3	FLASHCARD	أين يمكنني العثور على الخريطة؟	Where can I find the map?	Where can I find the map?	أين يمكنني العثور على الخريطة؟
+LISAN	p02-vocab-007-4	FLASHCARD	هل لديك الخريطة؟	Do you have the map?	Do you have the map?	هل لديك الخريطة؟
+LISAN	p02-vocab-007-5	FLASHCARD	أبحث عن الخريطة	I am looking for the map	I am looking for the map	أبحث عن الخريطة
+LISAN	p02-vocab-008-1	FLASHCARD	العنوان	the address	the address	العنوان
+LISAN	p02-vocab-008-2	FLASHCARD	أحتاج إلى العنوان	I need the address	I need the address	أحتاج إلى العنوان
+LISAN	p02-vocab-008-3	FLASHCARD	أين يمكنني العثور على العنوان؟	Where can I find the address?	Where can I find the address?	أين يمكنني العثور على العنوان؟
+LISAN	p02-vocab-008-4	FLASHCARD	هل لديك العنوان؟	Do you have the address?	Do you have the address?	هل لديك العنوان؟
+LISAN	p02-vocab-008-5	FLASHCARD	أبحث عن العنوان	I am looking for the address	I am looking for the address	أبحث عن العنوان
+LISAN	p02-vocab-009-1	FLASHCARD	تذكرة الدخول	the entrance ticket	the entrance ticket	تذكرة الدخول
+LISAN	p02-vocab-009-2	FLASHCARD	أحتاج إلى تذكرة الدخول	I need the entrance ticket	I need the entrance ticket	أحتاج إلى تذكرة الدخول
+LISAN	p02-vocab-009-3	FLASHCARD	أين يمكنني العثور على تذكرة الدخول؟	Where can I find the entrance ticket?	Where can I find the entrance ticket?	أين يمكنني العثور على تذكرة الدخول؟
+LISAN	p02-vocab-009-4	FLASHCARD	هل لديك تذكرة الدخول؟	Do you have the entrance ticket?	Do you have the entrance ticket?	هل لديك تذكرة الدخول؟
+LISAN	p02-vocab-009-5	FLASHCARD	أبحث عن تذكرة الدخول	I am looking for the entrance ticket	I am looking for the entrance ticket	أبحث عن تذكرة الدخول
+LISAN	p02-vocab-010-1	FLASHCARD	الحجز	the reservation	the reservation	الحجز
+LISAN	p02-vocab-010-2	FLASHCARD	أحتاج إلى الحجز	I need the reservation	I need the reservation	أحتاج إلى الحجز
+LISAN	p02-vocab-010-3	FLASHCARD	أين يمكنني العثور على الحجز؟	Where can I find the reservation?	Where can I find the reservation?	أين يمكنني العثور على الحجز؟
+LISAN	p02-vocab-010-4	FLASHCARD	هل لديك الحجز؟	Do you have the reservation?	Do you have the reservation?	هل لديك الحجز؟
+LISAN	p02-vocab-010-5	FLASHCARD	أبحث عن الحجز	I am looking for the reservation	I am looking for the reservation	أبحث عن الحجز
+LISAN	p02-vocab-011-1	FLASHCARD	مفتاح الغرفة	the room key	the room key	مفتاح الغرفة
+LISAN	p02-vocab-011-2	FLASHCARD	أحتاج إلى مفتاح الغرفة	I need the room key	I need the room key	أحتاج إلى مفتاح الغرفة
+LISAN	p02-vocab-011-3	FLASHCARD	أين يمكنني العثور على مفتاح الغرفة؟	Where can I find the room key?	Where can I find the room key?	أين يمكنني العثور على مفتاح الغرفة؟
+LISAN	p02-vocab-011-4	FLASHCARD	هل لديك مفتاح الغرفة؟	Do you have the room key?	Do you have the room key?	هل لديك مفتاح الغرفة؟
+LISAN	p02-vocab-011-5	FLASHCARD	أبحث عن مفتاح الغرفة	I am looking for the room key	I am looking for the room key	أبحث عن مفتاح الغرفة
+LISAN	p02-vocab-012-1	FLASHCARD	البطانية	the blanket	the blanket	البطانية
+LISAN	p02-vocab-012-2	FLASHCARD	أحتاج إلى البطانية	I need the blanket	I need the blanket	أحتاج إلى البطانية
+LISAN	p02-vocab-012-3	FLASHCARD	أين يمكنني العثور على البطانية؟	Where can I find the blanket?	Where can I find the blanket?	أين يمكنني العثور على البطانية؟
+LISAN	p02-vocab-012-4	FLASHCARD	هل لديك البطانية؟	Do you have the blanket?	Do you have the blanket?	هل لديك البطانية؟
+LISAN	p02-vocab-012-5	FLASHCARD	أبحث عن البطانية	I am looking for the blanket	I am looking for the blanket	أبحث عن البطانية
+LISAN	p02-vocab-013-1	FLASHCARD	الوسادة	the pillow	the pillow	الوسادة
+LISAN	p02-vocab-013-2	FLASHCARD	أحتاج إلى الوسادة	I need the pillow	I need the pillow	أحتاج إلى الوسادة
+LISAN	p02-vocab-013-3	FLASHCARD	أين يمكنني العثور على الوسادة؟	Where can I find the pillow?	Where can I find the pillow?	أين يمكنني العثور على الوسادة؟
+LISAN	p02-vocab-013-4	FLASHCARD	هل لديك الوسادة؟	Do you have the pillow?	Do you have the pillow?	هل لديك الوسادة؟
+LISAN	p02-vocab-013-5	FLASHCARD	أبحث عن الوسادة	I am looking for the pillow	I am looking for the pillow	أبحث عن الوسادة
+LISAN	p02-vocab-014-1	FLASHCARD	المنشفة	the towel	the towel	المنشفة
+LISAN	p02-vocab-014-2	FLASHCARD	أحتاج إلى المنشفة	I need the towel	I need the towel	أحتاج إلى المنشفة
+LISAN	p02-vocab-014-3	FLASHCARD	أين يمكنني العثور على المنشفة؟	Where can I find the towel?	Where can I find the towel?	أين يمكنني العثور على المنشفة؟
+LISAN	p02-vocab-014-4	FLASHCARD	هل لديك المنشفة؟	Do you have the towel?	Do you have the towel?	هل لديك المنشفة؟
+LISAN	p02-vocab-014-5	FLASHCARD	أبحث عن المنشفة	I am looking for the towel	I am looking for the towel	أبحث عن المنشفة
+LISAN	p02-vocab-015-1	FLASHCARD	الصابون	the soap	the soap	الصابون
+LISAN	p02-vocab-015-2	FLASHCARD	أحتاج إلى الصابون	I need the soap	I need the soap	أحتاج إلى الصابون
+LISAN	p02-vocab-015-3	FLASHCARD	أين يمكنني العثور على الصابون؟	Where can I find the soap?	Where can I find the soap?	أين يمكنني العثور على الصابون؟
+LISAN	p02-vocab-015-4	FLASHCARD	هل لديك الصابون؟	Do you have the soap?	Do you have the soap?	هل لديك الصابون؟
+LISAN	p02-vocab-015-5	FLASHCARD	أبحث عن الصابون	I am looking for the soap	I am looking for the soap	أبحث عن الصابون
+LISAN	p02-vocab-016-1	FLASHCARD	فرشاة الأسنان	the toothbrush	the toothbrush	فرشاة الأسنان
+LISAN	p02-vocab-016-2	FLASHCARD	أحتاج إلى فرشاة الأسنان	I need the toothbrush	I need the toothbrush	أحتاج إلى فرشاة الأسنان
+LISAN	p02-vocab-016-3	FLASHCARD	أين يمكنني العثور على فرشاة الأسنان؟	Where can I find the toothbrush?	Where can I find the toothbrush?	أين يمكنني العثور على فرشاة الأسنان؟
+LISAN	p02-vocab-016-4	FLASHCARD	هل لديك فرشاة الأسنان؟	Do you have the toothbrush?	Do you have the toothbrush?	هل لديك فرشاة الأسنان؟
+LISAN	p02-vocab-016-5	FLASHCARD	أبحث عن فرشاة الأسنان	I am looking for the toothbrush	I am looking for the toothbrush	أبحث عن فرشاة الأسنان
+LISAN	p02-vocab-017-1	FLASHCARD	الشامبو	the shampoo	the shampoo	الشامبو
+LISAN	p02-vocab-017-2	FLASHCARD	أحتاج إلى الشامبو	I need the shampoo	I need the shampoo	أحتاج إلى الشامبو
+LISAN	p02-vocab-017-3	FLASHCARD	أين يمكنني العثور على الشامبو؟	Where can I find the shampoo?	Where can I find the shampoo?	أين يمكنني العثور على الشامبو؟
+LISAN	p02-vocab-017-4	FLASHCARD	هل لديك الشامبو؟	Do you have the shampoo?	Do you have the shampoo?	هل لديك الشامبو؟
+LISAN	p02-vocab-017-5	FLASHCARD	أبحث عن الشامبو	I am looking for the shampoo	I am looking for the shampoo	أبحث عن الشامبو
+LISAN	p02-vocab-018-1	FLASHCARD	المرآة	the mirror	the mirror	المرآة
+LISAN	p02-vocab-018-2	FLASHCARD	أحتاج إلى المرآة	I need the mirror	I need the mirror	أحتاج إلى المرآة
+LISAN	p02-vocab-018-3	FLASHCARD	أين يمكنني العثور على المرآة؟	Where can I find the mirror?	Where can I find the mirror?	أين يمكنني العثور على المرآة؟
+LISAN	p02-vocab-018-4	FLASHCARD	هل لديك المرآة؟	Do you have the mirror?	Do you have the mirror?	هل لديك المرآة؟
+LISAN	p02-vocab-018-5	FLASHCARD	أبحث عن المرآة	I am looking for the mirror	I am looking for the mirror	أبحث عن المرآة
+LISAN	p02-vocab-019-1	FLASHCARD	المظلة	the umbrella	the umbrella	المظلة
+LISAN	p02-vocab-019-2	FLASHCARD	أحتاج إلى المظلة	I need the umbrella	I need the umbrella	أحتاج إلى المظلة
+LISAN	p02-vocab-019-3	FLASHCARD	أين يمكنني العثور على المظلة؟	Where can I find the umbrella?	Where can I find the umbrella?	أين يمكنني العثور على المظلة؟
+LISAN	p02-vocab-019-4	FLASHCARD	هل لديك المظلة؟	Do you have the umbrella?	Do you have the umbrella?	هل لديك المظلة؟
+LISAN	p02-vocab-019-5	FLASHCARD	أبحث عن المظلة	I am looking for the umbrella	I am looking for the umbrella	أبحث عن المظلة
+LISAN	p02-vocab-020-1	FLASHCARD	الشاحن	the charger	the charger	الشاحن
+LISAN	p02-vocab-020-2	FLASHCARD	أحتاج إلى الشاحن	I need the charger	I need the charger	أحتاج إلى الشاحن
+LISAN	p02-vocab-020-3	FLASHCARD	أين يمكنني العثور على الشاحن؟	Where can I find the charger?	Where can I find the charger?	أين يمكنني العثور على الشاحن؟
+LISAN	p02-vocab-020-4	FLASHCARD	هل لديك الشاحن؟	Do you have the charger?	Do you have the charger?	هل لديك الشاحن؟
+LISAN	p02-vocab-020-5	FLASHCARD	أبحث عن الشاحن	I am looking for the charger	I am looking for the charger	أبحث عن الشاحن
+LISAN	p02-vocab-021-1	FLASHCARD	المحوّل	the adapter	the adapter	المحوّل
+LISAN	p02-vocab-021-2	FLASHCARD	أحتاج إلى المحوّل	I need the adapter	I need the adapter	أحتاج إلى المحوّل
+LISAN	p02-vocab-021-3	FLASHCARD	أين يمكنني العثور على المحوّل؟	Where can I find the adapter?	Where can I find the adapter?	أين يمكنني العثور على المحوّل؟
+LISAN	p02-vocab-021-4	FLASHCARD	هل لديك المحوّل؟	Do you have the adapter?	Do you have the adapter?	هل لديك المحوّل؟
+LISAN	p02-vocab-021-5	FLASHCARD	أبحث عن المحوّل	I am looking for the adapter	I am looking for the adapter	أبحث عن المحوّل
+LISAN	p02-vocab-022-1	FLASHCARD	البطارية	the battery	the battery	البطارية
+LISAN	p02-vocab-022-2	FLASHCARD	أحتاج إلى البطارية	I need the battery	I need the battery	أحتاج إلى البطارية
+LISAN	p02-vocab-022-3	FLASHCARD	أين يمكنني العثور على البطارية؟	Where can I find the battery?	Where can I find the battery?	أين يمكنني العثور على البطارية؟
+LISAN	p02-vocab-022-4	FLASHCARD	هل لديك البطارية؟	Do you have the battery?	Do you have the battery?	هل لديك البطارية؟
+LISAN	p02-vocab-022-5	FLASHCARD	أبحث عن البطارية	I am looking for the battery	I am looking for the battery	أبحث عن البطارية
+LISAN	p02-vocab-023-1	FLASHCARD	الكابل	the cable	the cable	الكابل
+LISAN	p02-vocab-023-2	FLASHCARD	أحتاج إلى الكابل	I need the cable	I need the cable	أحتاج إلى الكابل
+LISAN	p02-vocab-023-3	FLASHCARD	أين يمكنني العثور على الكابل؟	Where can I find the cable?	Where can I find the cable?	أين يمكنني العثور على الكابل؟
+LISAN	p02-vocab-023-4	FLASHCARD	هل لديك الكابل؟	Do you have the cable?	Do you have the cable?	هل لديك الكابل؟
+LISAN	p02-vocab-023-5	FLASHCARD	أبحث عن الكابل	I am looking for the cable	I am looking for the cable	أبحث عن الكابل
+LISAN	p02-vocab-024-1	FLASHCARD	سماعات الرأس	the headphones	the headphones	سماعات الرأس
+LISAN	p02-vocab-024-2	FLASHCARD	أحتاج إلى سماعات الرأس	I need the headphones	I need the headphones	أحتاج إلى سماعات الرأس
+LISAN	p02-vocab-024-3	FLASHCARD	أين يمكنني العثور على سماعات الرأس؟	Where can I find the headphones?	Where can I find the headphones?	أين يمكنني العثور على سماعات الرأس؟
+LISAN	p02-vocab-024-4	FLASHCARD	هل لديك سماعات الرأس؟	Do you have the headphones?	Do you have the headphones?	هل لديك سماعات الرأس؟
+LISAN	p02-vocab-024-5	FLASHCARD	أبحث عن سماعات الرأس	I am looking for the headphones	I am looking for the headphones	أبحث عن سماعات الرأس
+LISAN	p02-vocab-025-1	FLASHCARD	لوحة المفاتيح	the keyboard	the keyboard	لوحة المفاتيح
+LISAN	p02-vocab-025-2	FLASHCARD	أحتاج إلى لوحة المفاتيح	I need the keyboard	I need the keyboard	أحتاج إلى لوحة المفاتيح
+LISAN	p02-vocab-025-3	FLASHCARD	أين يمكنني العثور على لوحة المفاتيح؟	Where can I find the keyboard?	Where can I find the keyboard?	أين يمكنني العثور على لوحة المفاتيح؟
+LISAN	p02-vocab-025-4	FLASHCARD	هل لديك لوحة المفاتيح؟	Do you have the keyboard?	Do you have the keyboard?	هل لديك لوحة المفاتيح؟
+LISAN	p02-vocab-025-5	FLASHCARD	أبحث عن لوحة المفاتيح	I am looking for the keyboard	I am looking for the keyboard	أبحث عن لوحة المفاتيح
+LISAN	p02-vocab-026-1	FLASHCARD	فأرة الحاسوب	the mouse	the mouse	فأرة الحاسوب
+LISAN	p02-vocab-026-2	FLASHCARD	أحتاج إلى فأرة الحاسوب	I need the mouse	I need the mouse	أحتاج إلى فأرة الحاسوب
+LISAN	p02-vocab-026-3	FLASHCARD	أين يمكنني العثور على فأرة الحاسوب؟	Where can I find the mouse?	Where can I find the mouse?	أين يمكنني العثور على فأرة الحاسوب؟
+LISAN	p02-vocab-026-4	FLASHCARD	هل لديك فأرة الحاسوب؟	Do you have the mouse?	Do you have the mouse?	هل لديك فأرة الحاسوب؟
+LISAN	p02-vocab-026-5	FLASHCARD	أبحث عن فأرة الحاسوب	I am looking for the mouse	I am looking for the mouse	أبحث عن فأرة الحاسوب
+LISAN	p02-vocab-027-1	FLASHCARD	الشاشة	the screen	the screen	الشاشة
+LISAN	p02-vocab-027-2	FLASHCARD	أحتاج إلى الشاشة	I need the screen	I need the screen	أحتاج إلى الشاشة
+LISAN	p02-vocab-027-3	FLASHCARD	أين يمكنني العثور على الشاشة؟	Where can I find the screen?	Where can I find the screen?	أين يمكنني العثور على الشاشة؟
+LISAN	p02-vocab-027-4	FLASHCARD	هل لديك الشاشة؟	Do you have the screen?	Do you have the screen?	هل لديك الشاشة؟
+LISAN	p02-vocab-027-5	FLASHCARD	أبحث عن الشاشة	I am looking for the screen	I am looking for the screen	أبحث عن الشاشة
+LISAN	p02-vocab-028-1	FLASHCARD	الطابعة	the printer	the printer	الطابعة
+LISAN	p02-vocab-028-2	FLASHCARD	أحتاج إلى الطابعة	I need the printer	I need the printer	أحتاج إلى الطابعة
+LISAN	p02-vocab-028-3	FLASHCARD	أين يمكنني العثور على الطابعة؟	Where can I find the printer?	Where can I find the printer?	أين يمكنني العثور على الطابعة؟
+LISAN	p02-vocab-028-4	FLASHCARD	هل لديك الطابعة؟	Do you have the printer?	Do you have the printer?	هل لديك الطابعة؟
+LISAN	p02-vocab-028-5	FLASHCARD	أبحث عن الطابعة	I am looking for the printer	I am looking for the printer	أبحث عن الطابعة
+LISAN	p02-vocab-029-1	FLASHCARD	دفتر الملاحظات	the notebook	the notebook	دفتر الملاحظات
+LISAN	p02-vocab-029-2	FLASHCARD	أحتاج إلى دفتر الملاحظات	I need the notebook	I need the notebook	أحتاج إلى دفتر الملاحظات
+LISAN	p02-vocab-029-3	FLASHCARD	أين يمكنني العثور على دفتر الملاحظات؟	Where can I find the notebook?	Where can I find the notebook?	أين يمكنني العثور على دفتر الملاحظات؟
+LISAN	p02-vocab-029-4	FLASHCARD	هل لديك دفتر الملاحظات؟	Do you have the notebook?	Do you have the notebook?	هل لديك دفتر الملاحظات؟
+LISAN	p02-vocab-029-5	FLASHCARD	أبحث عن دفتر الملاحظات	I am looking for the notebook	I am looking for the notebook	أبحث عن دفتر الملاحظات
+LISAN	p02-vocab-030-1	FLASHCARD	القلم	the pen	the pen	القلم
+LISAN	p02-vocab-030-2	FLASHCARD	أحتاج إلى القلم	I need the pen	I need the pen	أحتاج إلى القلم
+LISAN	p02-vocab-030-3	FLASHCARD	أين يمكنني العثور على القلم؟	Where can I find the pen?	Where can I find the pen?	أين يمكنني العثور على القلم؟
+LISAN	p02-vocab-030-4	FLASHCARD	هل لديك القلم؟	Do you have the pen?	Do you have the pen?	هل لديك القلم؟
+LISAN	p02-vocab-030-5	FLASHCARD	أبحث عن القلم	I am looking for the pen	I am looking for the pen	أبحث عن القلم
+LISAN	p02-vocab-031-1	FLASHCARD	قلم الرصاص	the pencil	the pencil	قلم الرصاص
+LISAN	p02-vocab-031-2	FLASHCARD	أحتاج إلى قلم الرصاص	I need the pencil	I need the pencil	أحتاج إلى قلم الرصاص
+LISAN	p02-vocab-031-3	FLASHCARD	أين يمكنني العثور على قلم الرصاص؟	Where can I find the pencil?	Where can I find the pencil?	أين يمكنني العثور على قلم الرصاص؟
+LISAN	p02-vocab-031-4	FLASHCARD	هل لديك قلم الرصاص؟	Do you have the pencil?	Do you have the pencil?	هل لديك قلم الرصاص؟
+LISAN	p02-vocab-031-5	FLASHCARD	أبحث عن قلم الرصاص	I am looking for the pencil	I am looking for the pencil	أبحث عن قلم الرصاص
+LISAN	p02-vocab-032-1	FLASHCARD	الممحاة	the eraser	the eraser	الممحاة
+LISAN	p02-vocab-032-2	FLASHCARD	أحتاج إلى الممحاة	I need the eraser	I need the eraser	أحتاج إلى الممحاة
+LISAN	p02-vocab-032-3	FLASHCARD	أين يمكنني العثور على الممحاة؟	Where can I find the eraser?	Where can I find the eraser?	أين يمكنني العثور على الممحاة؟
+LISAN	p02-vocab-032-4	FLASHCARD	هل لديك الممحاة؟	Do you have the eraser?	Do you have the eraser?	هل لديك الممحاة؟
+LISAN	p02-vocab-032-5	FLASHCARD	أبحث عن الممحاة	I am looking for the eraser	I am looking for the eraser	أبحث عن الممحاة
+LISAN	p02-vocab-033-1	FLASHCARD	المسطرة	the ruler	the ruler	المسطرة
+LISAN	p02-vocab-033-2	FLASHCARD	أحتاج إلى المسطرة	I need the ruler	I need the ruler	أحتاج إلى المسطرة
+LISAN	p02-vocab-033-3	FLASHCARD	أين يمكنني العثور على المسطرة؟	Where can I find the ruler?	Where can I find the ruler?	أين يمكنني العثور على المسطرة؟
+LISAN	p02-vocab-033-4	FLASHCARD	هل لديك المسطرة؟	Do you have the ruler?	Do you have the ruler?	هل لديك المسطرة؟
+LISAN	p02-vocab-033-5	FLASHCARD	أبحث عن المسطرة	I am looking for the ruler	I am looking for the ruler	أبحث عن المسطرة
+LISAN	p02-vocab-034-1	FLASHCARD	الآلة الحاسبة	the calculator	the calculator	الآلة الحاسبة
+LISAN	p02-vocab-034-2	FLASHCARD	أحتاج إلى الآلة الحاسبة	I need the calculator	I need the calculator	أحتاج إلى الآلة الحاسبة
+LISAN	p02-vocab-034-3	FLASHCARD	أين يمكنني العثور على الآلة الحاسبة؟	Where can I find the calculator?	Where can I find the calculator?	أين يمكنني العثور على الآلة الحاسبة؟
+LISAN	p02-vocab-034-4	FLASHCARD	هل لديك الآلة الحاسبة؟	Do you have the calculator?	Do you have the calculator?	هل لديك الآلة الحاسبة؟
+LISAN	p02-vocab-034-5	FLASHCARD	أبحث عن الآلة الحاسبة	I am looking for the calculator	I am looking for the calculator	أبحث عن الآلة الحاسبة
+LISAN	p02-vocab-035-1	FLASHCARD	القاموس	the dictionary	the dictionary	القاموس
+LISAN	p02-vocab-035-2	FLASHCARD	أحتاج إلى القاموس	I need the dictionary	I need the dictionary	أحتاج إلى القاموس
+LISAN	p02-vocab-035-3	FLASHCARD	أين يمكنني العثور على القاموس؟	Where can I find the dictionary?	Where can I find the dictionary?	أين يمكنني العثور على القاموس؟
+LISAN	p02-vocab-035-4	FLASHCARD	هل لديك القاموس؟	Do you have the dictionary?	Do you have the dictionary?	هل لديك القاموس؟
+LISAN	p02-vocab-035-5	FLASHCARD	أبحث عن القاموس	I am looking for the dictionary	I am looking for the dictionary	أبحث عن القاموس
+LISAN	p02-vocab-036-1	FLASHCARD	الكتاب الدراسي	the textbook	the textbook	الكتاب الدراسي
+LISAN	p02-vocab-036-2	FLASHCARD	أحتاج إلى الكتاب الدراسي	I need the textbook	I need the textbook	أحتاج إلى الكتاب الدراسي
+LISAN	p02-vocab-036-3	FLASHCARD	أين يمكنني العثور على الكتاب الدراسي؟	Where can I find the textbook?	Where can I find the textbook?	أين يمكنني العثور على الكتاب الدراسي؟
+LISAN	p02-vocab-036-4	FLASHCARD	هل لديك الكتاب الدراسي؟	Do you have the textbook?	Do you have the textbook?	هل لديك الكتاب الدراسي؟
+LISAN	p02-vocab-036-5	FLASHCARD	أبحث عن الكتاب الدراسي	I am looking for the textbook	I am looking for the textbook	أبحث عن الكتاب الدراسي
+LISAN	p02-vocab-037-1	FLASHCARD	ورقة العمل	the worksheet	the worksheet	ورقة العمل
+LISAN	p02-vocab-037-2	FLASHCARD	أحتاج إلى ورقة العمل	I need the worksheet	I need the worksheet	أحتاج إلى ورقة العمل
+LISAN	p02-vocab-037-3	FLASHCARD	أين يمكنني العثور على ورقة العمل؟	Where can I find the worksheet?	Where can I find the worksheet?	أين يمكنني العثور على ورقة العمل؟
+LISAN	p02-vocab-037-4	FLASHCARD	هل لديك ورقة العمل؟	Do you have the worksheet?	Do you have the worksheet?	هل لديك ورقة العمل؟
+LISAN	p02-vocab-037-5	FLASHCARD	أبحث عن ورقة العمل	I am looking for the worksheet	I am looking for the worksheet	أبحث عن ورقة العمل
+LISAN	p02-vocab-038-1	FLASHCARD	المظروف	the envelope	the envelope	المظروف
+LISAN	p02-vocab-038-2	FLASHCARD	أحتاج إلى المظروف	I need the envelope	I need the envelope	أحتاج إلى المظروف
+LISAN	p02-vocab-038-3	FLASHCARD	أين يمكنني العثور على المظروف؟	Where can I find the envelope?	Where can I find the envelope?	أين يمكنني العثور على المظروف؟
+LISAN	p02-vocab-038-4	FLASHCARD	هل لديك المظروف؟	Do you have the envelope?	Do you have the envelope?	هل لديك المظروف؟
+LISAN	p02-vocab-038-5	FLASHCARD	أبحث عن المظروف	I am looking for the envelope	I am looking for the envelope	أبحث عن المظروف
+LISAN	p02-vocab-039-1	FLASHCARD	الطابع البريدي	the stamp	the stamp	الطابع البريدي
+LISAN	p02-vocab-039-2	FLASHCARD	أحتاج إلى الطابع البريدي	I need the stamp	I need the stamp	أحتاج إلى الطابع البريدي
+LISAN	p02-vocab-039-3	FLASHCARD	أين يمكنني العثور على الطابع البريدي؟	Where can I find the stamp?	Where can I find the stamp?	أين يمكنني العثور على الطابع البريدي؟
+LISAN	p02-vocab-039-4	FLASHCARD	هل لديك الطابع البريدي؟	Do you have the stamp?	Do you have the stamp?	هل لديك الطابع البريدي؟
+LISAN	p02-vocab-039-5	FLASHCARD	أبحث عن الطابع البريدي	I am looking for the stamp	I am looking for the stamp	أبحث عن الطابع البريدي
+LISAN	p02-vocab-040-1	FLASHCARD	المجلد	the folder	the folder	المجلد
+LISAN	p02-vocab-040-2	FLASHCARD	أحتاج إلى المجلد	I need the folder	I need the folder	أحتاج إلى المجلد
+LISAN	p02-vocab-040-3	FLASHCARD	أين يمكنني العثور على المجلد؟	Where can I find the folder?	Where can I find the folder?	أين يمكنني العثور على المجلد؟
+LISAN	p02-vocab-040-4	FLASHCARD	هل لديك المجلد؟	Do you have the folder?	Do you have the folder?	هل لديك المجلد؟
+LISAN	p02-vocab-040-5	FLASHCARD	أبحث عن المجلد	I am looking for the folder	I am looking for the folder	أبحث عن المجلد
+LISAN	p02-vocab-041-1	FLASHCARD	الاستمارة	the form	the form	الاستمارة
+LISAN	p02-vocab-041-2	FLASHCARD	أحتاج إلى الاستمارة	I need the form	I need the form	أحتاج إلى الاستمارة
+LISAN	p02-vocab-041-3	FLASHCARD	أين يمكنني العثور على الاستمارة؟	Where can I find the form?	Where can I find the form?	أين يمكنني العثور على الاستمارة؟
+LISAN	p02-vocab-041-4	FLASHCARD	هل لديك الاستمارة؟	Do you have the form?	Do you have the form?	هل لديك الاستمارة؟
+LISAN	p02-vocab-041-5	FLASHCARD	أبحث عن الاستمارة	I am looking for the form	I am looking for the form	أبحث عن الاستمارة
+LISAN	p02-vocab-042-1	FLASHCARD	المستند	the document	the document	المستند
+LISAN	p02-vocab-042-2	FLASHCARD	أحتاج إلى المستند	I need the document	I need the document	أحتاج إلى المستند
+LISAN	p02-vocab-042-3	FLASHCARD	أين يمكنني العثور على المستند؟	Where can I find the document?	Where can I find the document?	أين يمكنني العثور على المستند؟
+LISAN	p02-vocab-042-4	FLASHCARD	هل لديك المستند؟	Do you have the document?	Do you have the document?	هل لديك المستند؟
+LISAN	p02-vocab-042-5	FLASHCARD	أبحث عن المستند	I am looking for the document	I am looking for the document	أبحث عن المستند
+LISAN	p02-vocab-043-1	FLASHCARD	الفاتورة	the invoice	the invoice	الفاتورة
+LISAN	p02-vocab-043-2	FLASHCARD	أحتاج إلى الفاتورة	I need the invoice	I need the invoice	أحتاج إلى الفاتورة
+LISAN	p02-vocab-043-3	FLASHCARD	أين يمكنني العثور على الفاتورة؟	Where can I find the invoice?	Where can I find the invoice?	أين يمكنني العثور على الفاتورة؟
+LISAN	p02-vocab-043-4	FLASHCARD	هل لديك الفاتورة؟	Do you have the invoice?	Do you have the invoice?	هل لديك الفاتورة؟
+LISAN	p02-vocab-043-5	FLASHCARD	أبحث عن الفاتورة	I am looking for the invoice	I am looking for the invoice	أبحث عن الفاتورة
+LISAN	p02-vocab-044-1	FLASHCARD	العقد	the contract	the contract	العقد
+LISAN	p02-vocab-044-2	FLASHCARD	أحتاج إلى العقد	I need the contract	I need the contract	أحتاج إلى العقد
+LISAN	p02-vocab-044-3	FLASHCARD	أين يمكنني العثور على العقد؟	Where can I find the contract?	Where can I find the contract?	أين يمكنني العثور على العقد؟
+LISAN	p02-vocab-044-4	FLASHCARD	هل لديك العقد؟	Do you have the contract?	Do you have the contract?	هل لديك العقد؟
+LISAN	p02-vocab-044-5	FLASHCARD	أبحث عن العقد	I am looking for the contract	I am looking for the contract	أبحث عن العقد
+LISAN	p02-vocab-045-1	FLASHCARD	الجدول الزمني	the schedule	the schedule	الجدول الزمني
+LISAN	p02-vocab-045-2	FLASHCARD	أحتاج إلى الجدول الزمني	I need the schedule	I need the schedule	أحتاج إلى الجدول الزمني
+LISAN	p02-vocab-045-3	FLASHCARD	أين يمكنني العثور على الجدول الزمني؟	Where can I find the schedule?	Where can I find the schedule?	أين يمكنني العثور على الجدول الزمني؟
+LISAN	p02-vocab-045-4	FLASHCARD	هل لديك الجدول الزمني؟	Do you have the schedule?	Do you have the schedule?	هل لديك الجدول الزمني؟
+LISAN	p02-vocab-045-5	FLASHCARD	أبحث عن الجدول الزمني	I am looking for the schedule	I am looking for the schedule	أبحث عن الجدول الزمني
+LISAN	p02-vocab-046-1	FLASHCARD	التقرير	the report	the report	التقرير
+LISAN	p02-vocab-046-2	FLASHCARD	أحتاج إلى التقرير	I need the report	I need the report	أحتاج إلى التقرير
+LISAN	p02-vocab-046-3	FLASHCARD	أين يمكنني العثور على التقرير؟	Where can I find the report?	Where can I find the report?	أين يمكنني العثور على التقرير؟
+LISAN	p02-vocab-046-4	FLASHCARD	هل لديك التقرير؟	Do you have the report?	Do you have the report?	هل لديك التقرير؟
+LISAN	p02-vocab-046-5	FLASHCARD	أبحث عن التقرير	I am looking for the report	I am looking for the report	أبحث عن التقرير
+LISAN	p02-vocab-047-1	FLASHCARD	الشهادة	the certificate	the certificate	الشهادة
+LISAN	p02-vocab-047-2	FLASHCARD	أحتاج إلى الشهادة	I need the certificate	I need the certificate	أحتاج إلى الشهادة
+LISAN	p02-vocab-047-3	FLASHCARD	أين يمكنني العثور على الشهادة؟	Where can I find the certificate?	Where can I find the certificate?	أين يمكنني العثور على الشهادة؟
+LISAN	p02-vocab-047-4	FLASHCARD	هل لديك الشهادة؟	Do you have the certificate?	Do you have the certificate?	هل لديك الشهادة؟
+LISAN	p02-vocab-047-5	FLASHCARD	أبحث عن الشهادة	I am looking for the certificate	I am looking for the certificate	أبحث عن الشهادة
+LISAN	p02-vocab-048-1	FLASHCARD	الصورة	the photo	the photo	الصورة
+LISAN	p02-vocab-048-2	FLASHCARD	أحتاج إلى الصورة	I need the photo	I need the photo	أحتاج إلى الصورة
+LISAN	p02-vocab-048-3	FLASHCARD	أين يمكنني العثور على الصورة؟	Where can I find the photo?	Where can I find the photo?	أين يمكنني العثور على الصورة؟
+LISAN	p02-vocab-048-4	FLASHCARD	هل لديك الصورة؟	Do you have the photo?	Do you have the photo?	هل لديك الصورة؟
+LISAN	p02-vocab-048-5	FLASHCARD	أبحث عن الصورة	I am looking for the photo	I am looking for the photo	أبحث عن الصورة
+LISAN	p02-vocab-049-1	FLASHCARD	النسخة	the copy	the copy	النسخة
+LISAN	p02-vocab-049-2	FLASHCARD	أحتاج إلى النسخة	I need the copy	I need the copy	أحتاج إلى النسخة
+LISAN	p02-vocab-049-3	FLASHCARD	أين يمكنني العثور على النسخة؟	Where can I find the copy?	Where can I find the copy?	أين يمكنني العثور على النسخة؟
+LISAN	p02-vocab-049-4	FLASHCARD	هل لديك النسخة؟	Do you have the copy?	Do you have the copy?	هل لديك النسخة؟
+LISAN	p02-vocab-049-5	FLASHCARD	أبحث عن النسخة	I am looking for the copy	I am looking for the copy	أبحث عن النسخة
+LISAN	p02-vocab-050-1	FLASHCARD	عربة التسوق	the shopping cart	the shopping cart	عربة التسوق
+LISAN	p02-vocab-050-2	FLASHCARD	أحتاج إلى عربة التسوق	I need the shopping cart	I need the shopping cart	أحتاج إلى عربة التسوق
+LISAN	p02-vocab-050-3	FLASHCARD	أين يمكنني العثور على عربة التسوق؟	Where can I find the shopping cart?	Where can I find the shopping cart?	أين يمكنني العثور على عربة التسوق؟
+LISAN	p02-vocab-050-4	FLASHCARD	هل لديك عربة التسوق؟	Do you have the shopping cart?	Do you have the shopping cart?	هل لديك عربة التسوق؟
+LISAN	p02-vocab-050-5	FLASHCARD	أبحث عن عربة التسوق	I am looking for the shopping cart	I am looking for the shopping cart	أبحث عن عربة التسوق
+LISAN	p02-vocab-051-1	FLASHCARD	السلة	the basket	the basket	السلة
+LISAN	p02-vocab-051-2	FLASHCARD	أحتاج إلى السلة	I need the basket	I need the basket	أحتاج إلى السلة
+LISAN	p02-vocab-051-3	FLASHCARD	أين يمكنني العثور على السلة؟	Where can I find the basket?	Where can I find the basket?	أين يمكنني العثور على السلة؟
+LISAN	p02-vocab-051-4	FLASHCARD	هل لديك السلة؟	Do you have the basket?	Do you have the basket?	هل لديك السلة؟
+LISAN	p02-vocab-051-5	FLASHCARD	أبحث عن السلة	I am looking for the basket	I am looking for the basket	أبحث عن السلة
+LISAN	p02-vocab-052-1	FLASHCARD	بطاقة السعر	the price tag	the price tag	بطاقة السعر
+LISAN	p02-vocab-052-2	FLASHCARD	أحتاج إلى بطاقة السعر	I need the price tag	I need the price tag	أحتاج إلى بطاقة السعر
+LISAN	p02-vocab-052-3	FLASHCARD	أين يمكنني العثور على بطاقة السعر؟	Where can I find the price tag?	Where can I find the price tag?	أين يمكنني العثور على بطاقة السعر؟
+LISAN	p02-vocab-052-4	FLASHCARD	هل لديك بطاقة السعر؟	Do you have the price tag?	Do you have the price tag?	هل لديك بطاقة السعر؟
+LISAN	p02-vocab-052-5	FLASHCARD	أبحث عن بطاقة السعر	I am looking for the price tag	I am looking for the price tag	أبحث عن بطاقة السعر
+LISAN	p02-vocab-053-1	FLASHCARD	الحقيبة	the bag	the bag	الحقيبة
+LISAN	p02-vocab-053-2	FLASHCARD	أحتاج إلى الحقيبة	I need the bag	I need the bag	أحتاج إلى الحقيبة
+LISAN	p02-vocab-053-3	FLASHCARD	أين يمكنني العثور على الحقيبة؟	Where can I find the bag?	Where can I find the bag?	أين يمكنني العثور على الحقيبة؟
+LISAN	p02-vocab-053-4	FLASHCARD	هل لديك الحقيبة؟	Do you have the bag?	Do you have the bag?	هل لديك الحقيبة؟
+LISAN	p02-vocab-053-5	FLASHCARD	أبحث عن الحقيبة	I am looking for the bag	I am looking for the bag	أبحث عن الحقيبة
+LISAN	p02-vocab-054-1	FLASHCARD	الزجاجة	the bottle	the bottle	الزجاجة
+LISAN	p02-vocab-054-2	FLASHCARD	أحتاج إلى الزجاجة	I need the bottle	I need the bottle	أحتاج إلى الزجاجة
+LISAN	p02-vocab-054-3	FLASHCARD	أين يمكنني العثور على الزجاجة؟	Where can I find the bottle?	Where can I find the bottle?	أين يمكنني العثور على الزجاجة؟
+LISAN	p02-vocab-054-4	FLASHCARD	هل لديك الزجاجة؟	Do you have the bottle?	Do you have the bottle?	هل لديك الزجاجة؟
+LISAN	p02-vocab-054-5	FLASHCARD	أبحث عن الزجاجة	I am looking for the bottle	I am looking for the bottle	أبحث عن الزجاجة
+LISAN	p02-vocab-055-1	FLASHCARD	الكوب	the cup	the cup	الكوب
+LISAN	p02-vocab-055-2	FLASHCARD	أحتاج إلى الكوب	I need the cup	I need the cup	أحتاج إلى الكوب
+LISAN	p02-vocab-055-3	FLASHCARD	أين يمكنني العثور على الكوب؟	Where can I find the cup?	Where can I find the cup?	أين يمكنني العثور على الكوب؟
+LISAN	p02-vocab-055-4	FLASHCARD	هل لديك الكوب؟	Do you have the cup?	Do you have the cup?	هل لديك الكوب؟
+LISAN	p02-vocab-055-5	FLASHCARD	أبحث عن الكوب	I am looking for the cup	I am looking for the cup	أبحث عن الكوب
+LISAN	p02-vocab-056-1	FLASHCARD	الطبق	the plate	the plate	الطبق
+LISAN	p02-vocab-056-2	FLASHCARD	أحتاج إلى الطبق	I need the plate	I need the plate	أحتاج إلى الطبق
+LISAN	p02-vocab-056-3	FLASHCARD	أين يمكنني العثور على الطبق؟	Where can I find the plate?	Where can I find the plate?	أين يمكنني العثور على الطبق؟
+LISAN	p02-vocab-056-4	FLASHCARD	هل لديك الطبق؟	Do you have the plate?	Do you have the plate?	هل لديك الطبق؟
+LISAN	p02-vocab-056-5	FLASHCARD	أبحث عن الطبق	I am looking for the plate	I am looking for the plate	أبحث عن الطبق
+LISAN	p02-vocab-057-1	FLASHCARD	الملعقة	the spoon	the spoon	الملعقة
+LISAN	p02-vocab-057-2	FLASHCARD	أحتاج إلى الملعقة	I need the spoon	I need the spoon	أحتاج إلى الملعقة
+LISAN	p02-vocab-057-3	FLASHCARD	أين يمكنني العثور على الملعقة؟	Where can I find the spoon?	Where can I find the spoon?	أين يمكنني العثور على الملعقة؟
+LISAN	p02-vocab-057-4	FLASHCARD	هل لديك الملعقة؟	Do you have the spoon?	Do you have the spoon?	هل لديك الملعقة؟
+LISAN	p02-vocab-057-5	FLASHCARD	أبحث عن الملعقة	I am looking for the spoon	I am looking for the spoon	أبحث عن الملعقة
+LISAN	p02-vocab-058-1	FLASHCARD	الشوكة	the fork	the fork	الشوكة
+LISAN	p02-vocab-058-2	FLASHCARD	أحتاج إلى الشوكة	I need the fork	I need the fork	أحتاج إلى الشوكة
+LISAN	p02-vocab-058-3	FLASHCARD	أين يمكنني العثور على الشوكة؟	Where can I find the fork?	Where can I find the fork?	أين يمكنني العثور على الشوكة؟
+LISAN	p02-vocab-058-4	FLASHCARD	هل لديك الشوكة؟	Do you have the fork?	Do you have the fork?	هل لديك الشوكة؟
+LISAN	p02-vocab-058-5	FLASHCARD	أبحث عن الشوكة	I am looking for the fork	I am looking for the fork	أبحث عن الشوكة
+LISAN	p02-vocab-059-1	FLASHCARD	المنديل	the napkin	the napkin	المنديل
+LISAN	p02-vocab-059-2	FLASHCARD	أحتاج إلى المنديل	I need the napkin	I need the napkin	أحتاج إلى المنديل
+LISAN	p02-vocab-059-3	FLASHCARD	أين يمكنني العثور على المنديل؟	Where can I find the napkin?	Where can I find the napkin?	أين يمكنني العثور على المنديل؟
+LISAN	p02-vocab-059-4	FLASHCARD	هل لديك المنديل؟	Do you have the napkin?	Do you have the napkin?	هل لديك المنديل؟
+LISAN	p02-vocab-059-5	FLASHCARD	أبحث عن المنديل	I am looking for the napkin	I am looking for the napkin	أبحث عن المنديل
+LISAN	p02-vocab-060-1	FLASHCARD	الملح	the salt	the salt	الملح
+LISAN	p02-vocab-060-2	FLASHCARD	أحتاج إلى الملح	I need the salt	I need the salt	أحتاج إلى الملح
+LISAN	p02-vocab-060-3	FLASHCARD	أين يمكنني العثور على الملح؟	Where can I find the salt?	Where can I find the salt?	أين يمكنني العثور على الملح؟
+LISAN	p02-vocab-060-4	FLASHCARD	هل لديك الملح؟	Do you have the salt?	Do you have the salt?	هل لديك الملح؟
+LISAN	p02-vocab-060-5	FLASHCARD	أبحث عن الملح	I am looking for the salt	I am looking for the salt	أبحث عن الملح
+LISAN	p02-vocab-061-1	FLASHCARD	السكر	the sugar	the sugar	السكر
+LISAN	p02-vocab-061-2	FLASHCARD	أحتاج إلى السكر	I need the sugar	I need the sugar	أحتاج إلى السكر
+LISAN	p02-vocab-061-3	FLASHCARD	أين يمكنني العثور على السكر؟	Where can I find the sugar?	Where can I find the sugar?	أين يمكنني العثور على السكر؟
+LISAN	p02-vocab-061-4	FLASHCARD	هل لديك السكر؟	Do you have the sugar?	Do you have the sugar?	هل لديك السكر؟
+LISAN	p02-vocab-061-5	FLASHCARD	أبحث عن السكر	I am looking for the sugar	I am looking for the sugar	أبحث عن السكر
+LISAN	p02-vocab-062-1	FLASHCARD	الخبز	the bread	the bread	الخبز
+LISAN	p02-vocab-062-2	FLASHCARD	أحتاج إلى الخبز	I need the bread	I need the bread	أحتاج إلى الخبز
+LISAN	p02-vocab-062-3	FLASHCARD	أين يمكنني العثور على الخبز؟	Where can I find the bread?	Where can I find the bread?	أين يمكنني العثور على الخبز؟
+LISAN	p02-vocab-062-4	FLASHCARD	هل لديك الخبز؟	Do you have the bread?	Do you have the bread?	هل لديك الخبز؟
+LISAN	p02-vocab-062-5	FLASHCARD	أبحث عن الخبز	I am looking for the bread	I am looking for the bread	أبحث عن الخبز
+LISAN	p02-vocab-063-1	FLASHCARD	الأرز	the rice	the rice	الأرز
+LISAN	p02-vocab-063-2	FLASHCARD	أحتاج إلى الأرز	I need the rice	I need the rice	أحتاج إلى الأرز
+LISAN	p02-vocab-063-3	FLASHCARD	أين يمكنني العثور على الأرز؟	Where can I find the rice?	Where can I find the rice?	أين يمكنني العثور على الأرز؟
+LISAN	p02-vocab-063-4	FLASHCARD	هل لديك الأرز؟	Do you have the rice?	Do you have the rice?	هل لديك الأرز؟
+LISAN	p02-vocab-063-5	FLASHCARD	أبحث عن الأرز	I am looking for the rice	I am looking for the rice	أبحث عن الأرز
+LISAN	p02-vocab-064-1	FLASHCARD	الحليب	the milk	the milk	الحليب
+LISAN	p02-vocab-064-2	FLASHCARD	أحتاج إلى الحليب	I need the milk	I need the milk	أحتاج إلى الحليب
+LISAN	p02-vocab-064-3	FLASHCARD	أين يمكنني العثور على الحليب؟	Where can I find the milk?	Where can I find the milk?	أين يمكنني العثور على الحليب؟
+LISAN	p02-vocab-064-4	FLASHCARD	هل لديك الحليب؟	Do you have the milk?	Do you have the milk?	هل لديك الحليب؟
+LISAN	p02-vocab-064-5	FLASHCARD	أبحث عن الحليب	I am looking for the milk	I am looking for the milk	أبحث عن الحليب
+LISAN	p02-vocab-065-1	FLASHCARD	الشاي	the tea	the tea	الشاي
+LISAN	p02-vocab-065-2	FLASHCARD	أحتاج إلى الشاي	I need the tea	I need the tea	أحتاج إلى الشاي
+LISAN	p02-vocab-065-3	FLASHCARD	أين يمكنني العثور على الشاي؟	Where can I find the tea?	Where can I find the tea?	أين يمكنني العثور على الشاي؟
+LISAN	p02-vocab-065-4	FLASHCARD	هل لديك الشاي؟	Do you have the tea?	Do you have the tea?	هل لديك الشاي؟
+LISAN	p02-vocab-065-5	FLASHCARD	أبحث عن الشاي	I am looking for the tea	I am looking for the tea	أبحث عن الشاي
+LISAN	p02-vocab-066-1	FLASHCARD	القهوة	the coffee	the coffee	القهوة
+LISAN	p02-vocab-066-2	FLASHCARD	أحتاج إلى القهوة	I need the coffee	I need the coffee	أحتاج إلى القهوة
+LISAN	p02-vocab-066-3	FLASHCARD	أين يمكنني العثور على القهوة؟	Where can I find the coffee?	Where can I find the coffee?	أين يمكنني العثور على القهوة؟
+LISAN	p02-vocab-066-4	FLASHCARD	هل لديك القهوة؟	Do you have the coffee?	Do you have the coffee?	هل لديك القهوة؟
+LISAN	p02-vocab-066-5	FLASHCARD	أبحث عن القهوة	I am looking for the coffee	I am looking for the coffee	أبحث عن القهوة
+LISAN	p02-vocab-067-1	FLASHCARD	العصير	the juice	the juice	العصير
+LISAN	p02-vocab-067-2	FLASHCARD	أحتاج إلى العصير	I need the juice	I need the juice	أحتاج إلى العصير
+LISAN	p02-vocab-067-3	FLASHCARD	أين يمكنني العثور على العصير؟	Where can I find the juice?	Where can I find the juice?	أين يمكنني العثور على العصير؟
+LISAN	p02-vocab-067-4	FLASHCARD	هل لديك العصير؟	Do you have the juice?	Do you have the juice?	هل لديك العصير؟
+LISAN	p02-vocab-067-5	FLASHCARD	أبحث عن العصير	I am looking for the juice	I am looking for the juice	أبحث عن العصير
+LISAN	p02-vocab-068-1	FLASHCARD	التفاحة	the apple	the apple	التفاحة
+LISAN	p02-vocab-068-2	FLASHCARD	أحتاج إلى التفاحة	I need the apple	I need the apple	أحتاج إلى التفاحة
+LISAN	p02-vocab-068-3	FLASHCARD	أين يمكنني العثور على التفاحة؟	Where can I find the apple?	Where can I find the apple?	أين يمكنني العثور على التفاحة؟
+LISAN	p02-vocab-068-4	FLASHCARD	هل لديك التفاحة؟	Do you have the apple?	Do you have the apple?	هل لديك التفاحة؟
+LISAN	p02-vocab-068-5	FLASHCARD	أبحث عن التفاحة	I am looking for the apple	I am looking for the apple	أبحث عن التفاحة
+LISAN	p02-vocab-069-1	FLASHCARD	الموزة	the banana	the banana	الموزة
+LISAN	p02-vocab-069-2	FLASHCARD	أحتاج إلى الموزة	I need the banana	I need the banana	أحتاج إلى الموزة
+LISAN	p02-vocab-069-3	FLASHCARD	أين يمكنني العثور على الموزة؟	Where can I find the banana?	Where can I find the banana?	أين يمكنني العثور على الموزة؟
+LISAN	p02-vocab-069-4	FLASHCARD	هل لديك الموزة؟	Do you have the banana?	Do you have the banana?	هل لديك الموزة؟
+LISAN	p02-vocab-069-5	FLASHCARD	أبحث عن الموزة	I am looking for the banana	I am looking for the banana	أبحث عن الموزة
+LISAN	p02-vocab-070-1	FLASHCARD	البرتقالة	the orange	the orange	البرتقالة
+LISAN	p02-vocab-070-2	FLASHCARD	أحتاج إلى البرتقالة	I need the orange	I need the orange	أحتاج إلى البرتقالة
+LISAN	p02-vocab-070-3	FLASHCARD	أين يمكنني العثور على البرتقالة؟	Where can I find the orange?	Where can I find the orange?	أين يمكنني العثور على البرتقالة؟
+LISAN	p02-vocab-070-4	FLASHCARD	هل لديك البرتقالة؟	Do you have the orange?	Do you have the orange?	هل لديك البرتقالة؟
+LISAN	p02-vocab-070-5	FLASHCARD	أبحث عن البرتقالة	I am looking for the orange	I am looking for the orange	أبحث عن البرتقالة
+LISAN	p02-vocab-071-1	FLASHCARD	الكرسي	the chair	the chair	الكرسي
+LISAN	p02-vocab-071-2	FLASHCARD	أحتاج إلى الكرسي	I need the chair	I need the chair	أحتاج إلى الكرسي
+LISAN	p02-vocab-071-3	FLASHCARD	أين يمكنني العثور على الكرسي؟	Where can I find the chair?	Where can I find the chair?	أين يمكنني العثور على الكرسي؟
+LISAN	p02-vocab-071-4	FLASHCARD	هل لديك الكرسي؟	Do you have the chair?	Do you have the chair?	هل لديك الكرسي؟
+LISAN	p02-vocab-071-5	FLASHCARD	أبحث عن الكرسي	I am looking for the chair	I am looking for the chair	أبحث عن الكرسي
+LISAN	p02-vocab-072-1	FLASHCARD	الطاولة	the table	the table	الطاولة
+LISAN	p02-vocab-072-2	FLASHCARD	أحتاج إلى الطاولة	I need the table	I need the table	أحتاج إلى الطاولة
+LISAN	p02-vocab-072-3	FLASHCARD	أين يمكنني العثور على الطاولة؟	Where can I find the table?	Where can I find the table?	أين يمكنني العثور على الطاولة؟
+LISAN	p02-vocab-072-4	FLASHCARD	هل لديك الطاولة؟	Do you have the table?	Do you have the table?	هل لديك الطاولة؟
+LISAN	p02-vocab-072-5	FLASHCARD	أبحث عن الطاولة	I am looking for the table	I am looking for the table	أبحث عن الطاولة
+LISAN	p02-vocab-073-1	FLASHCARD	المصباح	the lamp	the lamp	المصباح
+LISAN	p02-vocab-073-2	FLASHCARD	أحتاج إلى المصباح	I need the lamp	I need the lamp	أحتاج إلى المصباح
+LISAN	p02-vocab-073-3	FLASHCARD	أين يمكنني العثور على المصباح؟	Where can I find the lamp?	Where can I find the lamp?	أين يمكنني العثور على المصباح؟
+LISAN	p02-vocab-073-4	FLASHCARD	هل لديك المصباح؟	Do you have the lamp?	Do you have the lamp?	هل لديك المصباح؟
+LISAN	p02-vocab-073-5	FLASHCARD	أبحث عن المصباح	I am looking for the lamp	I am looking for the lamp	أبحث عن المصباح
+LISAN	p02-vocab-074-1	FLASHCARD	الساعة	the clock	the clock	الساعة
+LISAN	p02-vocab-074-2	FLASHCARD	أحتاج إلى الساعة	I need the clock	I need the clock	أحتاج إلى الساعة
+LISAN	p02-vocab-074-3	FLASHCARD	أين يمكنني العثور على الساعة؟	Where can I find the clock?	Where can I find the clock?	أين يمكنني العثور على الساعة؟
+LISAN	p02-vocab-074-4	FLASHCARD	هل لديك الساعة؟	Do you have the clock?	Do you have the clock?	هل لديك الساعة؟
+LISAN	p02-vocab-074-5	FLASHCARD	أبحث عن الساعة	I am looking for the clock	I am looking for the clock	أبحث عن الساعة
+LISAN	p02-vocab-075-1	FLASHCARD	المروحة	the fan	the fan	المروحة
+LISAN	p02-vocab-075-2	FLASHCARD	أحتاج إلى المروحة	I need the fan	I need the fan	أحتاج إلى المروحة
+LISAN	p02-vocab-075-3	FLASHCARD	أين يمكنني العثور على المروحة؟	Where can I find the fan?	Where can I find the fan?	أين يمكنني العثور على المروحة؟
+LISAN	p02-vocab-075-4	FLASHCARD	هل لديك المروحة؟	Do you have the fan?	Do you have the fan?	هل لديك المروحة؟
+LISAN	p02-vocab-075-5	FLASHCARD	أبحث عن المروحة	I am looking for the fan	I am looking for the fan	أبحث عن المروحة
+LISAN	p02-vocab-076-1	FLASHCARD	جهاز التحكم	the remote control	the remote control	جهاز التحكم
+LISAN	p02-vocab-076-2	FLASHCARD	أحتاج إلى جهاز التحكم	I need the remote control	I need the remote control	أحتاج إلى جهاز التحكم
+LISAN	p02-vocab-076-3	FLASHCARD	أين يمكنني العثور على جهاز التحكم؟	Where can I find the remote control?	Where can I find the remote control?	أين يمكنني العثور على جهاز التحكم؟
+LISAN	p02-vocab-076-4	FLASHCARD	هل لديك جهاز التحكم؟	Do you have the remote control?	Do you have the remote control?	هل لديك جهاز التحكم؟
+LISAN	p02-vocab-076-5	FLASHCARD	أبحث عن جهاز التحكم	I am looking for the remote control	I am looking for the remote control	أبحث عن جهاز التحكم
+LISAN	p02-vocab-077-1	FLASHCARD	صندوق الأدوات	the toolbox	the toolbox	صندوق الأدوات
+LISAN	p02-vocab-077-2	FLASHCARD	أحتاج إلى صندوق الأدوات	I need the toolbox	I need the toolbox	أحتاج إلى صندوق الأدوات
+LISAN	p02-vocab-077-3	FLASHCARD	أين يمكنني العثور على صندوق الأدوات؟	Where can I find the toolbox?	Where can I find the toolbox?	أين يمكنني العثور على صندوق الأدوات؟
+LISAN	p02-vocab-077-4	FLASHCARD	هل لديك صندوق الأدوات؟	Do you have the toolbox?	Do you have the toolbox?	هل لديك صندوق الأدوات؟
+LISAN	p02-vocab-077-5	FLASHCARD	أبحث عن صندوق الأدوات	I am looking for the toolbox	I am looking for the toolbox	أبحث عن صندوق الأدوات
+LISAN	p02-vocab-078-1	FLASHCARD	المقص	the scissors	the scissors	المقص
+LISAN	p02-vocab-078-2	FLASHCARD	أحتاج إلى المقص	I need the scissors	I need the scissors	أحتاج إلى المقص
+LISAN	p02-vocab-078-3	FLASHCARD	أين يمكنني العثور على المقص؟	Where can I find the scissors?	Where can I find the scissors?	أين يمكنني العثور على المقص؟
+LISAN	p02-vocab-078-4	FLASHCARD	هل لديك المقص؟	Do you have the scissors?	Do you have the scissors?	هل لديك المقص؟
+LISAN	p02-vocab-078-5	FLASHCARD	أبحث عن المقص	I am looking for the scissors	I am looking for the scissors	أبحث عن المقص
+LISAN	p02-vocab-079-1	FLASHCARD	شريط القياس	the measuring tape	the measuring tape	شريط القياس
+LISAN	p02-vocab-079-2	FLASHCARD	أحتاج إلى شريط القياس	I need the measuring tape	I need the measuring tape	أحتاج إلى شريط القياس
+LISAN	p02-vocab-079-3	FLASHCARD	أين يمكنني العثور على شريط القياس؟	Where can I find the measuring tape?	Where can I find the measuring tape?	أين يمكنني العثور على شريط القياس؟
+LISAN	p02-vocab-079-4	FLASHCARD	هل لديك شريط القياس؟	Do you have the measuring tape?	Do you have the measuring tape?	هل لديك شريط القياس؟
+LISAN	p02-vocab-079-5	FLASHCARD	أبحث عن شريط القياس	I am looking for the measuring tape	I am looking for the measuring tape	أبحث عن شريط القياس
+LISAN	p02-vocab-080-1	FLASHCARD	القفازات	the gloves	the gloves	القفازات
+LISAN	p02-vocab-080-2	FLASHCARD	أحتاج إلى القفازات	I need the gloves	I need the gloves	أحتاج إلى القفازات
+LISAN	p02-vocab-080-3	FLASHCARD	أين يمكنني العثور على القفازات؟	Where can I find the gloves?	Where can I find the gloves?	أين يمكنني العثور على القفازات؟
+LISAN	p02-vocab-080-4	FLASHCARD	هل لديك القفازات؟	Do you have the gloves?	Do you have the gloves?	هل لديك القفازات؟
+LISAN	p02-vocab-080-5	FLASHCARD	أبحث عن القفازات	I am looking for the gloves	I am looking for the gloves	أبحث عن القفازات
+LISAN	p02-vocab-081-1	FLASHCARD	صندوق التعبئة	the packing box	the packing box	صندوق التعبئة
+LISAN	p02-vocab-081-2	FLASHCARD	أحتاج إلى صندوق التعبئة	I need the packing box	I need the packing box	أحتاج إلى صندوق التعبئة
+LISAN	p02-vocab-081-3	FLASHCARD	أين يمكنني العثور على صندوق التعبئة؟	Where can I find the packing box?	Where can I find the packing box?	أين يمكنني العثور على صندوق التعبئة؟
+LISAN	p02-vocab-081-4	FLASHCARD	هل لديك صندوق التعبئة؟	Do you have the packing box?	Do you have the packing box?	هل لديك صندوق التعبئة؟
+LISAN	p02-vocab-081-5	FLASHCARD	أبحث عن صندوق التعبئة	I am looking for the packing box	I am looking for the packing box	أبحث عن صندوق التعبئة
+LISAN	p02-vocab-082-1	FLASHCARD	الملصق	the label	the label	الملصق
+LISAN	p02-vocab-082-2	FLASHCARD	أحتاج إلى الملصق	I need the label	I need the label	أحتاج إلى الملصق
+LISAN	p02-vocab-082-3	FLASHCARD	أين يمكنني العثور على الملصق؟	Where can I find the label?	Where can I find the label?	أين يمكنني العثور على الملصق؟
+LISAN	p02-vocab-082-4	FLASHCARD	هل لديك الملصق؟	Do you have the label?	Do you have the label?	هل لديك الملصق؟
+LISAN	p02-vocab-082-5	FLASHCARD	أبحث عن الملصق	I am looking for the label	I am looking for the label	أبحث عن الملصق
+LISAN	p02-vocab-083-1	FLASHCARD	دليل الاستخدام	the instruction manual	the instruction manual	دليل الاستخدام
+LISAN	p02-vocab-083-2	FLASHCARD	أحتاج إلى دليل الاستخدام	I need the instruction manual	I need the instruction manual	أحتاج إلى دليل الاستخدام
+LISAN	p02-vocab-083-3	FLASHCARD	أين يمكنني العثور على دليل الاستخدام؟	Where can I find the instruction manual?	Where can I find the instruction manual?	أين يمكنني العثور على دليل الاستخدام؟
+LISAN	p02-vocab-083-4	FLASHCARD	هل لديك دليل الاستخدام؟	Do you have the instruction manual?	Do you have the instruction manual?	هل لديك دليل الاستخدام؟
+LISAN	p02-vocab-083-5	FLASHCARD	أبحث عن دليل الاستخدام	I am looking for the instruction manual	I am looking for the instruction manual	أبحث عن دليل الاستخدام
+MADRASA	p02-math-add-01	FLASHCARD	13 + 4؟	17؛ 13+4 = 17	13 + 4?	17; 13+4 = 17
+MADRASA	p02-math-subtract-01	FLASHCARD	13 − 4؟	9؛ 13-4 = 9	13 − 4?	9; 13-4 = 9
+MADRASA	p02-math-multiply-01	FLASHCARD	4 × 12؟	48؛ 4*12 = 48	4 × 12?	48; 4*12 = 48
+MADRASA	p02-math-divide-01	FLASHCARD	52 ÷ 4؟	13؛ 52/4 = 13	52 ÷ 4?	13; 52/4 = 13
+MADRASA	p02-math-percent-01	FLASHCARD	10% من 130؟	13؛ 130/10 = 13	10% of 130?	13; 130/10 = 13
+MADRASA	p02-math-area-01	FLASHCARD	مساحة مستطيل 13 × 4؟	52 وحدة مربعة؛ 13*4 = 52	Rectangle area 13 × 4?	52 square units; 13*4 = 52
+MADRASA	p02-math-perimeter-01	FLASHCARD	محيط مستطيل 13 × 4؟	34 وحدة طول؛ 2*(13+4) = 34	Rectangle perimeter 13 × 4?	34 length units; 2*(13+4) = 34
+MADRASA	p02-math-square-01	FLASHCARD	مساحة مربع ضلعه 13؟	169 وحدة مربعة؛ 13**2 = 169	Square area, side 13?	169 square units; 13**2 = 169
+MADRASA	p02-math-mean-01	FLASHCARD	متوسط 13، 15، 17؟	15؛ (13+15+17)/3 = 15	Mean of 13, 15, 17?	15; (13+15+17)/3 = 15
+MADRASA	p02-math-meters-01	FLASHCARD	13 مترًا كم سنتيمترًا؟	1300 سم؛ 13*100 = 1300	Centimeters in 13 meters?	1300 cm; 13*100 = 1300
+MADRASA	p02-math-minutes-01	FLASHCARD	13 ساعة كم دقيقة؟	780 دقيقة؛ 13*60 = 780	Minutes in 13 hours?	780 minutes; 13*60 = 780
+MADRASA	p02-math-cube-01	FLASHCARD	حجم مكعب ضلعه 2؟	8 وحدة مكعبة؛ 2**3 = 8	Cube volume, side 2?	8 cubic units; 2**3 = 8
+MADRASA	p02-math-fraction-01	FLASHCARD	نصف 26؟	13؛ 26/2 = 13	Half of 26?	13; 26/2 = 13
+MADRASA	p02-math-sequence-01	FLASHCARD	العدد التالي: 13، 16، 19؟	22؛ 19+3 = 22	Next number: 13, 16, 19?	22; 19+3 = 22
+MADRASA	p02-math-add-02	FLASHCARD	14 + 5؟	19؛ 14+5 = 19	14 + 5?	19; 14+5 = 19
+MADRASA	p02-math-subtract-02	FLASHCARD	14 − 5؟	9؛ 14-5 = 9	14 − 5?	9; 14-5 = 9
+MADRASA	p02-math-multiply-02	FLASHCARD	5 × 12؟	60؛ 5*12 = 60	5 × 12?	60; 5*12 = 60
+MADRASA	p02-math-divide-02	FLASHCARD	56 ÷ 4؟	14؛ 56/4 = 14	56 ÷ 4?	14; 56/4 = 14
+MADRASA	p02-math-percent-02	FLASHCARD	10% من 140؟	14؛ 140/10 = 14	10% of 140?	14; 140/10 = 14
+MADRASA	p02-math-area-02	FLASHCARD	مساحة مستطيل 14 × 5؟	70 وحدة مربعة؛ 14*5 = 70	Rectangle area 14 × 5?	70 square units; 14*5 = 70
+MADRASA	p02-math-perimeter-02	FLASHCARD	محيط مستطيل 14 × 5؟	38 وحدة طول؛ 2*(14+5) = 38	Rectangle perimeter 14 × 5?	38 length units; 2*(14+5) = 38
+MADRASA	p02-math-square-02	FLASHCARD	مساحة مربع ضلعه 14؟	196 وحدة مربعة؛ 14**2 = 196	Square area, side 14?	196 square units; 14**2 = 196
+MADRASA	p02-math-mean-02	FLASHCARD	متوسط 14، 16، 18؟	16؛ (14+16+18)/3 = 16	Mean of 14, 16, 18?	16; (14+16+18)/3 = 16
+MADRASA	p02-math-meters-02	FLASHCARD	14 مترًا كم سنتيمترًا؟	1400 سم؛ 14*100 = 1400	Centimeters in 14 meters?	1400 cm; 14*100 = 1400
+MADRASA	p02-math-minutes-02	FLASHCARD	14 ساعة كم دقيقة؟	840 دقيقة؛ 14*60 = 840	Minutes in 14 hours?	840 minutes; 14*60 = 840
+MADRASA	p02-math-cube-02	FLASHCARD	حجم مكعب ضلعه 3؟	27 وحدة مكعبة؛ 3**3 = 27	Cube volume, side 3?	27 cubic units; 3**3 = 27
+MADRASA	p02-math-fraction-02	FLASHCARD	نصف 28؟	14؛ 28/2 = 14	Half of 28?	14; 28/2 = 14
+MADRASA	p02-math-sequence-02	FLASHCARD	العدد التالي: 14، 17، 20؟	23؛ 20+3 = 23	Next number: 14, 17, 20?	23; 20+3 = 23
+MADRASA	p02-math-add-03	FLASHCARD	15 + 6؟	21؛ 15+6 = 21	15 + 6?	21; 15+6 = 21
+MADRASA	p02-math-subtract-03	FLASHCARD	15 − 6؟	9؛ 15-6 = 9	15 − 6?	9; 15-6 = 9
+MADRASA	p02-math-multiply-03	FLASHCARD	6 × 12؟	72؛ 6*12 = 72	6 × 12?	72; 6*12 = 72
+MADRASA	p02-math-divide-03	FLASHCARD	60 ÷ 4؟	15؛ 60/4 = 15	60 ÷ 4?	15; 60/4 = 15
+MADRASA	p02-math-percent-03	FLASHCARD	10% من 150؟	15؛ 150/10 = 15	10% of 150?	15; 150/10 = 15
+MADRASA	p02-math-area-03	FLASHCARD	مساحة مستطيل 15 × 6؟	90 وحدة مربعة؛ 15*6 = 90	Rectangle area 15 × 6?	90 square units; 15*6 = 90
+MADRASA	p02-math-perimeter-03	FLASHCARD	محيط مستطيل 15 × 6؟	42 وحدة طول؛ 2*(15+6) = 42	Rectangle perimeter 15 × 6?	42 length units; 2*(15+6) = 42
+MADRASA	p02-math-square-03	FLASHCARD	مساحة مربع ضلعه 15؟	225 وحدة مربعة؛ 15**2 = 225	Square area, side 15?	225 square units; 15**2 = 225
+MADRASA	p02-math-mean-03	FLASHCARD	متوسط 15، 17، 19؟	17؛ (15+17+19)/3 = 17	Mean of 15, 17, 19?	17; (15+17+19)/3 = 17
+MADRASA	p02-math-meters-03	FLASHCARD	15 مترًا كم سنتيمترًا؟	1500 سم؛ 15*100 = 1500	Centimeters in 15 meters?	1500 cm; 15*100 = 1500
+MADRASA	p02-math-minutes-03	FLASHCARD	15 ساعة كم دقيقة؟	900 دقيقة؛ 15*60 = 900	Minutes in 15 hours?	900 minutes; 15*60 = 900
+MADRASA	p02-math-cube-03	FLASHCARD	حجم مكعب ضلعه 4؟	64 وحدة مكعبة؛ 4**3 = 64	Cube volume, side 4?	64 cubic units; 4**3 = 64
+MADRASA	p02-math-fraction-03	FLASHCARD	نصف 30؟	15؛ 30/2 = 15	Half of 30?	15; 30/2 = 15
+MADRASA	p02-math-sequence-03	FLASHCARD	العدد التالي: 15، 18، 21؟	24؛ 21+3 = 24	Next number: 15, 18, 21?	24; 21+3 = 24
+MADRASA	p02-math-add-04	FLASHCARD	16 + 7؟	23؛ 16+7 = 23	16 + 7?	23; 16+7 = 23
+MADRASA	p02-math-subtract-04	FLASHCARD	16 − 7؟	9؛ 16-7 = 9	16 − 7?	9; 16-7 = 9
+MADRASA	p02-math-multiply-04	FLASHCARD	7 × 12؟	84؛ 7*12 = 84	7 × 12?	84; 7*12 = 84
+MADRASA	p02-math-divide-04	FLASHCARD	64 ÷ 4؟	16؛ 64/4 = 16	64 ÷ 4?	16; 64/4 = 16
+MADRASA	p02-math-percent-04	FLASHCARD	10% من 160؟	16؛ 160/10 = 16	10% of 160?	16; 160/10 = 16
+MADRASA	p02-math-area-04	FLASHCARD	مساحة مستطيل 16 × 7؟	112 وحدة مربعة؛ 16*7 = 112	Rectangle area 16 × 7?	112 square units; 16*7 = 112
+MADRASA	p02-math-perimeter-04	FLASHCARD	محيط مستطيل 16 × 7؟	46 وحدة طول؛ 2*(16+7) = 46	Rectangle perimeter 16 × 7?	46 length units; 2*(16+7) = 46
+MADRASA	p02-math-square-04	FLASHCARD	مساحة مربع ضلعه 16؟	256 وحدة مربعة؛ 16**2 = 256	Square area, side 16?	256 square units; 16**2 = 256
+MADRASA	p02-math-mean-04	FLASHCARD	متوسط 16، 18، 20؟	18؛ (16+18+20)/3 = 18	Mean of 16, 18, 20?	18; (16+18+20)/3 = 18
+MADRASA	p02-math-meters-04	FLASHCARD	16 مترًا كم سنتيمترًا؟	1600 سم؛ 16*100 = 1600	Centimeters in 16 meters?	1600 cm; 16*100 = 1600
+MADRASA	p02-math-minutes-04	FLASHCARD	16 ساعة كم دقيقة؟	960 دقيقة؛ 16*60 = 960	Minutes in 16 hours?	960 minutes; 16*60 = 960
+MADRASA	p02-math-cube-04	FLASHCARD	حجم مكعب ضلعه 5؟	125 وحدة مكعبة؛ 5**3 = 125	Cube volume, side 5?	125 cubic units; 5**3 = 125
+MADRASA	p02-math-fraction-04	FLASHCARD	نصف 32؟	16؛ 32/2 = 16	Half of 32?	16; 32/2 = 16
+MADRASA	p02-math-sequence-04	FLASHCARD	العدد التالي: 16، 19، 22؟	25؛ 22+3 = 25	Next number: 16, 19, 22?	25; 22+3 = 25
+MADRASA	p02-math-add-05	FLASHCARD	17 + 8؟	25؛ 17+8 = 25	17 + 8?	25; 17+8 = 25
+MADRASA	p02-math-subtract-05	FLASHCARD	17 − 8؟	9؛ 17-8 = 9	17 − 8?	9; 17-8 = 9
+MADRASA	p02-math-multiply-05	FLASHCARD	8 × 12؟	96؛ 8*12 = 96	8 × 12?	96; 8*12 = 96
+MADRASA	p02-math-divide-05	FLASHCARD	68 ÷ 4؟	17؛ 68/4 = 17	68 ÷ 4?	17; 68/4 = 17
+MADRASA	p02-math-percent-05	FLASHCARD	10% من 170؟	17؛ 170/10 = 17	10% of 170?	17; 170/10 = 17
+MADRASA	p02-math-area-05	FLASHCARD	مساحة مستطيل 17 × 8؟	136 وحدة مربعة؛ 17*8 = 136	Rectangle area 17 × 8?	136 square units; 17*8 = 136
+MADRASA	p02-math-perimeter-05	FLASHCARD	محيط مستطيل 17 × 8؟	50 وحدة طول؛ 2*(17+8) = 50	Rectangle perimeter 17 × 8?	50 length units; 2*(17+8) = 50
+MADRASA	p02-math-square-05	FLASHCARD	مساحة مربع ضلعه 17؟	289 وحدة مربعة؛ 17**2 = 289	Square area, side 17?	289 square units; 17**2 = 289
+MADRASA	p02-math-mean-05	FLASHCARD	متوسط 17، 19، 21؟	19؛ (17+19+21)/3 = 19	Mean of 17, 19, 21?	19; (17+19+21)/3 = 19
+MADRASA	p02-math-meters-05	FLASHCARD	17 مترًا كم سنتيمترًا؟	1700 سم؛ 17*100 = 1700	Centimeters in 17 meters?	1700 cm; 17*100 = 1700
+MADRASA	p02-math-minutes-05	FLASHCARD	17 ساعة كم دقيقة؟	1020 دقيقة؛ 17*60 = 1020	Minutes in 17 hours?	1020 minutes; 17*60 = 1020
+MADRASA	p02-math-cube-05	FLASHCARD	حجم مكعب ضلعه 6؟	216 وحدة مكعبة؛ 6**3 = 216	Cube volume, side 6?	216 cubic units; 6**3 = 216
+MADRASA	p02-math-fraction-05	FLASHCARD	نصف 34؟	17؛ 34/2 = 17	Half of 34?	17; 34/2 = 17
+MADRASA	p02-math-sequence-05	FLASHCARD	العدد التالي: 17، 20، 23؟	26؛ 23+3 = 26	Next number: 17, 20, 23?	26; 23+3 = 26
+MADRASA	p02-math-add-06	FLASHCARD	18 + 9؟	27؛ 18+9 = 27	18 + 9?	27; 18+9 = 27
+MADRASA	p02-math-subtract-06	FLASHCARD	18 − 9؟	9؛ 18-9 = 9	18 − 9?	9; 18-9 = 9
+MADRASA	p02-math-multiply-06	FLASHCARD	9 × 12؟	108؛ 9*12 = 108	9 × 12?	108; 9*12 = 108
+MADRASA	p02-math-divide-06	FLASHCARD	72 ÷ 4؟	18؛ 72/4 = 18	72 ÷ 4?	18; 72/4 = 18
+MADRASA	p02-math-percent-06	FLASHCARD	10% من 180؟	18؛ 180/10 = 18	10% of 180?	18; 180/10 = 18
+MADRASA	p02-math-area-06	FLASHCARD	مساحة مستطيل 18 × 9؟	162 وحدة مربعة؛ 18*9 = 162	Rectangle area 18 × 9?	162 square units; 18*9 = 162
+MADRASA	p02-math-perimeter-06	FLASHCARD	محيط مستطيل 18 × 9؟	54 وحدة طول؛ 2*(18+9) = 54	Rectangle perimeter 18 × 9?	54 length units; 2*(18+9) = 54
+MADRASA	p02-math-square-06	FLASHCARD	مساحة مربع ضلعه 18؟	324 وحدة مربعة؛ 18**2 = 324	Square area, side 18?	324 square units; 18**2 = 324
+MADRASA	p02-math-mean-06	FLASHCARD	متوسط 18، 20، 22؟	20؛ (18+20+22)/3 = 20	Mean of 18, 20, 22?	20; (18+20+22)/3 = 20
+MADRASA	p02-math-meters-06	FLASHCARD	18 مترًا كم سنتيمترًا؟	1800 سم؛ 18*100 = 1800	Centimeters in 18 meters?	1800 cm; 18*100 = 1800
+MADRASA	p02-math-minutes-06	FLASHCARD	18 ساعة كم دقيقة؟	1080 دقيقة؛ 18*60 = 1080	Minutes in 18 hours?	1080 minutes; 18*60 = 1080
+MADRASA	p02-math-cube-06	FLASHCARD	حجم مكعب ضلعه 7؟	343 وحدة مكعبة؛ 7**3 = 343	Cube volume, side 7?	343 cubic units; 7**3 = 343
+MADRASA	p02-math-fraction-06	FLASHCARD	نصف 54؟	27؛ 54/2 = 27	Half of 54?	27; 54/2 = 27
+MADRASA	p02-math-sequence-06	FLASHCARD	العدد التالي: 18، 21، 24؟	27؛ 24+3 = 27	Next number: 18, 21, 24?	27; 24+3 = 27
+MADRASA	p02-math-add-07	FLASHCARD	19 + 10؟	29؛ 19+10 = 29	19 + 10?	29; 19+10 = 29
+MADRASA	p02-math-subtract-07	FLASHCARD	19 − 10؟	9؛ 19-10 = 9	19 − 10?	9; 19-10 = 9
+MADRASA	p02-math-multiply-07	FLASHCARD	10 × 12؟	120؛ 10*12 = 120	10 × 12?	120; 10*12 = 120
+MADRASA	p02-math-divide-07	FLASHCARD	76 ÷ 4؟	19؛ 76/4 = 19	76 ÷ 4?	19; 76/4 = 19
+MADRASA	p02-math-percent-07	FLASHCARD	10% من 190؟	19؛ 190/10 = 19	10% of 190?	19; 190/10 = 19
+MADRASA	p02-math-area-07	FLASHCARD	مساحة مستطيل 19 × 10؟	190 وحدة مربعة؛ 19*10 = 190	Rectangle area 19 × 10?	190 square units; 19*10 = 190
+MADRASA	p02-math-perimeter-07	FLASHCARD	محيط مستطيل 19 × 10؟	58 وحدة طول؛ 2*(19+10) = 58	Rectangle perimeter 19 × 10?	58 length units; 2*(19+10) = 58
+MADRASA	p02-math-square-07	FLASHCARD	مساحة مربع ضلعه 19؟	361 وحدة مربعة؛ 19**2 = 361	Square area, side 19?	361 square units; 19**2 = 361
+MADRASA	p02-math-mean-07	FLASHCARD	متوسط 19، 21، 23؟	21؛ (19+21+23)/3 = 21	Mean of 19, 21, 23?	21; (19+21+23)/3 = 21
+MADRASA	p02-math-meters-07	FLASHCARD	19 مترًا كم سنتيمترًا؟	1900 سم؛ 19*100 = 1900	Centimeters in 19 meters?	1900 cm; 19*100 = 1900
+MADRASA	p02-math-minutes-07	FLASHCARD	19 ساعة كم دقيقة؟	1140 دقيقة؛ 19*60 = 1140	Minutes in 19 hours?	1140 minutes; 19*60 = 1140
+MADRASA	p02-math-cube-07	FLASHCARD	حجم مكعب ضلعه 8؟	512 وحدة مكعبة؛ 8**3 = 512	Cube volume, side 8?	512 cubic units; 8**3 = 512
+MADRASA	p02-math-fraction-07	FLASHCARD	نصف 38؟	19؛ 38/2 = 19	Half of 38?	19; 38/2 = 19
+MADRASA	p02-math-sequence-07	FLASHCARD	العدد التالي: 19، 22، 25؟	28؛ 25+3 = 28	Next number: 19, 22, 25?	28; 25+3 = 28
+MADRASA	p02-math-add-08	FLASHCARD	20 + 11؟	31؛ 20+11 = 31	20 + 11?	31; 20+11 = 31
+MADRASA	p02-math-subtract-08	FLASHCARD	20 − 11؟	9؛ 20-11 = 9	20 − 11?	9; 20-11 = 9
+MADRASA	p02-math-multiply-08	FLASHCARD	11 × 12؟	132؛ 11*12 = 132	11 × 12?	132; 11*12 = 132
+MADRASA	p02-math-divide-08	FLASHCARD	80 ÷ 4؟	20؛ 80/4 = 20	80 ÷ 4?	20; 80/4 = 20
+MADRASA	p02-math-percent-08	FLASHCARD	10% من 200؟	20؛ 200/10 = 20	10% of 200?	20; 200/10 = 20
+MADRASA	p02-math-area-08	FLASHCARD	مساحة مستطيل 20 × 11؟	220 وحدة مربعة؛ 20*11 = 220	Rectangle area 20 × 11?	220 square units; 20*11 = 220
+MADRASA	p02-math-perimeter-08	FLASHCARD	محيط مستطيل 20 × 11؟	62 وحدة طول؛ 2*(20+11) = 62	Rectangle perimeter 20 × 11?	62 length units; 2*(20+11) = 62
+MADRASA	p02-math-square-08	FLASHCARD	مساحة مربع ضلعه 20؟	400 وحدة مربعة؛ 20**2 = 400	Square area, side 20?	400 square units; 20**2 = 400
+MADRASA	p02-math-mean-08	FLASHCARD	متوسط 20، 22، 24؟	22؛ (20+22+24)/3 = 22	Mean of 20, 22, 24?	22; (20+22+24)/3 = 22
+MADRASA	p02-math-meters-08	FLASHCARD	20 مترًا كم سنتيمترًا؟	2000 سم؛ 20*100 = 2000	Centimeters in 20 meters?	2000 cm; 20*100 = 2000
+MADRASA	p02-math-minutes-08	FLASHCARD	20 ساعة كم دقيقة؟	1200 دقيقة؛ 20*60 = 1200	Minutes in 20 hours?	1200 minutes; 20*60 = 1200
+MADRASA	p02-math-cube-08	FLASHCARD	حجم مكعب ضلعه 9؟	729 وحدة مكعبة؛ 9**3 = 729	Cube volume, side 9?	729 cubic units; 9**3 = 729
+MADRASA	p02-math-fraction-08	FLASHCARD	نصف 40؟	20؛ 40/2 = 20	Half of 40?	20; 40/2 = 20
+MADRASA	p02-math-sequence-08	FLASHCARD	العدد التالي: 20، 23، 26؟	29؛ 26+3 = 29	Next number: 20, 23, 26?	29; 26+3 = 29
+MADRASA	p02-math-add-09	FLASHCARD	21 + 12؟	33؛ 21+12 = 33	21 + 12?	33; 21+12 = 33
+MADRASA	p02-math-subtract-09	FLASHCARD	21 − 12؟	9؛ 21-12 = 9	21 − 12?	9; 21-12 = 9
+MADRASA	p02-math-multiply-09	FLASHCARD	12 × 12؟	144؛ 12*12 = 144	12 × 12?	144; 12*12 = 144
+MADRASA	p02-math-divide-09	FLASHCARD	84 ÷ 4؟	21؛ 84/4 = 21	84 ÷ 4?	21; 84/4 = 21
+MADRASA	p02-math-percent-09	FLASHCARD	10% من 210؟	21؛ 210/10 = 21	10% of 210?	21; 210/10 = 21
+MADRASA	p02-math-area-09	FLASHCARD	مساحة مستطيل 21 × 12؟	252 وحدة مربعة؛ 21*12 = 252	Rectangle area 21 × 12?	252 square units; 21*12 = 252
+MADRASA	p02-math-perimeter-09	FLASHCARD	محيط مستطيل 21 × 12؟	66 وحدة طول؛ 2*(21+12) = 66	Rectangle perimeter 21 × 12?	66 length units; 2*(21+12) = 66
+MADRASA	p02-math-square-09	FLASHCARD	مساحة مربع ضلعه 21؟	441 وحدة مربعة؛ 21**2 = 441	Square area, side 21?	441 square units; 21**2 = 441
+MADRASA	p02-math-mean-09	FLASHCARD	متوسط 21، 23، 25؟	23؛ (21+23+25)/3 = 23	Mean of 21, 23, 25?	23; (21+23+25)/3 = 23
+MADRASA	p02-math-meters-09	FLASHCARD	21 مترًا كم سنتيمترًا؟	2100 سم؛ 21*100 = 2100	Centimeters in 21 meters?	2100 cm; 21*100 = 2100
+MADRASA	p02-math-minutes-09	FLASHCARD	21 ساعة كم دقيقة؟	1260 دقيقة؛ 21*60 = 1260	Minutes in 21 hours?	1260 minutes; 21*60 = 1260
+MADRASA	p02-math-cube-09	FLASHCARD	حجم مكعب ضلعه 10؟	1000 وحدة مكعبة؛ 10**3 = 1000	Cube volume, side 10?	1000 cubic units; 10**3 = 1000
+MADRASA	p02-math-fraction-09	FLASHCARD	نصف 42؟	21؛ 42/2 = 21	Half of 42?	21; 42/2 = 21
+MADRASA	p02-math-sequence-09	FLASHCARD	العدد التالي: 21، 24، 27؟	30؛ 27+3 = 30	Next number: 21, 24, 27?	30; 27+3 = 30
+MADRASA	p02-math-add-10	FLASHCARD	22 + 13؟	35؛ 22+13 = 35	22 + 13?	35; 22+13 = 35
+MADRASA	p02-math-subtract-10	FLASHCARD	22 − 13؟	9؛ 22-13 = 9	22 − 13?	9; 22-13 = 9
+MADRASA	p02-math-multiply-10	FLASHCARD	13 × 12؟	156؛ 13*12 = 156	13 × 12?	156; 13*12 = 156
+MADRASA	p02-math-divide-10	FLASHCARD	88 ÷ 4؟	22؛ 88/4 = 22	88 ÷ 4?	22; 88/4 = 22
+MADRASA	p02-math-percent-10	FLASHCARD	10% من 220؟	22؛ 220/10 = 22	10% of 220?	22; 220/10 = 22
+MADRASA	p02-math-area-10	FLASHCARD	مساحة مستطيل 22 × 13؟	286 وحدة مربعة؛ 22*13 = 286	Rectangle area 22 × 13?	286 square units; 22*13 = 286
+MADRASA	p02-math-perimeter-10	FLASHCARD	محيط مستطيل 22 × 13؟	70 وحدة طول؛ 2*(22+13) = 70	Rectangle perimeter 22 × 13?	70 length units; 2*(22+13) = 70
+MADRASA	p02-math-square-10	FLASHCARD	مساحة مربع ضلعه 22؟	484 وحدة مربعة؛ 22**2 = 484	Square area, side 22?	484 square units; 22**2 = 484
+MADRASA	p02-math-mean-10	FLASHCARD	متوسط 22، 24، 26؟	24؛ (22+24+26)/3 = 24	Mean of 22, 24, 26?	24; (22+24+26)/3 = 24
+MADRASA	p02-math-meters-10	FLASHCARD	22 مترًا كم سنتيمترًا؟	2200 سم؛ 22*100 = 2200	Centimeters in 22 meters?	2200 cm; 22*100 = 2200
+MADRASA	p02-math-minutes-10	FLASHCARD	22 ساعة كم دقيقة؟	1320 دقيقة؛ 22*60 = 1320	Minutes in 22 hours?	1320 minutes; 22*60 = 1320
+MADRASA	p02-math-cube-10	FLASHCARD	حجم مكعب ضلعه 11؟	1331 وحدة مكعبة؛ 11**3 = 1331	Cube volume, side 11?	1331 cubic units; 11**3 = 1331
+MADRASA	p02-math-fraction-10	FLASHCARD	نصف 44؟	22؛ 44/2 = 22	Half of 44?	22; 44/2 = 22
+MADRASA	p02-math-sequence-10	FLASHCARD	العدد التالي: 22، 25، 28؟	31؛ 28+3 = 31	Next number: 22, 25, 28?	31; 28+3 = 31
+MADRASA	p02-math-fraction-11	FLASHCARD	ربع 84؟	21؛ 84/4 = 21	One quarter of 84?	21; 84/4 = 21
+MADRASA	p02-math-convert-01	FLASHCARD	كم غرامًا في 3 كيلوغرامات؟	3000 غرام؛ 3*1000 = 3000	Grams in 3 kilograms?	3000 grams; 3*1000 = 3000
+AMANAH	p02-guide-001	GUIDE	دخل غير منتظم	سجّل تاريخ كل دخل ومصدره وافصل المبالغ المتوقعة عن المستلمة.	Irregular income	Record each receipt date and source; distinguish expected from received money.
+AMANAH	p02-guide-002	GUIDE	النفقات السنوية	اكتب المصروفات السنوية المعروفة ومواعيدها في قائمة مستقلة للمراجعة الشهرية.	Annual expenses	List known annual expenses and due dates for monthly review.
+AMANAH	p02-guide-003	GUIDE	التحويل بين المحافظ	سجّل طرفي التحويل بالمعرّف نفسه حتى لا يظهر التحويل دخلًا إضافيًا.	Wallet transfers	Link both transfer entries by one identifier so a transfer is not counted as new income.
+AMANAH	p02-guide-004	GUIDE	فرق سعر الصرف	احفظ المبلغ الأصلي وسعر الصرف وتاريخه عند التحويل بدل تعديل السجل السابق.	Exchange rate record	Keep the original amount, conversion rate and date instead of rewriting past records.
+AMANAH	p02-guide-005	GUIDE	المدفوعات المجزأة	اربط كل دفعة بالالتزام الأصلي وسجّل الرصيد المتبقي بعد المطابقة.	Partial payments	Link each payment to its original obligation and reconcile the remaining balance.
+AMANAH	p02-guide-006	GUIDE	فاتورة غير مدفوعة	سجّل الفاتورة كمستحق منفصل عن المصروف المدفوع حتى لا تخلط التوقيت.	Unpaid invoice	Track an unpaid bill separately from cash already spent.
+AMANAH	p02-guide-007	GUIDE	عمولة التحويل	سجّل رسوم التحويل في خانة مستقلة لمعرفة كلفة العملية الفعلية.	Transfer fees	Record the fee separately to identify the transaction's actual cost.
+AMANAH	p02-guide-008	GUIDE	استرداد مبلغ	اربط الاسترداد بالشراء الأصلي وسجّل تاريخ وصول المبلغ.	Refund tracking	Link a refund to the original purchase and record when it arrives.
+AMANAH	p02-guide-009	GUIDE	مصاريف مشتركة	وثّق حصة كل شخص وما دُفع فعليًا، دون نشر بيانات الآخرين.	Shared expenses	Record each share and actual payment without publishing other people's information.
+AMANAH	p02-guide-010	GUIDE	سند مفقود	علّم العملية بأنها تحتاج مستندًا بدل إنشاء سند غير حقيقي.	Missing receipt	Flag a transaction as missing supporting evidence rather than inventing a receipt.
+AMANAH	p02-guide-011	GUIDE	سجل اشتراكات	دوّن تاريخ التجديد والقيمة والعملة وطريقة إلغاء كل اشتراك.	Subscription register	Note renewal date, amount, currency and cancellation method.
+AMANAH	p02-guide-012	GUIDE	مراجعة يومية	قارن عمليات اليوم بالإيصالات وأجّل تصنيف العمليات الملتبسة إلى حين التحقق.	Daily review	Compare today's entries with receipts and defer uncertain classifications.
+AMANAH	p02-guide-013	GUIDE	تقارير حسب العملة	اعرض الإجماليات لكل عملة على حدة ما لم يتوافر تحويل مؤرخ وواضح.	Currency reports	Show totals separately by currency unless a documented dated conversion is available.
+AMANAH	p02-guide-014	GUIDE	هدف ادخار	اكتب الهدف والمبلغ المستهدف وما تحقق وتاريخ المراجعة دون افتراض عائد مضمون.	Savings goal	Record the goal, target, progress and review date without assuming guaranteed returns.
+AMANAH	p02-guide-015	GUIDE	مبلغ متوقع	ضع المبالغ المنتظرة في قائمة توقعات لا في رصيد النقد المتاح.	Expected money	Keep anticipated funds in a forecast, not in available cash.
+AMANAH	p02-guide-016	GUIDE	تصحيح سجل	احفظ سبب التصحيح والقيمة الصحيحة بدل إخفاء الخطأ بصمت.	Correct an entry	Keep the correction reason and correct value instead of silently hiding an error.
+AMANAH	p02-guide-017	GUIDE	تصنيف مشتريات متعددة	وزّع الفاتورة حسب بنودها وتحقق أن مجموع التصنيفات يساوي الإجمالي.	Split purchase categories	Allocate invoice items by category and ensure the splits match its total.
+AMANAH	p02-guide-018	GUIDE	توثيق سلفة	سجّل السلفة والطرف والتسوية في سجل مترابط، مع الحد من البيانات الشخصية.	Advance record	Link an advance, counterparty and settlement while minimizing personal data.
+AMANAH	p02-guide-019	GUIDE	متابعة التكرار	استخدم مرجعًا ثابتًا لكل دفعة دورية وتحقق قبل إضافة نسخة أخرى.	Recurring payment review	Use a stable reference for each recurring payment and check before duplicating it.
+AMANAH	p02-guide-020	GUIDE	أرصدة افتتاحية	وثّق تاريخ البداية والرصيد الفعلي لكل محفظة على حدة.	Opening balances	Document start date and actual opening balance for each wallet.
+AMANAH	p02-guide-021	GUIDE	تصفية حسب فترة	حدّد تاريخ بداية ونهاية التقرير واذكر إن كان يشمل اليوم الأخير.	Date-range report	Define the report start and end and whether the last day is included.
+AMANAH	p02-guide-022	GUIDE	مراجعة مصروف متكرر	حدّد الغرض والتواتر وتاريخ آخر دفع لتكتشف الرسوم المنسية.	Recurring expense review	Record purpose, frequency and last payment to identify overlooked charges.
+AMANAH	p02-guide-023	GUIDE	إجمالي الفواتير	طابق جمع بنود الفاتورة والرسوم والخصم مع المبلغ النهائي.	Invoice total check	Reconcile line items, fees and discounts with the final total.
+AMANAH	p02-guide-024	GUIDE	نسخة من سجل المال	احفظ نسخة مشفرة في مكان مستقل واختبر فتحها دون مشاركة كلمة المرور.	Finance backup	Keep an encrypted independent copy and test access without sharing its password.
+AMANAH	p02-guide-025	GUIDE	تقرير قابل للمراجعة	دوّن الفترة والعملة ومصدر الأرقام والعمليات غير المطابقة في التقرير.	Auditable report	State period, currency, source and unreconciled entries.
+NAHDA	p02-guide-001	GUIDE	تعريف الإنجاز	اكتب شرطًا يمكن ملاحظته يحدد متى تنتهي المهمة فعلًا.	Definition of done	Write an observable condition that indicates the task is actually complete.
+NAHDA	p02-guide-002	GUIDE	تقسيم مهمة كبيرة	قسّمها إلى خطوات لها مخرجات واضحة ورتّبها حسب الاعتماد.	Break down a task	Split it into steps with outputs and order them by dependency.
+NAHDA	p02-guide-003	GUIDE	لوحة العمل	ميّز ما لم يبدأ وما يجري وما انتهى وانقل المهمة بحسب واقعها.	Work board	Separate not started, in progress and done; move items according to reality.
+NAHDA	p02-guide-004	GUIDE	مهمة معلقة	دوّن سبب التعطيل والشخص أو المعلومة اللازمة للمتابعة.	Blocked task	Record the blockage and the person or information needed to proceed.
+NAHDA	p02-guide-005	GUIDE	ترتيب الأولويات	قارن أثر المهمة وموعدها والجهد وابدأ بالضروري الواضح.	Prioritize tasks	Compare impact, due date and effort; start with clearly essential work.
+NAHDA	p02-guide-006	GUIDE	مراجعة التقويم	راجع التعارض بين المواعيد واترك انتقالًا مناسبًا بينها.	Calendar review	Check overlapping appointments and allow transition time.
+NAHDA	p02-guide-007	GUIDE	جلسة تركيز	اختر مخرجًا واحدًا للجلسة وأوقف المشتتات غير الضرورية ثم راجع ما تحقق.	Focus session	Choose one output, silence unnecessary distractions and review progress.
+NAHDA	p02-guide-008	GUIDE	سجل عادة	سجّل اليوم الذي أنجزت فيه العادة ولا تملأ الأيام الناقصة تخمينًا.	Habit log	Record days actually completed; do not guess missing days.
+NAHDA	p02-guide-009	GUIDE	اجتماع قصير	حدّد الموضوع والقرار المطلوب والوقت ثم وثّق الإجراءات المتفق عليها.	Short meeting	Set topic, decision and time; save agreed actions.
+NAHDA	p02-guide-010	GUIDE	موعد تسليم	اتفق على المخرجات والموعد ومسؤول الاستلام قبل بدء العمل.	Delivery date	Agree on output, deadline and recipient before starting.
+NAHDA	p02-guide-011	GUIDE	تقدير الجهد	سجّل تقديرًا أوليًا وقارنه بالوقت الفعلي لتحسين تقديرات المستقبل.	Effort estimate	Compare an initial estimate with actual time to improve future estimates.
+NAHDA	p02-guide-012	GUIDE	قائمة انتظار	احفظ الأفكار المؤجلة خارج قائمة المهام النشطة وراجعها دوريًا.	Backlog	Keep deferred ideas outside active tasks and revisit regularly.
+NAHDA	p02-guide-013	GUIDE	تسليم مهمة	وثّق الحالة الحالية والملفات اللازمة والخطوة التالية لمن سيتابع.	Task handoff	Document current state, required files and next step for the next owner.
+NAHDA	p02-guide-014	GUIDE	تغيير نطاق المشروع	سجّل الطلب وأثره على الوقت والمخرجات قبل اعتماده.	Scope change	Record the request and its time and deliverable impact before approval.
+NAHDA	p02-guide-015	GUIDE	معلم المشروع	اجعل كل مرحلة ترتبط بمخرج يمكن قبوله لا بتاريخ فقط.	Milestone	Tie each milestone to an acceptable output, not just a date.
+NAHDA	p02-guide-016	GUIDE	مراجعة يوم العمل	اذكر المنجز وما توقف وما يجب البدء به غدًا.	Daily work review	Note completed work, blockers and tomorrow's first action.
+NAHDA	p02-guide-017	GUIDE	وقت احتياطي	اترك هامشًا للمهام غير المتوقعة ولا تملأ اليوم بالتزامات متداخلة.	Schedule buffer	Leave room for unexpected work and avoid overlapping commitments.
+NAHDA	p02-guide-018	GUIDE	قالب مشروع قابل لإعادة الاستخدام	احذف التفاصيل الشخصية من القالب واحتفظ بالخطوات العامة فقط.	Reusable project template	Remove personal details and retain only general steps.
+NAHDA	p02-guide-019	GUIDE	تعلم من التأخير	وثّق السبب المؤثر في الموعد واختر تعديلًا واحدًا قابلًا للتجربة.	Learn from delays	Identify the cause and choose one testable adjustment.
+NAHDA	p02-guide-020	GUIDE	قائمة تحقق للتسليم	راجع أسماء الملفات وإمكانية فتحها والمتطلبات قبل الإرسال.	Delivery checklist	Check file names, readability and requirements before sending.
+NAHDA	p02-guide-021	GUIDE	تفويض واضح	حدّد صاحب المهمة وصلاحياته والمخرج المتوقع وموعد المتابعة.	Clear delegation	Define owner, authority, output and follow-up date.
+NAHDA	p02-guide-022	GUIDE	أرشفة مشروع	احفظ المخرجات النهائية والقرارات والدروس وميّز النسخ القديمة.	Archive a project	Save final outputs, decisions and lessons; mark obsolete drafts.
+NAHDA	p02-guide-023	GUIDE	مراجعة هدف طويل	قسّم الهدف إلى نتائج مرحلية وراجع المؤشر بدل الاكتفاء بقائمة نشاط.	Long-term goal review	Define intermediate outcomes and review the indicator rather than activity alone.
+NAHDA	p02-guide-024	GUIDE	تجربة صغيرة	حدّد فرضية ومعيارًا للنتيجة وجرّب تعديلًا محدودًا قبل التوسع.	Small experiment	Define a hypothesis and outcome criterion; test a limited change before scaling.
+NAHDA	p02-guide-025	GUIDE	إغلاق المهمة	تحقق من معيار الإنجاز وسجّل رابط المخرج قبل إغلاقها.	Close a task	Verify the completion condition and record the output link before closing.
+IKTIFA	p02-guide-001	GUIDE	وحدة قياس ثابتة	اختر وحدة لكل صنف وسجّل التحويل عند شراء عبوة بوحدة مختلفة.	Consistent units	Choose a unit per item and record conversions for different package sizes.
+IKTIFA	p02-guide-002	GUIDE	مكان التخزين	سجّل الغرفة والرف أو الصندوق لتسهيل العثور على الصنف.	Storage location	Record room, shelf or box to locate each item.
+IKTIFA	p02-guide-003	GUIDE	تجميع الأصناف	صنّف المتشابهات حسب الاستخدام لا حسب اسم المتجر وحده.	Item categories	Group items by use rather than store name alone.
+IKTIFA	p02-guide-004	GUIDE	سجل دخول المخزون	وثّق الكمية والتاريخ والمصدر عند إضافة صنف.	Stock intake	Record quantity, date and source when adding stock.
+IKTIFA	p02-guide-005	GUIDE	سجل خروج المخزون	دوّن الكمية الخارجة والغرض ولا تعدّل الرصيد دون أثر.	Stock removal	Log quantity removed and purpose without silently changing the balance.
+IKTIFA	p02-guide-006	GUIDE	العبوة المفتوحة	ميّز العبوات المفتوحة وسجّل تاريخ فتحها حسب تعليمات الملصق.	Opened packages	Identify opened packages and note opening dates according to labels.
+IKTIFA	p02-guide-007	GUIDE	دفعات مختلفة	افصل الدفعات التي تحمل تواريخ صلاحية أو رموزًا مختلفة.	Separate batches	Separate batches with different expiry dates or batch codes.
+IKTIFA	p02-guide-008	GUIDE	الأقرب موعدًا	رتّب المراجعة حسب أقرب تاريخ صلاحية مسجل مع اتباع تعليمات التخزين.	Earliest dated items	Review by earliest recorded expiry, following storage instructions.
+IKTIFA	p02-guide-009	GUIDE	مخزون تالف	اعزل التالف عن الكمية المتاحة وسجّل سبب استبعاده.	Damaged stock	Separate damaged items from available stock and record the reason.
+IKTIFA	p02-guide-010	GUIDE	كمية محجوزة	ميّز الكمية المخصصة لمهمة عن الكمية المتاحة للاستخدام.	Reserved quantity	Distinguish allocated units from available units.
+IKTIFA	p02-guide-011	GUIDE	مشتريات مخططة	قارن القائمة باحتياجك والكمية المتبقية قبل الخروج.	Planned purchases	Compare the shopping list with needs and remaining stock before leaving.
+IKTIFA	p02-guide-012	GUIDE	أصناف غير متوفرة	سجّل البدائل المقبولة وميّزها من الصنف المطلوب أصلًا.	Unavailable items	List acceptable alternatives separately from the original item.
+IKTIFA	p02-guide-013	GUIDE	سعر الوحدة	اقسم السعر على الكمية بوحدة موحدة قبل مقارنة عبوتين.	Unit price	Divide price by quantity in a common unit before comparing packages.
+IKTIFA	p02-guide-014	GUIDE	تاريخ مقارنة السعر	احتفظ بتاريخ السعر والمتجر والعبوة لأن السعر قد يتغير.	Price date	Keep date, store and package details because prices can change.
+IKTIFA	p02-guide-015	GUIDE	المخزون المستعار	دوّن الصنف وموعد إعادته ولا تصنفه ملكية دائمة.	Borrowed inventory	Record the item and return date without treating it as owned.
+IKTIFA	p02-guide-016	GUIDE	الأغراض المعارة	سجّل ما خرج وما عاد دون نشر بيانات المستعير.	Loaned items	Track what left and returned without publishing borrower data.
+IKTIFA	p02-guide-017	GUIDE	رقم تسلسلي	سجّل الرقم التسلسلي للأجهزة التي تحتاج تمييز كل قطعة منفردة.	Serial number	Record serial numbers where individual devices need distinguishing.
+IKTIFA	p02-guide-018	GUIDE	رمز صنف محلي	أنشئ معرّفًا داخليًا فريدًا عند عدم وجود باركود ولا تدّعِ أنه GTIN.	Local item code	Assign a unique internal identifier if a barcode is absent; do not call it a GTIN.
+IKTIFA	p02-guide-019	GUIDE	صورة الصنف	التقط صورة توضّح العبوة دون إظهار مستندات أو أشخاص بالخلفية.	Item photo	Photograph the package without exposing documents or people in the background.
+IKTIFA	p02-guide-020	GUIDE	تغيير مكان صنف	حدّث الموقع عند نقل الصنف بين الرفوف مع بقاء هوية الصنف.	Stock relocation	Update location when moving items while retaining their identity.
+IKTIFA	p02-guide-021	GUIDE	عبوات بالجملة	سجّل عدد العبوات وما تحتويه كل عبوة للتحويل إلى الوحدة الأساسية.	Bulk packages	Record package count and contents per package for conversion to base units.
+IKTIFA	p02-guide-022	GUIDE	اختلاف الجرد	أعد العد وافحص الوحدات والحركات الأخيرة قبل تصحيح الرصيد.	Stock discrepancy	Recount and check units and recent movements before correcting balances.
+IKTIFA	p02-guide-023	GUIDE	الحد الأعلى	حدّد مساحة التخزين والكمية القابلة للاستخدام بدل التكديس غير المدروس.	Maximum stock	Consider storage space and usable quantity rather than uncontrolled accumulation.
+IKTIFA	p02-guide-024	GUIDE	متوسط الاستهلاك	استخدم كمية الاستهلاك الفعلي خلال فترة معروفة لتقدير الاحتياج.	Consumption rate	Use actual consumption over a known period to estimate need.
+IKTIFA	p02-guide-025	GUIDE	مدة التوريد	دوّن الزمن بين طلب الصنف واستلامه لاختيار موعد المراجعة.	Lead time	Record time between ordering and receipt to schedule reviews.
+IKTIFA	p02-guide-026	GUIDE	تسليم طلب ناقص	طابق ما استلمته مع الطلب وسجّل البنود الناقصة منفصلة.	Partial delivery	Compare delivered items with the order and list missing lines separately.
+IKTIFA	p02-guide-027	GUIDE	استبدال صنف	احتفظ بمرجع الصنف السابق والجديد عند الاستبدال.	Item replacement	Retain references to old and replacement items.
+IKTIFA	p02-guide-028	GUIDE	أدوات الصيانة	اجمع سجل الأدوات والملحقات اللازمة لكل جهاز بدل خلطها.	Maintenance supplies	Group tools and accessories by the device they support.
+IKTIFA	p02-guide-029	GUIDE	سجل ضمان	احفظ موعد انتهاء الضمان ورابط الفاتورة وشروط الجهة المصدرة.	Warranty record	Keep warranty end date, invoice reference and issuer conditions.
+IKTIFA	p02-guide-030	GUIDE	مواد موسمية	راجع الأصناف المرتبطة بموسم محدد قبل بدء الموسم وبعد انتهائه.	Seasonal items	Review season-specific items before and after their season.
+IKTIFA	p02-guide-031	GUIDE	مستند تعليمات	اربط دليل الاستخدام بالصنف الصحيح وميّز إصدار الدليل.	Instruction record	Link instructions to the correct item and identify the manual version.
+IKTIFA	p02-guide-032	GUIDE	جرد غرفة واحدة	راجع مساحة محدودة في كل جلسة وحدد تاريخ إكمالها.	Room-by-room inventory	Review one area at a time and record its completion date.
+IKTIFA	p02-guide-033	GUIDE	صنف متعدد الأحجام	استخدم سجلًا منفصلًا عندما تختلف الكمية أو العبوة أو الاستخدام.	Size variants	Use separate entries when package size, quantity or use differs.
+IKTIFA	p02-guide-034	GUIDE	تصدير قائمة الجرد	دوّن تاريخ استخراج القائمة ووحداتها وافصل البيانات الشخصية.	Inventory export	Note extraction date and units; exclude personal details.
+IKTIFA	p02-guide-035	GUIDE	مراجعة قائمة مكررة	قارن المعرّف والحجم والدفعة قبل دمج سجلين متشابهين.	Duplicate stock review	Check identity, size and batch before merging similar entries.
+WAQF	p02-guide-001	GUIDE	تحديد المستفيدين	صف الفئة المستهدفة دون نشر أسماء أو معلومات شخصية غير لازمة.	Beneficiary scope	Describe the intended group without exposing unnecessary personal data.
+WAQF	p02-guide-002	GUIDE	تحقق من الحاجة	اسأل أصحاب المصلحة عن المشكلة قبل اختيار النشاط وسجّل ما وجدته.	Needs assessment	Ask stakeholders about the problem before choosing activities; document findings.
+WAQF	p02-guide-003	GUIDE	خطة نتائج	اربط كل نشاط بنتيجة متوقعة قابلة للملاحظة.	Results plan	Link each activity to an observable intended outcome.
+WAQF	p02-guide-004	GUIDE	خط أساس	سجّل قيمة المؤشر قبل بداية النشاط للمقارنة لاحقًا.	Baseline	Record an indicator before activity begins for later comparison.
+WAQF	p02-guide-005	GUIDE	مؤشر مخرجات	احسب المخرجات التي يمكن إثباتها ولا تساوها بالأثر طويل المدى.	Output indicator	Count demonstrable outputs without equating them to long-term impact.
+WAQF	p02-guide-006	GUIDE	مصدر القياس	وثّق طريقة جمع المؤشر ومن راجعه وتاريخ القياس.	Measurement source	Record collection method, reviewer and measurement date.
+WAQF	p02-guide-007	GUIDE	جدول موارد عينية	افصل المواد المتاحة عن المواد المطلوبة وسجّل مكانها.	In-kind resources	Separate available and requested materials and record locations.
+WAQF	p02-guide-008	GUIDE	أدوار الفريق	حدّد المسؤول عن كل مخرج ونقطة التواصل.	Team roles	Assign responsibility for each output and a contact point.
+WAQF	p02-guide-009	GUIDE	خطة مخاطر المبادرة	حدّد خطرًا محتملًا وإجراء تقليل أثره ومسؤول المتابعة.	Initiative risks	Identify a risk, mitigation action and follow-up owner.
+WAQF	p02-guide-010	GUIDE	موافقة على المشاركة	وضّح الغرض من جمع المعلومات واطلب الموافقة قبل تسجيلها.	Participation consent	Explain why information is collected and seek consent before recording it.
+WAQF	p02-guide-011	GUIDE	اجتماع أصحاب المصلحة	وثّق المسائل المفتوحة والقرارات دون إسناد قول لمشارك لم يقله.	Stakeholder meeting	Document open issues and decisions without inventing participant statements.
+WAQF	p02-guide-012	GUIDE	خطة مرحلة تجريبية	ابدأ بنطاق صغير ومعيار تقييم واضح قبل التوسع.	Pilot plan	Start with a limited scope and clear evaluation criterion.
+WAQF	p02-guide-013	GUIDE	تغذية راجعة	وفّر قناة آمنة للملاحظات وسجّل الردود دون كشف الهوية بلا حاجة.	Feedback	Provide a safe feedback channel and avoid unnecessary identity disclosure.
+WAQF	p02-guide-014	GUIDE	سجل قرارات	دوّن القرار وتاريخه والمسوغ والمسؤول عن تنفيذه.	Decision register	Record decision, date, rationale and implementation owner.
+WAQF	p02-guide-015	GUIDE	مقارنة النتائج	قارن قيمة المؤشر في فترتين بالطريقة نفسها واذكر القيود.	Outcome comparison	Compare an indicator consistently across periods and state limitations.
+WAQF	p02-guide-016	GUIDE	إدارة تغيير	وضح أثر تغيير النشاط على المستفيدين والموارد والموعد.	Change management	Explain how an activity change affects people, resources and timing.
+WAQF	p02-guide-017	GUIDE	خطة صيانة	حدّد المسؤول عن متابعة الموجودات بعد تسليم المبادرة.	Maintenance plan	Assign follow-up responsibility for assets after handover.
+WAQF	p02-guide-018	GUIDE	تقرير دوري	ميّز ما أُنجز وما تأخر وما لم يُتحقق منه.	Periodic report	Distinguish finished, delayed and unverified work.
+WAQF	p02-guide-019	GUIDE	تسليم المبادرة	وثّق الموجودات والإجراءات ونقاط التواصل اللازمة للاستمرار.	Initiative handover	Document assets, processes and contacts needed for continuity.
+WAQF	p02-guide-020	GUIDE	دروس مستفادة	سجّل التحسينات المقترحة والأدلة التي قادت إليها.	Lessons learned	Record proposed improvements and evidence supporting them.
+SADAQA	p02-guide-001	GUIDE	وصف خدمة مهارية	حدّد ما تستطيع تقديمه وما يقع خارج خبرتك.	Skill service scope	State what you can offer and what is outside your expertise.
+SADAQA	p02-guide-002	GUIDE	تحديد التوافر	دوّن الفترات المناسبة ومدة الالتزام دون مشاركة عنوان المنزل.	Availability	Record suitable time slots and commitment length without sharing a home address.
+SADAQA	p02-guide-003	GUIDE	تجهيز مواد جلسة	جهّز ملفات يمكن فتحها وراجع حقوق استخدامها قبل المشاركة.	Session materials	Prepare accessible files and check usage rights before sharing.
+SADAQA	p02-guide-004	GUIDE	هدف تعلم محدد	اتفق على مهارة يمكن للمشارك تطبيقها في نهاية الجلسة.	Learning objective	Agree on a skill the participant can apply by the end.
+SADAQA	p02-guide-005	GUIDE	تقييم نقطة البداية	اطلب من المتعلم تنفيذ مثال بسيط لتحديد المستوى المناسب.	Starting assessment	Ask the learner to try a simple example to identify a suitable level.
+SADAQA	p02-guide-006	GUIDE	شرح خطوة خطوة	اعرض خطوة واحدة ثم دع المتعلم يجربها قبل الانتقال.	Step-by-step teaching	Show one step and let the learner try before moving on.
+SADAQA	p02-guide-007	GUIDE	تطوع عن بعد	اتفق على قناة التواصل والملفات اللازمة واختبرها قبل الموعد.	Remote volunteering	Agree on communication channel and files; test them before the session.
+SADAQA	p02-guide-008	GUIDE	حدود المشاركة	اطلب الإذن قبل مشاركة صورة أو تسجيل جلسة مع الآخرين.	Sharing boundaries	Ask permission before sharing images or recordings of sessions.
+SADAQA	p02-guide-009	GUIDE	تأكيد حضور	ميّز الحضور المؤكد عن الدعوة ولا تفترض مشاركة من لم يحضر.	Attendance confirmation	Distinguish confirmed attendance from invitations.
+SADAQA	p02-guide-010	GUIDE	قياس تعلم	اطلب تطبيقًا عمليًا قصيرًا مرتبطًا بهدف الجلسة.	Learning check	Ask for a brief practical task tied to the session goal.
+SADAQA	p02-guide-011	GUIDE	ملاحظات بناءة	صف السلوك أو العمل القابل للتحسين واقترح خطوة محددة.	Constructive feedback	Describe improvable work or behavior and suggest a concrete step.
+SADAQA	p02-guide-012	GUIDE	مواد بديلة	وفّر شرحًا نصيًا مختصرًا إذا تعذر عرض المادة المرئية.	Alternative materials	Provide a short text explanation if visual material cannot be shown.
+SADAQA	p02-guide-013	GUIDE	تسليم مهمة تطوعية	دوّن ما أتممته وما يحتاج متابعة دون كشف بيانات المستفيدين.	Volunteer handoff	Record completed and pending work without exposing beneficiaries.
+SADAQA	p02-guide-014	GUIDE	إلغاء موعد	أبلغ الأطراف عبر قناة متفق عليها وحدد خيار إعادة الجدولة.	Cancel a session	Notify participants through the agreed channel and offer rescheduling.
+SADAQA	p02-guide-015	GUIDE	مراجعة فرص التطوع	تحقق من الجهة والوصف والالتزام قبل الموافقة على فرصة.	Opportunity review	Verify organizer, description and commitment before accepting.
+SADAQA	p02-guide-016	GUIDE	عمل جماعي	قسّم الأدوار وحدّد مخرجًا مشتركًا وطريقة لتبادل الملفات.	Group volunteering	Assign roles, a shared output and a file exchange method.
+SADAQA	p02-guide-017	GUIDE	إتاحة الجلسة	اسأل عن احتياج الوصول وقدّم خيارات مناسبة للمواد والوقت.	Accessible session	Ask about accessibility needs and offer suitable material and timing options.
+SADAQA	p02-guide-018	GUIDE	توثيق نتيجة	سجّل المخرج الذي يمكن التحقق منه بدل ادعاء أثر غير مقاس.	Document a result	Record verifiable outputs rather than claiming unmeasured impact.
+SADAQA	p02-guide-019	GUIDE	تحسين مهارة المدرب	راجع سؤالًا لم يتضح للمتعلم وأعد صياغة شرحه.	Improve teaching	Review a confusing question and revise its explanation.
+SADAQA	p02-guide-020	GUIDE	إغلاق الالتزام	أكّد انتهاء العمل والمهام المتبقية واحفظ ملخصًا خاليًا من البيانات الحساسة.	Close a volunteer commitment	Confirm completion and outstanding tasks; retain a non-sensitive summary.
+BASIRA	p02-guide-001	GUIDE	الرمز ليس شهادة	معرّف المنتج لا يثبت الجودة أو الأصل أو سلامة الاستعمال بمفرده.	Identifier is not certification	A product identifier alone does not establish quality, origin or safe use.
+BASIRA	p02-guide-002	GUIDE	اسم المنتج الكامل	انسخ الاسم التجاري والوصف كما يظهران على العبوة دون استنتاج.	Full product name	Copy the commercial name and description as printed without inference.
+BASIRA	p02-guide-003	GUIDE	حجم العبوة	سجّل الوزن أو السعة ووحدتها قبل مقارنة السعر.	Package quantity	Record weight or volume and its unit before price comparison.
+BASIRA	p02-guide-004	GUIDE	تمييز الإصدار	قارن النكهة أو اللون أو الحجم لتجنب ربط سجل بعبوة مختلفة.	Variant identity	Compare flavor, color or size to avoid attaching the wrong record.
+BASIRA	p02-guide-005	GUIDE	رقم الدفعة	احفظ رمز الدفعة كما هو إذا كان مطلوبًا وميّزه من الباركود.	Batch code	Record the batch code as printed when needed; distinguish it from the barcode.
+BASIRA	p02-guide-006	GUIDE	الملصق متعدد اللغات	اختر النص المطابق للعبوة واذكر لغة النسخة المقتبسة.	Multilingual label	Use text matching the package and note the quoted language.
+BASIRA	p02-guide-007	GUIDE	تاريخ قراءة العبوة	أضف تاريخ الملاحظة لأن التصميم والمكونات قد تتغير.	Observation date	Date the observation because packaging and ingredients may change.
+BASIRA	p02-guide-008	GUIDE	بيانات ناقصة	اعرض الحقل على أنه غير معروف بدل ملئه بخانة تخمينية.	Missing data	Mark an absent field unknown instead of guessing it.
+BASIRA	p02-guide-009	GUIDE	مصدر معلومة	دوّن اسم المصدر ورابطه وتاريخ الاطلاع لكل ادعاء خارجي.	Information provenance	Record source name, URL and access date for external claims.
+BASIRA	p02-guide-010	GUIDE	اختلاف مصادر	اعرض الاختلاف ووقت الاطلاع ولا تختَر نتيجة اعتمادًا على عدد المصادر فقط.	Conflicting sources	Show disagreement and access dates; do not decide by source count alone.
+BASIRA	p02-guide-011	GUIDE	مقارنة بوحدة واحدة	وحّد وحدة الكمية قبل مقارنة القيم الرقمية المسجلة.	Comparable units	Normalize quantity units before comparing recorded numeric values.
+BASIRA	p02-guide-012	GUIDE	خطأ في المسح	أعد التقاط الرمز بإضاءة جيدة وقارنه بالأرقام المطبوعة.	Scan error	Rescan in good light and compare with printed digits.
+BASIRA	p02-guide-013	GUIDE	رمز غير مقروء	سجّل الرقم الظاهر يدويًا إن أمكن دون استنتاج الأرقام المفقودة.	Unreadable code	Enter visible digits manually when possible; never infer missing digits.
+BASIRA	p02-guide-014	GUIDE	صورة واضحة	التقط صورة مستقيمة للملصق من دون انعكاس أو تفاصيل شخصية.	Clear label photo	Capture the label straight on, without glare or personal details.
+BASIRA	p02-guide-015	GUIDE	مراجعة نص مستخرج	طابق النص المستخرج مع الملصق خصوصًا الأرقام والوحدات.	Extracted text review	Compare extracted text with the label, especially digits and units.
+BASIRA	p02-guide-016	GUIDE	وصف مكونات	انقل النص كما هو ولا تحوله تلقائيًا إلى حكم صحي.	Ingredients transcription	Transcribe the text without turning it automatically into a health verdict.
+BASIRA	p02-guide-017	GUIDE	تحذير العبوة	احتفظ بعبارة التحذير كما وردت وحدد مصدرها وتاريخه.	Package warning	Preserve the warning as written and identify source and date.
+BASIRA	p02-guide-018	GUIDE	بلد منشأ معلن	سجّل النص المعلن على العبوة ولا تستنتج بلد التصنيع من بادئة الرمز.	Declared origin	Record the package statement; do not infer manufacturing country from a barcode prefix.
+BASIRA	p02-guide-019	GUIDE	عنوان الشركة	ميّز عنوان الجهة المسؤولة عن التسويق من مكان تصنيع المنتج.	Company address	Distinguish a marketer's address from production location.
+BASIRA	p02-guide-020	GUIDE	سعر محلي	سجّل عملة السعر والمتجر والتاريخ ولا تعمم عينة واحدة.	Local price	Record currency, store and date; do not generalize one observation.
+BASIRA	p02-guide-021	GUIDE	العرض الترويجي	ميّز السعر المؤقت من السعر المعتاد وسجّل شروط العرض المعلنة.	Promotional price	Distinguish temporary and regular prices and record stated conditions.
+BASIRA	p02-guide-022	GUIDE	العبوة الجديدة	أنشئ ملاحظة جديدة عند تغير العبوة بدل محو الملاحظات السابقة.	New packaging	Create a new observation when packaging changes instead of deleting history.
+BASIRA	p02-guide-023	GUIDE	استعلام دون اتصال	ميّز نتيجة محفوظة سابقًا من نتيجة حديثة جلبت من الشبكة.	Offline lookup	Distinguish a cached result from a fresh network lookup.
+BASIRA	p02-guide-024	GUIDE	فشل الاستعلام	الاستجابة الفارغة لا تعني أن المنتج مزيف أو غير موجود عالميًا.	Lookup failure	An empty response does not establish that a product is fake or absent worldwide.
+BASIRA	p02-guide-025	GUIDE	رابط QR	اقرأ عنوان الوجهة قبل فتحه ولا تدخل معلومات حساسة في صفحة مجهولة.	QR destination	Inspect the destination before opening; avoid sensitive input on unknown pages.
+BASIRA	p02-guide-026	GUIDE	وصف نطاق البيانات	اعرض ما إذا كان الحقل بيانات عبوة أو ملاحظة شخصية أو مصدرًا خارجيًا.	Data scope	Label fields as package evidence, personal observation or external source.
+BASIRA	p02-guide-027	GUIDE	ترخيص صورة	تحقق من حق إعادة نشر الصورة ولا تفترض أن ظهورها في موقع يجيز نسخها.	Image permission	Verify redistribution permission; public visibility does not authorize copying.
+BASIRA	p02-guide-028	GUIDE	معلومة ملكية	ابحث عن وثيقة حديثة ومحددة للجهة قبل إسناد ملكية علامة تجارية.	Ownership evidence	Seek a current document identifying the entity before attributing brand ownership.
+BASIRA	p02-guide-029	GUIDE	ادعاء مقاطعة	ميّز الدليل الموثق من الرأي ولا تصنف المنتجات بلا أساس محدد.	Boycott claim	Distinguish documented evidence from opinion; avoid unsupported classification.
+BASIRA	p02-guide-030	GUIDE	سجل تعديل	احتفظ بسبب تصحيح بيانات المنتج ومصدر المعلومات الجديدة.	Correction history	Keep the correction reason and source for updated product information.
+BASIRA	p02-guide-031	GUIDE	مطابقة رقم المنتج	قارن رقم العبوة كاملًا مع رقم السجل بدل الاعتماد على تشابه الاسم.	Code matching	Compare the complete package code with the record, not just a similar name.
+BASIRA	p02-guide-032	GUIDE	وحدة الحصة	لا تخلط قيمة لحصة واحدة بقيمة لكل مئة وحدة وزن أو حجم.	Serving basis	Do not mix per-serving figures with values per hundred weight or volume units.
+BASIRA	p02-guide-033	GUIDE	كتابة اسم العلامة	احفظ الاسم كما يظهر مع تهجئة بديلة للبحث دون دمج العلامات تلقائيًا.	Brand spelling	Keep printed spelling and search aliases without automatically merging brands.
+BASIRA	p02-guide-034	GUIDE	التحقق من المصدر الأصلي	ارجع إلى الملصق أو الوثيقة الأصلية عند اقتباس ادعاء من مصدر ثانوي.	Primary product evidence	Consult original packaging or documents when a secondary source repeats a claim.
+BASIRA	p02-guide-035	GUIDE	لقطة مقارنة	سجّل تاريخ المقارنة ونطاقها وحقولها المفقودة كي يمكن مراجعتها.	Comparison snapshot	Record comparison date, scope and missing fields so it can be reviewed.
+AQL	p02-guide-001	GUIDE	الفرضية	اقتراح قابل للاختبار يربط توقعًا بدليل يمكن جمعه.	Hypothesis	A testable proposal connecting a prediction with evidence that can be collected.
+AQL	p02-guide-002	GUIDE	الملاحظة	وصف لما قيس أو شوهد، يختلف عن تفسير سبب حدوثه.	Observation	A description of what was measured or observed, distinct from explanation.
+AQL	p02-guide-003	GUIDE	العينة	جزء من مجموعة يُدرس لفهمها؛ طريقة الاختيار تؤثر في التمثيل.	Sample	A subset studied to understand a population; selection affects representativeness.
+AQL	p02-guide-004	GUIDE	المتغير المستقل	عامل يُغيّر أو يُقارن في دراسة لفحص ارتباطه بنتيجة.	Independent variable	A factor varied or compared to investigate its relation to an outcome.
+AQL	p02-guide-005	GUIDE	المتغير التابع	النتيجة التي تقاس في دراسة مقارنة.	Dependent variable	The outcome measured in a comparative study.
+AQL	p02-guide-006	GUIDE	مجموعة مقارنة	مجموعة مرجعية تساعد في فصل أثر التدخل عن عوامل أخرى.	Comparison group	A reference group that helps distinguish intervention effects from other factors.
+AQL	p02-guide-007	GUIDE	الارتباط والسببية	تزامن متغيرين لا يثبت أن أحدهما سبب الآخر.	Correlation and causation	Variables moving together do not establish that one causes the other.
+AQL	p02-guide-008	GUIDE	قابلية التكرار	توثيق الخطوات والظروف يتيح إعادة التجربة وفحص النتائج.	Repeatability	Documenting steps and conditions enables repetition and examination.
+AQL	p02-guide-009	GUIDE	حدود القياس	لكل أداة دقة ونطاق؛ لا تكتب منازل عشرية أكثر مما يدعمه القياس.	Measurement limits	Every instrument has accuracy and range; avoid unsupported decimal precision.
+AQL	p02-guide-010	GUIDE	المصدر الأولي	شهادة أو وثيقة أو نتيجة مباشرة من الحدث أو الدراسة نفسها.	Primary source	Direct evidence or documentation from the event or original study.
+AQL	p02-guide-011	GUIDE	المصدر الثانوي	مادة تشرح أو تحلل مصادر أولية ويجب تتبع إسنادها.	Secondary source	Material interpreting primary sources whose attribution should be traceable.
+AQL	p02-guide-012	GUIDE	الاقتباس	انقل الجزء المحدد بوضوح وانسبه إلى صاحبه ضمن حدود الإذن.	Quotation	Clearly identify quoted material and attribute it within applicable permission.
+AQL	p02-guide-013	GUIDE	إعادة الصياغة	عبّر عن المعنى بأسلوبك مع إسناد الفكرة إلى مصدرها عند الحاجة.	Paraphrase	Express the meaning in your own words while crediting its source when needed.
+AQL	p02-guide-014	GUIDE	فهرس الموضوعات	قائمة مرتبة تربط الكلمات المهمة بمواضعها في مجموعة وثائق.	Subject index	An organized list linking important terms to locations in documents.
+AQL	p02-guide-015	GUIDE	البيانات الوصفية	معلومات تصف المادة، مثل عنوانها ومؤلفها وتاريخها وترخيصها.	Metadata	Information describing material, such as title, creator, date and license.
+AQL	p02-guide-016	GUIDE	معرّف دائم	مرجع ثابت لمادة يساعد في تمييزها حتى إن تغير موضعها.	Persistent identifier	A stable reference distinguishing an item even if its location changes.
+AQL	p02-guide-017	GUIDE	المراجعة النظيرة	فحص عمل علمي على يد مختصين؛ لا يضمن وحده صحة كل نتيجة.	Peer review	Examination of research by specialists; it alone cannot guarantee every finding.
+AQL	p02-guide-018	GUIDE	التحيز في الاختيار	ينشأ عندما تؤثر طريقة اختيار البيانات على تمثيل المجموعة.	Selection bias	Occurs when data selection affects how well the population is represented.
+AQL	p02-guide-019	GUIDE	السياق التاريخي	الزمن والظروف المحيطة بحدث تساعد في فهم وثائقه وتفسيره.	Historical context	Time and circumstances help interpret an event and its records.
+AQL	p02-guide-020	GUIDE	الخط الزمني	تسلسل أحداث بحسب تاريخها مع تمييز التواريخ غير المؤكدة.	Timeline	An ordered sequence of events distinguishing uncertain dates.
+AQL	p02-guide-021	GUIDE	الوسيط الحسابي	رتّب القيم وخذ الوسطى؛ للعدد الزوجي خذ متوسط القيمتين الوسطيتين.	Median	Sort values and take the middle; for an even count average the middle pair.
+AQL	p02-guide-022	GUIDE	المنوال	القيمة الأكثر تكرارًا في مجموعة وقد توجد أكثر من قيمة منوالية.	Mode	The most frequent value; a dataset may have multiple modes.
+AQL	p02-guide-023	GUIDE	المدى	الفرق بين أكبر قيمة وأصغر قيمة في قائمة رقمية غير فارغة.	Range	The difference between maximum and minimum in a nonempty numeric list.
+AQL	p02-guide-024	GUIDE	النسبة	مقارنة بين كميتين بقسمة إحداهما على الأخرى إذا كان المقسوم عليه غير صفر.	Ratio	A comparison by division when the denominator is nonzero.
+AQL	p02-guide-025	GUIDE	المقياس على الخريطة	نسبة تربط المسافة على الرسم بالمسافة الحقيقية وفق وحدة محددة.	Map scale	A ratio relating map distance to actual distance in specified units.
+AQL	p02-guide-026	GUIDE	المساحة	قياس امتداد سطح ثنائي الأبعاد بوحدات مربعة.	Area	The extent of a two-dimensional surface measured in square units.
+AQL	p02-guide-027	GUIDE	الحجم الهندسي	قياس الحيز ثلاثي الأبعاد بوحدات مكعبة.	Volume	Three-dimensional space measured in cubic units.
+AQL	p02-guide-028	GUIDE	الكتلة	كمية فيزيائية تقاس بالكيلوغرام في النظام الدولي.	Mass	A physical quantity measured in kilograms in SI.
+AQL	p02-guide-029	GUIDE	الكثافة	الكتلة مقسومة على الحجم؛ تختلف الوحدات باختلاف مقياسهما.	Density	Mass divided by volume, with units determined by both quantities.
+AQL	p02-guide-030	GUIDE	السرعة المتوسطة	المسافة الكلية مقسومة على الزمن الكلي غير الصفري.	Average speed	Total distance divided by nonzero total time.
+AQL	p02-guide-031	GUIDE	الطاقة	كمية فيزيائية تُقاس بالجول ويمكن انتقالها أو تحولها بين أشكال.	Energy	A physical quantity measured in joules that can transfer or change form.
+AQL	p02-guide-032	GUIDE	الحرارة ودرجة الحرارة	الحرارة انتقال طاقة بسبب فرق درجة الحرارة؛ درجة الحرارة مقياس للحالة الحرارية.	Heat and temperature	Heat is energy transfer due to temperature difference; temperature measures thermal state.
+AQL	p02-guide-033	GUIDE	التبخر	انتقال جزيئات من سطح سائل إلى الطور الغازي.	Evaporation	Transfer of molecules from a liquid surface into the gaseous phase.
+AQL	p02-guide-034	GUIDE	التكاثف	تحول مادة من الحالة الغازية إلى السائلة.	Condensation	A change from gas to liquid.
+AQL	p02-guide-035	GUIDE	الانصهار	تحول مادة من الحالة الصلبة إلى السائلة.	Melting	A change from solid to liquid.
+AQL	p02-guide-036	GUIDE	التجمد	تحول مادة من الحالة السائلة إلى الصلبة.	Freezing	A change from liquid to solid.
+AQL	p02-guide-037	GUIDE	المحلول	خليط متجانس من مذاب ومذيب.	Solution	A homogeneous mixture of solute and solvent.
+AQL	p02-guide-038	GUIDE	المخلوط	مادتان أو أكثر ممزوجة دون اشتراط اتحاد كيميائي بينها.	Mixture	Two or more substances combined without necessarily forming chemical bonds between them.
+AQL	p02-guide-039	GUIDE	الذرة	وحدة من عنصر تحتفظ بهويته الكيميائية، لها نواة وإلكترونات.	Atom	A unit of an element retaining its chemical identity, with a nucleus and electrons.
+AQL	p02-guide-040	GUIDE	الجزيء	مجموعة ذرات مرتبطة كيميائيًا تشكل وحدة مميزة.	Molecule	A distinct unit of chemically bonded atoms.
+AQL	p02-guide-041	GUIDE	الدورة المائية	حركة الماء بين الجو والسطح والتربة عبر عمليات مثل التبخر والهطول.	Water cycle	Movement of water among atmosphere, surface and soil through processes such as evaporation and precipitation.
+AQL	p02-guide-042	GUIDE	الهطول	وصول الماء من الغلاف الجوي إلى السطح كالمطر أو الثلج.	Precipitation	Water falling from the atmosphere to the surface as rain, snow or other forms.
+AQL	p02-guide-043	GUIDE	الطقس والمناخ	الطقس حالة الجو خلال وقت قصير؛ المناخ أنماطها على مدد طويلة.	Weather and climate	Weather describes short-term atmospheric conditions; climate describes long-term patterns.
+AQL	p02-guide-044	GUIDE	خطوط العرض	إحداثيات زاوية تحدد الموضع شمال خط الاستواء أو جنوبه.	Latitude	Angular coordinates defining position north or south of the equator.
+AQL	p02-guide-045	GUIDE	خطوط الطول	إحداثيات زاوية شرق خط الطول المرجعي أو غربه.	Longitude	Angular coordinates east or west of the reference meridian.
+AQL	p02-guide-046	GUIDE	السلسلة الغذائية	تمثيل لتتابع انتقال الطاقة بين كائنات عبر التغذي.	Food chain	A representation of energy transfer among organisms through feeding.
+AQL	p02-guide-047	GUIDE	النظام البيئي	مجتمع الكائنات وتفاعلاته مع البيئة المادية المحيطة.	Ecosystem	A community of organisms interacting with its physical environment.
+AQL	p02-guide-048	GUIDE	التنوع الحيوي	تنوع الكائنات على مستويات مثل الجينات والأنواع والأنظمة البيئية.	Biodiversity	Variety of life at levels such as genes, species and ecosystems.
+AQL	p02-guide-049	GUIDE	الموطن	البيئة التي يعيش فيها كائن وتوفر ظروف وجوده.	Habitat	The environment where an organism lives and finds conditions for survival.
+AQL	p02-guide-050	GUIDE	التمثيل الضوئي	عملية تستخدم فيها كائنات معينة الضوء لصنع مركبات عضوية من مصادر غير عضوية.	Photosynthesis	A process in certain organisms using light to make organic compounds from inorganic sources.
+AQL	p02-guide-051	GUIDE	الجذر النباتي	عضو يثبت كثيرًا من النباتات ويمتص الماء والأملاح من الوسط.	Plant root	An organ that anchors many plants and absorbs water and minerals from their surroundings.
+AQL	p02-guide-052	GUIDE	التلقيح النباتي	انتقال حبوب اللقاح إلى الأجزاء المناسبة للتكاثر في النباتات البذرية.	Pollination	Transfer of pollen to reproductive structures in seed plants.
+AQL	p02-guide-053	GUIDE	الصوت	موجة ميكانيكية تنتقل عبر وسط مادي.	Sound	A mechanical wave traveling through a material medium.
+AQL	p02-guide-054	GUIDE	الضوء المرئي	النطاق من الإشعاع الكهرومغناطيسي الذي تستطيع العين البشرية إدراكه.	Visible light	The range of electromagnetic radiation perceptible to the human eye.
+AQL	p02-guide-055	GUIDE	الانعكاس	ارتداد موجة عند سطح فاصل أو حد بين وسطين.	Reflection	The return of a wave at a boundary or interface.
+AQL	p02-guide-056	GUIDE	الانكسار	تغير اتجاه انتشار موجة عند عبور حد تتغير عنده سرعتها بزاوية غير عمودية.	Refraction	A change in wave direction across a speed-changing boundary at non-normal incidence.
+AQL	p02-guide-057	GUIDE	المغناطيس	جسم يولّد مجالًا مغناطيسيًا ويتفاعل مع مواد ومجالات معينة.	Magnet	An object producing a magnetic field and interacting with certain materials and fields.
+AQL	p02-guide-058	GUIDE	الدائرة الكهربائية	مسار يمكن أن يسري فيه تيار عندما تتوافر شروطه.	Electric circuit	A path in which current can flow when its necessary conditions are met.
+AQL	p02-guide-059	GUIDE	الموصل والعازل	الموصل يسمح بانتقال الشحنة بسهولة نسبية، بينما يعيق العازل ذلك.	Conductor and insulator	A conductor permits relatively easy charge movement; an insulator resists it.
+AQL	p02-guide-060	GUIDE	الاحتكاك	قوة تعارض الحركة النسبية أو ميلها بين سطحين متلامسين.	Friction	A force opposing relative motion or its tendency between contacting surfaces.
+AQL	p02-guide-061	GUIDE	الخوارزمية	سلسلة خطوات محددة لمعالجة مشكلة أو إنتاج نتيجة.	Algorithm	A defined sequence of steps for solving a problem or producing a result.
+AQL	p02-guide-062	GUIDE	قاعدة البيانات	مجموعة بيانات منظمة بإمكانات تخزين واسترجاع ومعالجة.	Database	An organized collection of data supporting storage, retrieval and processing.
+AQL	p02-guide-063	GUIDE	المفتاح الأساسي	حقل أو مجموعة حقول تميز سجلًا بشكل فريد داخل جدول.	Primary key	A field or set of fields uniquely identifying a row within a table.
+AQL	p02-guide-064	GUIDE	الفهرس الرقمي	بنية تساعد في تسريع العثور على سجلات بتكلفة تخزين وصيانة.	Digital index	A structure speeding record lookup with storage and maintenance costs.
+AQL	p02-guide-065	GUIDE	صيغة CSV	ملف نصي جدولي تفصل حقوله فواصل وفق قواعد اقتباس محددة.	CSV format	A text-based table with comma-separated fields following quoting conventions.
+AQL	p02-guide-066	GUIDE	ترميز UTF-8	طريقة لترميز محارف Unicode إلى بايتات بأطوال متغيرة.	UTF-8 encoding	A variable-length byte encoding of Unicode characters.
+AQL	p02-guide-067	GUIDE	بصمة الملف	قيمة تحسب من محتواه للتحقق من تغيره؛ ليست تشفيرًا قابلًا للفك.	File hash	A value computed from content to detect changes; it is not reversible encryption.
+AQL	p02-guide-068	GUIDE	التوقيع الرقمي	آلية بمفتاح خاص وعام لفحص ارتباط رسالة بالمفتاح وسلامة محتواها.	Digital signature	A private/public key mechanism to verify message integrity and association with a key.
+AQL	p02-guide-069	GUIDE	المصادقة	التحقق من هوية طرف قبل التعامل مع الطلبات المرتبطة به.	Authentication	Verification of an actor's identity before handling its associated requests.
+AQL	p02-guide-070	GUIDE	التفويض	تحديد ما يحق للهوية فعله بعد التحقق من هويتها.	Authorization	Determining what an identity is allowed to do.
+AQL	p02-guide-071	GUIDE	المزامنة	مواءمة بيانات نسخ متعددة وفق قواعد تحديث وحل تعارض.	Synchronization	Aligning multiple data copies using update and conflict-resolution rules.
+AQL	p02-guide-072	GUIDE	تعارض سجل	حالة تتغير فيها نسختان بشكل يحتاج اختيارًا أو دمجًا موثقًا.	Record conflict	A situation where changed copies require a documented choice or merge.
+AQL	p02-guide-073	GUIDE	الذاكرة المؤقتة	نسخة سريعة الوصول قد تصبح قديمة وتحتاج سياسة تحديث.	Cache	A quickly accessible copy that may become stale and require refresh rules.
+AQL	p02-guide-074	GUIDE	المصدر المفتوح للبيانات	توافر البيانات مع ترخيص واضح لإعادة الاستخدام، وليس مجرد ظهورها للعامة.	Open data	Data available under clear reuse permission, not merely public visibility.
+AQL	p02-guide-075	GUIDE	نموذج تعلم آلي	نظام يستخلص أنماطًا من بيانات أو أمثلة لإنتاج توقعات أو مخرجات.	Machine learning model	A system deriving patterns from data or examples to produce predictions or outputs.
+AQL	p02-guide-076	GUIDE	بيانات التدريب	الأمثلة المستخدمة لتعلم نموذج؛ جودتها تؤثر في نتائجه.	Training data	Examples used for model learning; their quality affects outputs.
+AQL	p02-guide-077	GUIDE	اختبار مستقل	مجموعة لم تستخدم لضبط النموذج تفحص سلوكه على أمثلة جديدة.	Independent test	A set not used for model tuning that examines behavior on new examples.
+AQL	p02-guide-078	GUIDE	عدم اليقين	حدود ما نعرفه عن نتيجة؛ ينبغي التصريح بها بدل الجزم بلا دليل.	Uncertainty	Limits of what is known about an outcome, which should be stated rather than hidden.
+AQL	p02-guide-079	GUIDE	التحقق البشري	مراجعة الشخص لنتيجة آلية بمقارنتها بدليل أو معيار واضح.	Human verification	A person's review of an automated output against evidence or a defined criterion.
+AQL	p02-guide-080	GUIDE	إتاحة المعلومات	تصميم المحتوى ليكون قابلًا للاستخدام بوسائل متنوعة كالنص وقارئ الشاشة.	Information accessibility	Designing content for different access methods such as text and screen readers.
