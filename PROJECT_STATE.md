@@ -1,0 +1,4 @@
+# حالة المشروع — 2026-12-26
+V0.1 Source Preflight: تم تحديد 12 مصدرًا مرشحًا وتثبيت SHA في الحزمة الأصلية. لم يتم تنزيل المصادر كاملة بسبب شهادة الاتصال. لم يتم الدمج أو بناء APK أو اختبار التطبيق. الخطوة التالية V0.2: استرجاع الحزمة الأصلية، تدقيق التراخيص والتبعيات، تنزيل المصادر والتحقق من SHA واختبار البناء المستقل.
+المصادر: moneymanagerex/android-money-manager-ex، oppia/oppia-android، kiwix/kiwix-android، getodk/collect، frappe/erpnext، decidim/decidim، learningequality/kolibri، android/nowinandroid، argosopentech/argos-translate، discourse/discourse، civicrm/civicrm-core، civicrm/org.civicrm.volunteer.
+V0.3 النواة؛ V0.4 أمانة ومدرسة وعقل الأمة؛ V0.5 لسان واكتفاء؛ V0.6 نهضة ووقف وتطوع؛ V0.7 التكامل؛ V0.8 الأمن والأداء؛ V0.9 الاختبارات؛ V1.0 إصدار بعد القبول.
