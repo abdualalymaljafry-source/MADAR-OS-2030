@@ -48,6 +48,9 @@ jobs:
           name: Run host regression tests
           command: sh scripts/test_core.sh
       - run:
+          name: Enforce recovery acceptance gates
+          command: python3 scripts/check_recovery_readiness.py
+      - run:
           name: Build test-only debug APK
           command: ./gradlew --no-daemon :app:assembleDebug
       - run:

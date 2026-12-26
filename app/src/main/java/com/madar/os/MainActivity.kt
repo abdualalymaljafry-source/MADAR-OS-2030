@@ -43,6 +43,7 @@ import com.google.zxing.*
 import com.google.zxing.common.HybridBinarizer
 import com.madar.core.Domain
 import com.madar.core.BackupCrypto
+import com.madar.core.StarterCatalog
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -130,6 +131,10 @@ private fun MadarApp(context:Context,store:LocalStore) {
     var creating by remember {mutableStateOf(false)}
     var deleting by remember {mutableStateOf<Entry?>(null)}
     var entries by remember {mutableStateOf<List<Entry>>(emptyList())}
+    var starter by remember {mutableStateOf<List<StarterCatalog.Card>>(emptyList())}
+    var starterLoading by remember {mutableStateOf(true)}
+    var starterError by remember {mutableStateOf(false)}
+    var starterRetry by remember {mutableIntStateOf(0)}
     var busy by remember {mutableStateOf(true)}
     var ready by remember {mutableStateOf(false)}
     var notice by remember {mutableStateOf("")}
@@ -158,6 +163,13 @@ private fun MadarApp(context:Context,store:LocalStore) {
         }
     }
     LaunchedEffect(Unit){refresh()}
+    LaunchedEffect(starterRetry) {
+        starterLoading=true; starterError=false
+        try {starter=withContext(Dispatchers.IO){StarterCatalog.read(context.assets.open(StarterCatalog.ASSET))}}
+        catch(e:CancellationException){throw e}
+        catch(_:Exception){starterError=true}
+        finally{starterLoading=false}
+    }
     BackHandler(enabled=settings||section!=null||query.isNotEmpty()) {
         if(settings) settings=false else if(section!=null){selectedSection=null;query=""} else query=""
     }
@@ -213,6 +225,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
         bodyLarge=defaultType.bodyLarge.copy(fontFamily=font),bodyMedium=defaultType.bodyMedium.copy(fontFamily=font),bodySmall=defaultType.bodySmall.copy(fontFamily=font),
         labelLarge=defaultType.labelLarge.copy(fontFamily=font),labelMedium=defaultType.labelMedium.copy(fontFamily=font),labelSmall=defaultType.labelSmall.copy(fontFamily=font))
     val visibleEntries=remember(entries,query,section) {Domain.search(entries,query,section)}
+    val visibleStarter=remember(starter,query,section) {StarterCatalog.search(starter,query,section)}
     MaterialTheme(colorScheme=if(dark)darkColors else lightColors,typography=typography) {
         CompositionLocalProvider(LocalLayoutDirection provides if(ar)LayoutDirection.Rtl else LayoutDirection.Ltr) {
             Scaffold(
@@ -238,13 +251,14 @@ private fun MadarApp(context:Context,store:LocalStore) {
                         item { OutlinedButton(enabled=ready&&!busy,onClick={password="";backupMode="export"},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"حفظ نسخة احتياطية مشفرة","Export encrypted backup"))} }
                         item { OutlinedButton(enabled=!busy,onClick={password="";backupMode="import"},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"استعادة - إضافة السجلات الناقصة فقط","Restore missing records only"))} }
                         item { OutlinedButton(enabled=ready&&!busy,onClick={pdfConfirm=true},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"تصدير ملخص PDF","Export PDF summary"))} }
-                        item { Text(tr(ar,"البيانات محلية. لا يطلب هذا الإصدار اتصالًا أو حسابًا. الحزم الإضافية لم تُفعّل بعد.","Data stays local. This version requires neither network nor account. Optional packs are not enabled yet.")) }
-                    } else if(!ready&&!busy) {
-                        item { Text(notice,color=MaterialTheme.colorScheme.error);Button(onClick={refresh()}){Text(tr(ar,"أعد المحاولة","Retry"))} }
+                        item { Text(tr(ar,"مكتبة مدار المرفقة منفصلة عن سجلاتك. النسخ الاحتياطية تخص سجلاتك فقط، ولا توجد بعد قواعد منتجات أو نماذج ذكاء اصطناعي مرخّصة في هذا الإصدار.","The bundled library is separate from your records. Backups include private records only; licensed product databases and AI models are not yet enabled.")) }
                     } else {
-                        item { OutlinedTextField(query,{query=it.take(120)},label={Text(tr(ar,"بحث في البيانات المحلية","Search local records"))},singleLine=true,modifier=Modifier.fillMaxWidth()) }
+                        if(!ready&&!busy)item {Text(notice,color=MaterialTheme.colorScheme.error);Button(onClick={refresh()}){Text(tr(ar,"أعد المحاولة","Retry"))}}
+                        if(starterLoading)item {LinearProgressIndicator(Modifier.fillMaxWidth())}
+                        if(starterError)item {Text(tr(ar,"تعذر فتح المحتوى المرفق؛ أعد المحاولة.","Unable to load bundled content; retry."),color=MaterialTheme.colorScheme.error);Button(onClick={starterRetry++}){Text(tr(ar,"أعد المحاولة","Retry"))}}
+                        item { OutlinedTextField(query,{query=it.take(120)},label={Text(tr(ar,"بحث في المكتبة والسجلات","Search library and records"))},singleLine=true,modifier=Modifier.fillMaxWidth()) }
                         if(section==null&&query.isBlank()) {
-                            item { Hero(ar,entries.size) }
+                            item { Hero(ar,entries.size,starter.size,ready) }
                             items(Section.values().toList().chunked(2)){ row ->
                                 Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)){
                                     row.forEach{s->SectionTile(s,ar,Modifier.weight(1f)){selectedSection=s.name;query=""}}
@@ -267,8 +281,14 @@ private fun MadarApp(context:Context,store:LocalStore) {
                                 Text(tr(ar,"تعرض بصيرة المعلومات التي أدخلتها محليًا فقط. حالة المقاطعة والسلامة الصحية غير معروفة دون مصدر ومراجعة.","Basira shows locally entered records only. Boycott and health suitability remain unknown without verified evidence."))
                                 OutlinedButton(enabled=ready&&!busy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
                             }
-                            val visible=visibleEntries
-                            if(visible.isEmpty()&&!busy)item{Text(tr(ar,"لا توجد سجلات. أضف سجلًا جديدًا من زر + إذا كنت داخل قسم.","No records. Use + to add a record within a section."))}
+                            if(visibleStarter.isNotEmpty()) {
+                                item {Text(tr(ar,"مكتبة مدار • محتوى جاهز للعمل دون إنترنت","MADAR library • bundled offline content"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
+                                items(visibleStarter,key={"starter:"+it.section.name+":"+it.id}){card -> StarterCardView(card,ar)}
+                            }
+                            if(query.isNotBlank()&&visibleStarter.isEmpty()&&!starterLoading&&!starterError)item{Text(tr(ar,"لا توجد نتائج مطابقة في المكتبة.","No matching library content."))}
+                            if(ready)item{Text(tr(ar,"سجلاتي الخاصة","My private records"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
+                            val visible=if(ready)visibleEntries else emptyList()
+                            if(ready&&visible.isEmpty()&&!busy)item{Text(tr(ar,if(query.isBlank())"لم تُنشئ سجلات شخصية بعد. أضف سجلًا من زر + داخل القسم." else "لا توجد سجلات شخصية مطابقة.",if(query.isBlank())"No private records yet. Use + within a section to create one." else "No matching private records."))}
                             items(visible,key={it.id}){entry ->
                                 RecordCard(entry,ar,enabled=!busy,onEdit={editing=entry;creating=true;scanValue=""},onDelete={deleting=entry},onToggle={
                                     work{withContext(Dispatchers.IO){store.save(Entry(entry.id,entry.section,entry.title,entry.detail,entry.value,entry.tag,if(entry.state==EntryState.OPEN)EntryState.DONE else EntryState.OPEN,System.currentTimeMillis()))}}
@@ -314,13 +334,15 @@ private fun MadarApp(context:Context,store:LocalStore) {
     val color=MaterialTheme.colorScheme.primary
     Canvas(modifier){val r=size.minDimension/2;drawCircle(color,r*.70f,style=Stroke(width=2.dp.toPx()));drawLine(color,Offset(size.width*.1f,size.height*.8f),Offset(size.width*.9f,size.height*.2f),strokeWidth=2.dp.toPx(),cap=StrokeCap.Round);drawCircle(color,r*.16f,center=Offset(size.width*.84f,size.height*.25f))}
 }
-@Composable private fun Hero(ar:Boolean,count:Int) {
+@Composable private fun Hero(ar:Boolean,count:Int,starterCount:Int,personalReady:Boolean) {
     val color=MaterialTheme.colorScheme.primary
     Card(shape=RoundedCornerShape(24.dp),modifier=Modifier.fillMaxWidth()){
         Column(Modifier.fillMaxWidth().background(Brush.linearGradient(listOf(MaterialTheme.colorScheme.surface,MaterialTheme.colorScheme.surfaceVariant))).padding(22.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
             Text(tr(ar,"عالمك الرقمي في مكان واحد","Your digital world in one place"),style=MaterialTheme.typography.headlineSmall,fontWeight=FontWeight.Bold)
             Text(tr(ar,"مساحة خاصة تعمل دون اتصال","Your private offline workspace"),color=color)
-            Text(tr(ar,"السجلات المحلية: ","Local records: ")+count)
+            Text(tr(ar,"مكتبة مدار الجاهزة: ","Bundled MADAR library: ")+starterCount)
+            if(personalReady)Text(tr(ar,"سجلاتك الخاصة: ","Your private records: ")+count)
+            else Text(tr(ar,"السجلات الشخصية غير متاحة حاليًا","Private records currently unavailable"))
         }
     }
 }
@@ -332,6 +354,21 @@ private fun MadarApp(context:Context,store:LocalStore) {
             Icon(painterResource(sectionIcons.getValue(section)),contentDescription=null,modifier=Modifier.size(30.dp),tint=if(MaterialTheme.colorScheme.background==darkColors.background)accent else MaterialTheme.colorScheme.primary)
             Text(sectionName(section,ar),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
             Text(subtitle(section,ar),style=MaterialTheme.typography.bodySmall,color=MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+@Composable private fun StarterCardView(card:StarterCatalog.Card,ar:Boolean){
+    var expanded by remember(card.section,card.id){mutableStateOf(false)}
+    ElevatedCard(modifier=Modifier.fillMaxWidth(),onClick={expanded=!expanded}){
+        Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(6.dp)){
+            Text(sectionName(card.section,ar)+" • "+when(card.kind){
+                "FLASHCARD"->tr(ar,"بطاقة مراجعة","Flashcard")
+                "CHECKLIST"->tr(ar,"قائمة إرشادية","Checklist")
+                else->tr(ar,"دليل عملي","Guide")
+            },style=MaterialTheme.typography.labelMedium,color=MaterialTheme.colorScheme.primary)
+            Text(card.title(ar),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
+            AnimatedVisibility(expanded){Text(card.body(ar),style=MaterialTheme.typography.bodyMedium)}
+            Text(if(expanded)tr(ar,"إخفاء","Hide")else if(card.kind=="FLASHCARD")tr(ar,"إظهار الإجابة","Reveal answer")else tr(ar,"قراءة المزيد","Read more"),color=MaterialTheme.colorScheme.primary,style=MaterialTheme.typography.labelMedium)
         }
     }
 }

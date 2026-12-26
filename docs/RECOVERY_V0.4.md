@@ -1,0 +1,19 @@
+# MADAR v0.4 recovery — 2026-12-26
+## Root cause
+The debug APK delivered by CircleCI v0.3 was 10,898,236 bytes, and its archive contained only license files under assets. PROJECT_STATE and IMPLEMENTATION_V0.3 describe a local-record foundation, with real AI, translation, OCR, licensed product/catalog/knowledge data, and pack installation unimplemented. LocalStore.onCreate creates an empty private entries table. This is expected on a fresh install, not evidence of a compression fault. The audited third-party repositories were source candidates, not integrated modules. The older 100 MB artifact was not found; its contents cannot be reconstructed or claimed restored.
+## Implemented
+- 53 original editorial guidance cards/checklists/flashcards across all 9 sections, Arabic and English. These are real bundled learning resources, not demo purchases, fake products, fabricated user records or authoritative medical/financial assessments. No copied upstream data, new network permission or license-risky dataset.
+- Strict offline TSV parser and Arabic/English search; scope by section. The library and personal records have distinct headings; fresh installation has library content even with no private records. Catalog loading failures show a retry action; private vault errors do not hide the independent library. Flashcards reveal answers on tap.
+- Existing LocalStore, database version, key alias, backup format, and all prior entry operations remain unchanged. No automatic writes, fake income/expenses, destructive migrations or network requests.
+- VersionCode 4/versionName 0.4.0-recovery. Existing app identity retained; upgrade requires matching signing certificate. No signing or APK creation in recovery pass.
+- CircleCI and export shell fail closed while recorded production gates are unresolved. The source-only workflow remains available. After approval, export compares the actual bundled asset byte-for-byte against source and checks identity/version, existing size cap, signature, and SDK. The gate is a recorded review, not an automatic device or license verifier. Do not mark any gate passed without verifiable evidence. The old development branch still has the old workflow until PR is accepted; do not build from it.
+## Test evidence
+- 53/53 Python host tests (includes synthetic archive and tool fixtures, not an Android emulator); two initial fixture tests failed due to a variable shadowing target SDK, fixed and rerun successfully.
+- 28 Java domain and backup checks, plus StarterCatalogSmoke passed: actual 53-card asset, 9 sections, AR/EN search, search scope, malformed and missing content/duplicate/unknown section rejection. Java source/target 17 compiled using Java 21 compiler module; full JDK's ct.sym unavailable, so --release 17 was not supported here. Android Gradle/Kotlin/UI compile was not run.
+- Bash and sh syntax checks passed; readiness script deliberately returned nonzero for four unresolved gates. StarterCatalogDeviceTest added but NOT executed. No device, Android SDK/Gradle, or real new APK available here.
+- Asset SHA256 ee9c9c303fe24b7c9286fc1b601d14a960a0b7f20d1a775954974e52d8ab969b.
+## Still blocked
+1. License and provenance review for a genuine product catalog, including Yemen coverage; independent product evidence, no inferred ownership/health/boycott status.
+2. Real translation, OCR, knowledge data and advanced per-section tools, with optional signed packs and real Android install/update workflows. Starter cards do not substitute for these features.
+3. Full Android build, offline launch, all nine section UI, create/edit/delete/persistence, backup/restore, upgrades with matching signing key, accessibility, resource measurements and actual device tests.
+4. Security, privacy, dependent licenses and release review. Stay under 100,000,000 APK bytes; no verified new APK size until build.

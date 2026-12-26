@@ -84,17 +84,28 @@ class ExportGateTests(unittest.TestCase):
             base = pathlib.Path(tmp)
             for directory in ("scripts", "config", "app/build/outputs/apk/debug", "sdk/build-tools/36.0.0"):
                 (base / directory).mkdir(parents=True)
-            for filename in ("circleci_verify_apk.sh", "check_release_size.py"):
+            for filename in ("circleci_verify_apk.sh", "check_release_size.py", "check_starter_content.py", "check_recovery_readiness.py"):
                 shutil.copyfile(ROOT / "scripts" / filename, base / "scripts" / filename)
             shutil.copyfile(ROOT / "config/release-budget.json", base / "config/release-budget.json")
+            readiness = json.loads((ROOT / "config/recovery-readiness.json").read_text())
+            # Synthetic test-only evidence for exercising later export checks.
+            for row in readiness["gates"]:
+                row["passed"] = True
+                row["evidence"] = "synthetic test fixture, not release evidence"
+            (base / "config/recovery-readiness.json").write_text(json.dumps(readiness))
+            starter = ROOT / "app/src/main/assets/content/starter-v1.tsv"
+            starter_target = base / "app/src/main/assets/content/starter-v1.tsv"
+            starter_target.parent.mkdir(parents=True)
+            shutil.copyfile(starter, starter_target)
             with zipfile.ZipFile(base / "app/build/outputs/apk/debug/app-debug.apk", "w") as apk:
+                apk.writestr("assets/content/starter-v1.tsv", starter.read_bytes())
                 apk.writestr("AndroidManifest.xml", b"synthetic")
                 apk.writestr("classes.dex", b"synthetic")
                 for abi in POLICY["supported_native_abis_if_present"]:
                     apk.writestr(f"lib/{abi}/libfixture.so", b"synthetic")
             tools = base / "sdk/build-tools/36.0.0"
             (tools / "apksigner").write_text("#!/bin/sh\necho 'Verifies'\nexit " + ("0" if signature else "1") + "\n")
-            (tools / "aapt2").write_text("#!/bin/sh\ncat <<'REPORT'\n" + f"package: name='{package}' versionCode='3' versionName='0.3.0-dev'\n{minimum}\ntargetSdkVersion:'{target}'\nREPORT\n")
+            (tools / "aapt2").write_text("#!/bin/sh\ncat <<'REPORT'\n" + f"package: name='{package}' versionCode='4' versionName='0.4.0-recovery'\n{minimum}\ntargetSdkVersion:'{target}'\nREPORT\n")
             for path in tools.iterdir():
                 path.chmod(0o755)
             # CircleCI sources BASH_ENV for every noninteractive bash, overriding
@@ -103,7 +114,7 @@ class ExportGateTests(unittest.TestCase):
             env.pop("BASH_ENV", None)
             env.pop("ENV", None)
             result = subprocess.run(["bash", "scripts/circleci_verify_apk.sh"], cwd=base, env=env, capture_output=True)
-            exported = (base / "verified-artifacts/MADAR-OS-2030-v0.3-debug.apk").exists()
+            exported = (base / "verified-artifacts/MADAR-OS-2030-v0.4-recovery-debug.apk").exists()
             self.assertEqual(result.returncode == 0, exported, result.stdout.decode() + result.stderr.decode())
             if minimum in ("minSdkVersion:'26'", "sdkVersion:'26'") and package == "com.madar.os" and target == "36" and signature:
                 self.assertTrue(exported, result.stdout.decode() + result.stderr.decode())

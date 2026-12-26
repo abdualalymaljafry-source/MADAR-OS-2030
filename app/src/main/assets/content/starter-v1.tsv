@@ -1,0 +1,54 @@
+MADAR_STARTER_V1
+AMANAH	budget	GUIDE	ميزانية شهرية	قسّم نفقاتك إلى أساسية واختيارية، وسجّل الدخل والمصروف بالعملة الأصلية. راجع الفرق نهاية الشهر.	Monthly budget	Separate essential and optional expenses; record income and expenses in their original currency. Review the difference at month's end.
+AMANAH	receipt	CHECKLIST	توثيق عملية مالية	سجّل التاريخ والجهة والمبلغ والعملة والغرض واحتفظ بصورة السند في مكان آمن. طابق السجل مع الواقع.	Document a transaction	Record date, counterparty, amount, currency and purpose; preserve the receipt securely. Reconcile the record with the actual transaction.
+AMANAH	cash	GUIDE	جرد الصندوق	احسب النقد الفعلي لكل عملة على حدة وقارنه بالرصيد المسجل. دوّن الفروقات للتحقق ولا تخلط العملات.	Cash reconciliation	Count physical cash separately by currency and compare it with recorded balances. Investigate differences; do not combine currencies.
+AMANAH	debts	CHECKLIST	دفتر الالتزامات	لكل التزام سجّل الطرف، تاريخ الاستحقاق، العملة، المتبقي والدفعات. راجع الالتزامات قبل موعدها.	Obligations register	Record the party, due date, currency, outstanding amount and payments for each obligation. Review before due dates.
+AMANAH	fund	GUIDE	مراجعة المصروفات	راجع قائمة المصروفات أسبوعيًا، صنّف المبالغ، وتحقق من التكرار والتسجيل الخاطئ قبل اتخاذ قرار.	Expense review	Review expenses weekly, categorize amounts and check duplicates and entry errors before making decisions.
+NAHDA	goal	CHECKLIST	خطة هدف قابل للقياس	اكتب هدفًا محددًا، نتيجة قابلة للتحقق، موعدًا، وخطوة أولى صغيرة. راجع التقدم بانتظام.	Measurable goal plan	Define a specific goal, verifiable outcome, deadline and small first action. Review progress regularly.
+NAHDA	week	CHECKLIST	خطة الأسبوع	حدّد ثلاث أولويات، قسّم كل أولوية إلى مهام، وحدّد موعد المراجعة ووقتًا احتياطيًا.	Weekly plan	Select three priorities, break each into tasks, and set review and buffer time.
+NAHDA	review	GUIDE	مراجعة مشروع	اكتب ما تم، ما تعطل، سبب التعطل والخطوة التالية. عيّن مسؤولًا وموعدًا لكل إجراء.	Project review	Record completed work, blocked work, causes and next actions. Assign owners and dates.
+NAHDA	risk	GUIDE	سجل المخاطر	لكل خطر سجّل وصفه واحتماله وأثره وكيف تقلله، وحدد موعد إعادة التقييم.	Risk register	Record each risk, likelihood, impact and mitigation; set a reassessment date.
+NAHDA	learn	CHECKLIST	خطة اكتساب مهارة	اختر مهارة، حدّد تمرينًا عمليًا، سجل نتيجة كل جلسة، وراجع نقاط التحسين أسبوعيًا.	Skill development plan	Choose a skill and practical exercise, record session outcomes, and review improvements weekly.
+LISAN	hello	FLASHCARD	مرحبًا	Hello	Hello	مرحبًا
+LISAN	thanks	FLASHCARD	شكرًا لك	Thank you	Thank you	شكرًا لك
+LISAN	help	FLASHCARD	هل يمكنك مساعدتي؟	Can you help me?	Can you help me?	هل يمكنك مساعدتي؟
+LISAN	where	FLASHCARD	أين أقرب محطة؟	Where is the nearest station?	Where is the nearest station?	أين أقرب محطة؟
+LISAN	howmuch	FLASHCARD	كم السعر؟	How much does it cost?	How much does it cost?	كم السعر؟
+LISAN	receipt	FLASHCARD	أحتاج إيصالًا	I need a receipt	I need a receipt	أحتاج إيصالًا
+LISAN	understand	FLASHCARD	لا أفهم	I don't understand	I don't understand	لا أفهم
+LISAN	repeat	FLASHCARD	أعد ذلك من فضلك	Please repeat that	Please repeat that	أعد ذلك من فضلك
+LISAN	time	FLASHCARD	كم الساعة؟	What time is it?	What time is it?	كم الساعة؟
+LISAN	learn	FLASHCARD	أريد أن أتعلم	I want to learn	I want to learn	أريد أن أتعلم
+IKTIFA	inventory	CHECKLIST	جرد المنزل	سجّل اسم الصنف ووحدة القياس والكمية الفعلية ومكان التخزين وتاريخ الجرد.	Household inventory	Record item, unit, counted quantity, storage location and count date.
+IKTIFA	shopping	CHECKLIST	قائمة شراء	راجع الموجود أولًا، سجّل الناقص والكميات اللازمة، واستخدم القائمة عند التسوق لتجنب التكرار.	Shopping checklist	Review supplies first; list missing items and quantities. Use the list to avoid duplicate purchases.
+IKTIFA	reorder	GUIDE	متابعة الحد الأدنى	حدّد كمية إعادة طلب لكل صنف وفق استهلاكك ومدة التوريد ثم افحص المخزون دوريًا.	Reorder threshold	Set a reorder quantity based on usage and delivery time; check stock regularly.
+IKTIFA	maintenance	CHECKLIST	صيانة الأدوات	سجّل الأداة وحالتها وتاريخ فحصها والإجراء المطلوب. لا تستخدم أداة تالفة قبل فحصها.	Equipment maintenance	Record equipment condition, inspection date and required action. Have damaged equipment checked before use.
+IKTIFA	expiry	GUIDE	متابعة تواريخ الصلاحية	سجل التاريخ كما هو مطبوع على العبوة، وافصل المنتجات المنتهية عن المتاحة. لا تستنتج سلامتها من المظهر فقط.	Expiry tracking	Record printed expiry dates, separate expired from available items, and do not infer safety from appearance alone.
+MADRASA	math-add	FLASHCARD	٧ + ٨ = ؟	١٥	7 + 8 = ?	15
+MADRASA	math-multiply	FLASHCARD	٦ × ٩ = ؟	٥٤	6 × 9 = ?	54
+MADRASA	math-fraction	FLASHCARD	نصف ٣٦ يساوي؟	١٨	Half of 36?	18
+MADRASA	math-percent	FLASHCARD	٢٥٪ من ٨٠؟	٢٠	25% of 80?	20
+MADRASA	math-area	FLASHCARD	مساحة مستطيل طوله ٦ وعرضه ٤ وحدات؟	٢٤ وحدة مربعة	Area of a 6 by 4 rectangle?	24 square units
+MADRASA	math-time	FLASHCARD	كم دقيقة في ساعتين وربع؟	١٣٥ دقيقة	Minutes in two and a quarter hours?	135 minutes
+MADRASA	grammar	FLASHCARD	ما جمع كلمة كتاب؟	كتب	Arabic plural of كتاب (book)?	كتب
+MADRASA	review	GUIDE	المراجعة النشطة	أخفِ الإجابة وحاول استدعاءها من الذاكرة، ثم قارنها بالإجابة وكرر البطاقات التي أخطأت فيها.	Active recall	Hide the answer, try to recall it, then compare and repeat cards you missed.
+AQL	source	GUIDE	التحقق من المصادر	ابدأ بالمصدر الأصلي، تحقق من المؤلف والتاريخ، وقارن الادعاء بمصدر مستقل. ميّز الرأي عن الخبر.	Source verification	Start with the original source, check author and date, and compare claims against independent evidence. Separate opinion from reporting.
+AQL	notes	CHECKLIST	ملاحظة قابلة للبحث	اكتب عنوانًا واضحًا، ملخصًا قصيرًا، كلمات مفتاحية، والمرجع وتاريخ الاطلاع. فرّق بين الاقتباس واستنتاجك.	Searchable note	Write a clear title, summary, keywords, source and access date. Distinguish quotations from your conclusions.
+AQL	problem	GUIDE	تحليل مشكلة	صغ المشكلة، اجمع المعطيات، ضع فرضيات، اختبرها، وسجّل النتيجة وما بقي غير مؤكد.	Problem analysis	Define the problem, gather evidence, form and test hypotheses, and record results and uncertainty.
+AQL	password	GUIDE	حماية الحسابات	استخدم كلمات مرور فريدة لكل حساب ومدير كلمات مرور موثوقًا وتحققًا متعدد العوامل عند توفره.	Account protection	Use unique passwords, a trusted password manager, and multifactor authentication where available.
+AQL	files	GUIDE	تنظيم المعرفة الرقمية	أنشئ تصنيفات قليلة واضحة، استخدم أسماء ملفات دالة وتواريخ ثابتة، واحتفظ بنسخة احتياطية منفصلة.	Organize digital knowledge	Use a few clear categories, meaningful filenames and consistent dates; keep a separate backup.
+WAQF	initiative	CHECKLIST	تصميم مبادرة مجتمعية	عرّف الحاجة والمستفيدين والنتيجة المستهدفة والموارد ومؤشر الأثر. استشر أصحاب المصلحة.	Design a community initiative	Define the need, beneficiaries, intended outcome, resources and impact indicator. Consult stakeholders.
+WAQF	impact	GUIDE	قياس الأثر	حدّد مؤشرًا قبل البدء، اجمع البيانات بإذن، وقارن النتيجة بالهدف مع توثيق القيود.	Impact measurement	Set a metric before starting, collect data with consent, compare outcomes to goals, and document limits.
+WAQF	resources	CHECKLIST	سجل موارد المبادرة	اكتب نوع المورد والكمية والجهة المسؤولة وحالة الاستخدام. لا تسجل بيانات خاصة دون ضرورة.	Initiative resource log	Record resource type, quantity, accountable party and usage status. Avoid unnecessary private data.
+WAQF	transparency	GUIDE	توثيق وإنجاز	سجّل القرار وتاريخه والمسؤول والنتيجة. انشر ملخصًا مناسبًا دون أسماء أو بيانات خاصة.	Transparency and reporting	Record decisions, dates, owners and outcomes. Share an appropriate summary without private names or data.
+WAQF	followup	CHECKLIST	متابعة استدامة المبادرة	حدّد موعد مراجعة، ومسؤول المتابعة، والاحتياجات المتكررة، ومؤشرات استمرار العمل.	Sustainability review	Set a review date and owner, recurring needs, and indicators of ongoing operations.
+SADAQA	skill	CHECKLIST	ملف مهارة تطوعية	اكتب مهارتك ومستوى الخبرة والوقت المتاح وطريقة تقديم المساعدة وحدود المشاركة.	Volunteer skill profile	Record your skill, experience level, availability, way of assisting and participation boundaries.
+SADAQA	session	CHECKLIST	جلسة تعليمية تطوعية	اتفق على هدف، حضّر مثالًا، نفّذ تمرينًا، واطلب ملاحظات ثم سجّل ما تعلمه المشاركون.	Volunteer teaching session	Agree on a goal, prepare an example, run an exercise, request feedback and record learning outcomes.
+SADAQA	support	GUIDE	تقديم مساعدة تقنية	اطلب الموافقة قبل الاطلاع على أي جهاز أو حساب. اشرح التغييرات دون طلب كلمات المرور.	Offer technical support	Get consent before accessing a device or account. Explain changes without asking for passwords.
+SADAQA	hours	CHECKLIST	متابعة ساعات التطوع	سجّل النشاط والتاريخ والمدة والنتيجة والملاحظات. احترم خصوصية المستفيدين.	Volunteer activity log	Record activity, date, duration, outcome and notes. Respect beneficiary privacy.
+SADAQA	match	GUIDE	اختيار فرصة مناسبة	تحقق من الجهة والمهام والوقت والمسؤولية، واطلب التوضيح قبل المشاركة في عمل غير مألوف.	Choose an opportunity	Verify the organizer, tasks, time and responsibility; ask for clarification before unfamiliar work.
+BASIRA	barcode	GUIDE	قراءة الباركود	اختر صورة واضحة تتضمن الرمز كاملًا. يمكن التحقق من بنية GTIN، لكن الرمز وحده لا يثبت بلد الصنع أو الملكية.	Read a barcode	Choose a clear image showing the whole code. GTIN structure can be checked, but a code alone does not establish origin or ownership.
+BASIRA	label	CHECKLIST	تسجيل بيانات المنتج	اقرأ الاسم والمكونات والكمية والجهة المكتوبة على العبوة، وسجّل المصدر والتاريخ. اترك المعلومة غير المتوفرة فارغة.	Record product information	Read the printed name, ingredients, quantity and responsible company; record source and date. Leave unavailable details unknown.
+BASIRA	compare	GUIDE	مقارنة عبوتين	قارن الكمية والوحدة والسعر والمعلومات المكتوبة على العبوتين. استخدم وحدات متماثلة ولا تخمّن التفاصيل الناقصة.	Compare two packages	Compare quantity, unit, price and printed information. Use equivalent units and do not guess missing details.
+BASIRA	evidence	GUIDE	التحقق من ادعاء تجاري	ابحث عن مستند رسمي حديث أو تصريح موثّق، وسجّل مصدره وتاريخه ونطاقه. عند غياب الدليل تكون الحالة غير معروفة.	Verify a commercial claim	Look for recent official documents or documented statements; record source, date and scope. Without evidence the status is unknown.
+BASIRA	unknown	GUIDE	عندما لا يظهر المنتج	عدم العثور على الرمز ليس دليلًا على سلامة المنتج أو عدمها. أضف سجلًا شخصيًا من العبوة حتى تتوفر بيانات موثوقة.	When a product is not found	A missing code is not evidence of suitability or unsuitability. Add a personal record from the package until reliable data is available.
