@@ -38,3 +38,8 @@ Next: await approval for problem 2. See PROGRESS.md.
 
 ## Current v0.6 checkpoint (2026-12-27)
 Host/core/ZXing adapter and catalog checks passed; Android configuration failed resolving AGP 9.3.2, Arabic CLI OCR sample failed, no device attached. New UI not verified. Therefore all four gates remain false, hard limit remains 100000000 bytes, previous 65198689-byte APK is historical only. No APK/AAB generated or distributed in this checkpoint. Do not merge draft until build and acceptance pass.
+
+Follow-up: Arabic and English now pass two exact synthetic host CLI tests, but prior failures at other sample sizes and absent device acceptance remain blockers; OSV direct query is preliminary, not full security clearance.
+
+### Latest build status (supersedes earlier failed attempt)
+Debug build and instrumentation build now succeeded; 9 Gradle unit tests passed. Actual APK 65039418 bytes, target and hard ceiling achieved, signature scheme v2 debug, all four ABIs and exact 940 cards verified. No attached Android target, no connected tests or commercial release. Existing release gates remain false: product data, advanced workflows, device/upgrade, privacy/security. New debug acceptance evidence: reference/v06-debug-build-verification.json. Native strip and page-size compatibility remain pending; do not export or merge to prior approved branch.

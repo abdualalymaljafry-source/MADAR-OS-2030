@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-27",
+  "endpoint": "https://api.osv.dev/v1/querybatch",
+  "http_status": 200,
+  "scope": "direct explicitly versioned Maven coordinates from app/build.gradle.kts only; BOM declarations are not resolved runtime modules; no transitive, native, SDK or device coverage; absence of database result is not proof of safety",
+  "results": [
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.compose:compose-bom"
+        },
+        "version": "2025.09.01"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.activity:activity-compose"
+        },
+        "version": "1.10.1"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.zxing:core"
+        },
+        "version": "3.6.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.room:room-runtime"
+        },
+        "version": "2.8.5"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.room:room-ktx"
+        },
+        "version": "2.8.5"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.room:room-compiler"
+        },
+        "version": "2.8.5"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "net.zetetic:android-database-sqlcipher"
+        },
+        "version": "4.5.4"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.sqlite:sqlite-ktx"
+        },
+        "version": "2.4.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.security:security-crypto"
+        },
+        "version": "1.1.0-alpha06"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.mlkit:translate"
+        },
+        "version": "17.0.3"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.android.gms:play-services-mlkit-text-recognition"
+        },
+        "version": "19.0.2"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "cz.adaptech.tesseract4android:tesseract4android"
+        },
+        "version": "4.7.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.camera:camera-camera2"
+        },
+        "version": "1.4.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.camera:camera-lifecycle"
+        },
+        "version": "1.4.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.camera:camera-view"
+        },
+        "version": "1.4.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.google.android.gms:play-services-mlkit-barcode-scanning"
+        },
+        "version": "18.3.1"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "com.squareup.okhttp3:okhttp"
+        },
+        "version": "4.12.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.lifecycle:lifecycle-runtime-compose"
+        },
+        "version": "2.8.6"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "androidx.navigation:navigation-compose"
+        },
+        "version": "2.8.3"
+      },
+      "vulnerability_ids": []
+    }
+  ]
+}

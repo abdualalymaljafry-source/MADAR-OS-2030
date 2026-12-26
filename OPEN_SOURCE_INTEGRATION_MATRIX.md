@@ -14,3 +14,5 @@ Exact downloaded refs, byte counts, root license/notice hashes and Git connectiv
 | بصيرة | ZXing zxing-3.6.0 Apache-2.0; OFF Kotlin v1.0.0 Apache-2.0 | Library Dependency (ZXing core unchanged; new OfflineBarcode adapter compiled against its pinned source, six host checks); prior OFF API Integration retained; OFF Kotlin not imported | Android image QR/GTIN tests, live camera, OCR labels, licensed catalog, source attribution; network lookup remains explicit |
 
 No GPL/AGPL source is incorporated in MADAR in this checkpoint. Commercial use is not prohibited merely because a project is copyleft; distribution/source obligations need owner/legal acceptance. No external datasets, content media, or ZIM packs added. The direct app build remains unverified for new Kotlin wiring; no PR merge.
+
+Latest follow-up: Android code compiles, 9 Gradle unit tests passed and both APK builds succeeded; new OCR panel and QR routing are included in the compiled app. No device inference/UI behavior tested. English and Arabic synthetic host samples passed with accuracy limitations documented. All other section integration methods remain candidates unless explicitly marked otherwise.

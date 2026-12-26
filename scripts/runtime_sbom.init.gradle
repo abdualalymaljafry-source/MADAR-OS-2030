@@ -1,0 +1,43 @@
+import groovy.json.JsonOutput
+import org.gradle.api.artifacts.component.ModuleComponentIdentifier
+import org.gradle.api.artifacts.result.ResolvedDependencyResult
+allprojects { project ->
+    if (project.path == ':app') {
+        project.tasks.register('madarResolvedRuntimeInventory') {
+            doLast {
+                def config = project.configurations.getByName('debugRuntimeClasspath')
+                def graph = config.incoming.resolutionResult
+                def root = graph.rootComponent.get()
+                def refs = [:]
+                def components = []
+                graph.allComponents.each { comp ->
+                    def id=comp.id
+                    if(id instanceof ModuleComponentIdentifier) {
+                        def ref="pkg:maven/${id.group}/${id.module}@${id.version}"
+                        refs[id]=ref
+                        components << [type:'library','bom-ref':ref,group:id.group,name:id.module,version:id.version,purl:ref]
+                    } else {
+                        def ref = (id==root.id) ? 'madar:app' : "local:${id.displayName}"
+                        refs[id]=ref
+                        if(id!=root.id) components << [type:'library','bom-ref':ref,name:id.displayName]
+                    }
+                }
+                def unresolved=[]
+                def dependencies=graph.allComponents.collect { comp ->
+                    def deps=[]
+                    comp.dependencies.each { dep ->
+                        if(dep instanceof ResolvedDependencyResult) deps << refs[dep.selected.id]
+                        else unresolved << dep.requested.displayName
+                    }
+                    [ref:refs[comp.id],dependsOn:deps.unique().sort()]
+                }.sort { it.ref }
+                if(!unresolved.isEmpty()) throw new GradleException('Unresolved runtime dependencies: '+unresolved.unique())
+                def bom=[bomFormat:'CycloneDX',specVersion:'1.6',version:1,metadata:[component:[type:'application','bom-ref':'madar:app',name:'MADAR OS 2030',version:'0.4.0-recovery'],properties:[[name:'madar:scope',value:'Debug runtime Gradle resolved graph only; not artifact or native inventory; licenses/hashes not assessed']]],components:components.sort{it['bom-ref']},dependencies:dependencies]
+                def output=project.layout.buildDirectory.file('reports/madar-runtime-bom.json').get().asFile
+                output.parentFile.mkdirs()
+                output.text=JsonOutput.prettyPrint(JsonOutput.toJson(bom))+'\n'
+                println "MADAR resolved components: ${components.size()}"
+            }
+        }
+    }
+}

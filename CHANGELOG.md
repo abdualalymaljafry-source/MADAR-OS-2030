@@ -7,3 +7,8 @@
 - Host core regression and content checks pass. New Android compilation blocked before tasks by AGP resolution; Arabic OCR host sample not accepted. No release, version change, migration or new dataset.
 ## v0.5.1 and earlier
 See V051_INTEGRATION_VERIFICATION.md and PROJECT_STATE.md for detailed original history; not replaced.
+
+### Follow-up verification
+- Reproducible host OCR smoke for Arabic/English with pinned model SHA checks, plus bounded OSV direct dependency query report. Earlier OCR failures remain documented; no claim of broad accuracy or Android acceptance.
+- Recovered build transport and completed all four requested non-device Gradle tasks; debug APK 65,039,418 B and 9 Gradle unit tests verified. Device tests, native QA, release gates still open. No version or schema change.
+- Resolve debug runtime dependency graph and persist CycloneDX inventory/OSV query coverage of 161 Maven coordinates; no returned vulnerability IDs, with explicit remaining security scope.

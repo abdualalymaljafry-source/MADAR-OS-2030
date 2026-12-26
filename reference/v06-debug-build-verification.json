@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-27",
+  "source_commit": "fc7d16bdab48a2d24ffbe1cf03fe83134a9f092b",
+  "note": "source compile, debug only; follow-up edits are documents/scripts, not runtime changes",
+  "gradle": "9.7.1 (SHA-256 verified archive)",
+  "tasks": [
+    ":app:compileDebugKotlin",
+    ":app:testDebugUnitTest",
+    ":app:assembleDebug",
+    ":app:assembleDebugAndroidTest"
+  ],
+  "result": "BUILD SUCCESSFUL in 6m 48s; 80 actionable tasks: 80 executed",
+  "unit_tests": [
+    {
+      "suite": "com.madar.os.scanner.OfflineBarcodeTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "com.madar.os.IntegrationRecordsTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "apk": {
+    "bytes": 65039418,
+    "sha256": "52c6344377c5b7197c57bf3007ab2af3cf7fc83fd20c2ccfa412ef3d71d2d7ba",
+    "size_report": {
+      "bytes": 65039418,
+      "target_bytes": 80000000,
+      "hard_limit_bytes": 100000000,
+      "target_met": true,
+      "uncompressed_bytes": 144358703,
+      "native_abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "compressed_entry_groups": {
+        "META-INF": 22063,
+        "dex": 14981273,
+        "lib": 48670059,
+        "assets": 66330,
+        "AndroidManifest.xml": 2529,
+        "res": 318103,
+        "resources.arsc": 820608,
+        "DebugProbesKt.bin": 782,
+        "barcode-scanning-common.properties": 55,
+        "common.properties": 38,
+        "firebase-annotations.properties": 51,
+        "firebase-components.properties": 50,
+        "firebase-encoders-json.properties": 53,
+        "firebase-encoders.properties": 48,
+        "image.properties": 41,
+        "kotlin": 12342,
+        "okhttp3": 41543,
+        "play-services-base.properties": 50,
+        "play-services-basement.properties": 53,
+        "play-services-mlkit-barcode-scanning.properties": 68,
+        "play-services-mlkit-text-recognition-common.properties": 74,
+        "play-services-mlkit-text-recognition.properties": 67,
+        "play-services-tasks.properties": 51,
+        "translate.properties": 40,
+        "transport-api.properties": 44,
+        "transport-backend-cct.properties": 52,
+        "transport-runtime.properties": 48,
+        "vision-common.properties": 42,
+        "vision-interfaces.properties": 47
+      },
+      "errors": [],
+      "passed": true,
+      "scope": "size and archive structure only; signature, package id, compatibility and device QA are separate release gates"
+    },
+    "catalog_report": {
+      "apk_verified": true,
+      "bytes": 164060,
+      "cards": 940,
+      "header_bytes": 17,
+      "inventory_generated": false,
+      "inventory_verified": true,
+      "kinds": {
+        "CHECKLIST": 16,
+        "FLASHCARD": 649,
+        "GUIDE": 275
+      },
+      "runtime_verified": false,
+      "section_bytes": {
+        "AMANAH": 8420,
+        "AQL": 24753,
+        "BASIRA": 10737,
+        "IKTIFA": 9917,
+        "LISAN": 71502,
+        "MADRASA": 18538,
+        "NAHDA": 7555,
+        "SADAQA": 6377,
+        "WAQF": 6244
+      },
+      "section_kinds": {
+        "AMANAH": {
+          "CHECKLIST": 2,
+          "FLASHCARD": 0,
+          "GUIDE": 28
+        },
+        "AQL": {
+          "CHECKLIST": 1,
+          "FLASHCARD": 0,
+          "GUIDE": 99
+        },
+        "BASIRA": {
+          "CHECKLIST": 1,
+          "FLASHCARD": 0,
+          "GUIDE": 39
+        },
+        "IKTIFA": {
+          "CHECKLIST": 3,
+          "FLASHCARD": 0,
+          "GUIDE": 37
+        },
+        "LISAN": {
+          "CHECKLIST": 0,
+          "FLASHCARD": 500,
+          "GUIDE": 0
+        },
+        "MADRASA": {
+          "CHECKLIST": 0,
+          "FLASHCARD": 149,
+          "GUIDE": 1
+        },
+        "NAHDA": {
+          "CHECKLIST": 3,
+          "FLASHCARD": 0,
+          "GUIDE": 27
+        },
+        "SADAQA": {
+          "CHECKLIST": 3,
+          "FLASHCARD": 0,
+          "GUIDE": 22
+        },
+        "WAQF": {
+          "CHECKLIST": 3,
+          "FLASHCARD": 0,
+          "GUIDE": 22
+        }
+      },
+      "sections": {
+        "AMANAH": 30,
+        "AQL": 100,
+        "BASIRA": 40,
+        "IKTIFA": 40,
+        "LISAN": 500,
+        "MADRASA": 150,
+        "NAHDA": 30,
+        "SADAQA": 25,
+        "WAQF": 25
+      },
+      "sha256": "8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e"
+    },
+    "package_id": "com.madar.os",
+    "min_sdk": 26,
+    "target_sdk": 36,
+    "version_name": "0.4.0-recovery",
+    "version_code": 4,
+    "debug_signature_v2_verified": true
+  },
+  "android_test_apk": {
+    "bytes": 1101085,
+    "sha256": "eee8e896b11d935ff3e5a8ce9a5b345d46643284e5ff1227daf637128741687f",
+    "device_tests_run": false
+  },
+  "open_gates": 4,
+  "release_exported": false,
+  "native_warning": "NDK strip tool absent; some native libraries packaged as supplied; native page-size/device compatibility pending"
+}

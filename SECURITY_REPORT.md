@@ -4,3 +4,11 @@
 - OCR retains explicit opt-in pinned byte/SHA-256 model download and atomic installation from v0.5.1; no new download endpoints. Cancellation and memory cleanup are explicit in new panel. Full resume/space/version manager not completed.
 - Original encrypted `madar.db` and separate `madar-room.db` unchanged; migration on physical Android untested. SQLCipher native compatibility, native page-size, data-at-rest and key recovery remain production blockers.
 - Root LICENSE/NOTICE hashes reviewed on 12 shallow source trees; Git connectivity only, not full security auditing. Transitive SBOM/CVE scan, Play SDK privacy review, web API policies, content license and device acceptance not completed. Retain `config/recovery-readiness.json` all false.
+
+## Follow-up direct dependency query
+OSV `https://api.osv.dev/v1/querybatch` returned HTTP 200 for 19 explicit versioned Maven declarations. The 19 responses contained no vulnerability IDs. Scope and exact query list: reference/v06-direct-osv.json. This does not establish that components are secure; transitive resolution, native libraries, unversioned BOM-resolved modules, privacy and CVE coverage remain open.
+
+Latest build: debug v2 signature and package/ABI/size verified; all four recovery gates remain false. Native strip warnings (NDK strip absent), compatibility/page alignment, encrypted migration, full content and privacy review remain open. No APK or signing key exported.
+
+### Latest resolved dependency screening
+Generated CycloneDX 1.6-compatible debug runtime graph (162 components, 161 external Maven coordinates; local :core is the remaining component). No unresolved dependencies in that graph. Queried all 161 Maven coordinates including transitive runtime modules against OSV; HTTP 200 and no returned vulnerability IDs. Exact inventories in reference/v06-debug-runtime-bom.cdx.json and reference/v06-runtime-osv.json. This excludes native subdependencies and plugin/compiler/test graphs and is not full artifact/license/CVE or security certification.
