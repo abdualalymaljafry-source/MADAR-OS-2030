@@ -14,7 +14,7 @@
   },
   "max_uncompressed_apk_bytes": 400000000,
   "package_id": "com.madar.os",
-  "supported_native_abis_if_present": ["arm64-v8a", "armeabi-v7a"],
+  "supported_native_abis_if_present": ["arm64-v8a", "armeabi-v7a", "x86", "x86_64"],
   "optional_data_extensions": [".zim", ".onnx", ".tflite", ".traineddata", ".sqlite", ".db", ".safetensors"],
-  "notes": "One universal APK with both Arabic and English and all eight sections plus Basira; no optional models, bulk databases, or content packs bundled. The limit is a gate on actual APK bytes, not installed size or a measurement. ABI support is a proposed release scope; test before commitment."
+  "notes": "One universal APK with both Arabic and English and all eight sections plus Basira; no optional models, bulk databases, or content packs bundled. The limit is a gate on actual APK bytes, not installed size or a measurement. The four ABIs match the native libraries observed in CircleCI pipeline 2; actual device compatibility remains unverified."
 }
