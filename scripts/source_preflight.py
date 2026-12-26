@@ -12,6 +12,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO_RE = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 SHA_RE = re.compile(r"[0-9a-f]{40}")
+PATH_RE = re.compile(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*")
 
 def validate_manifest(rows, expected_count=12):
     if not isinstance(expected_count, int) or expected_count not in (7, 12, 19):
@@ -32,6 +33,25 @@ def validate_manifest(rows, expected_count=12):
         if name.lower() in names:
             raise ValueError("duplicate repository")
         names.add(name.lower())
+        submodules = row.get("submodules", [])
+        if not isinstance(submodules, list):
+            raise ValueError("invalid submodule list")
+        paths = set()
+        for sub in submodules:
+            if not isinstance(sub, dict):
+                raise ValueError("invalid submodule entry")
+            sp, sr, ss = sub.get("path"), sub.get("repository"), sub.get("sha")
+            if not isinstance(sp, str) or not PATH_RE.fullmatch(sp) or any(
+                x in {".", "..", ".git"} for x in sp.split("/")
+            ) or sp in paths:
+                raise ValueError("invalid or duplicate submodule path")
+            if not isinstance(sr, str) or not REPO_RE.fullmatch(sr) or any(
+                x in {".", ".."} for x in sr.split("/")
+            ):
+                raise ValueError("invalid submodule repository")
+            if not isinstance(ss, str) or not SHA_RE.fullmatch(ss):
+                raise ValueError("invalid submodule SHA")
+            paths.add(sp)
     return rows
 
 def git(directory, *args, timeout=240):
@@ -44,6 +64,43 @@ def git(directory, *args, timeout=240):
         env=env, text=True, capture_output=True, check=True, timeout=timeout
     )
     return result.stdout.strip()
+
+def verify_submodules(directory, entries, declared, fetch):
+    links = {}
+    for line in entries:
+        if line.startswith("160000 "):
+            metadata, path = line.split("\t", 1)
+            links[path] = metadata.split()[1]
+    if links != {sub["path"]: sub["sha"] for sub in declared}:
+        raise ValueError("Git submodule requires independent pin verification")
+    results = []
+    for sub in declared:
+        target = directory.joinpath(*sub["path"].split("/"))
+        if target.is_symlink() or not target.resolve().is_relative_to(directory.resolve()):
+            raise ValueError("unsafe submodule destination")
+        if fetch:
+            if not (target / ".git").exists():
+                if target.exists() and any(target.iterdir()):
+                    raise ValueError("submodule destination is not empty")
+                target.mkdir(parents=True, exist_ok=True)
+                git(target, "init", "--quiet")
+            if git(target, "status", "--porcelain"):
+                raise ValueError("submodule destination is not clean")
+            git(target, "fetch", "--depth=1", "--no-tags",
+                "https://github.com/" + sub["repository"] + ".git", sub["sha"])
+            git(target, "checkout", "--detach", "FETCH_HEAD")
+        actual = git(target, "rev-parse", "HEAD")
+        if actual != sub["sha"]:
+            raise ValueError("submodule SHA mismatch: " + sub["path"])
+        git(target, "fsck", "--full", "--no-dangling")
+        if any(line.startswith("160000 ") for line in git(target, "ls-files", "--stage").splitlines()):
+            raise ValueError("nested submodule requires independent pin verification")
+        if git(target, "status", "--porcelain", "--untracked-files=no"):
+            raise ValueError("submodule tracked files modified")
+        if (target / ".gitattributes").is_file() and "filter=lfs" in (target / ".gitattributes").read_text(encoding="utf-8"):
+            raise ValueError("submodule LFS requires independent verification")
+        results.append({"path": sub["path"], "repository": sub["repository"], "actual_sha": actual, "status": "verified"})
+    return results
 
 def process(row, root, fetch):
     name, sha = row["repository"], row["sha"]
@@ -66,8 +123,9 @@ def process(row, root, fetch):
             raise ValueError(f"SHA mismatch: {actual}")
         git(directory, "fsck", "--full", "--no-dangling")
         entries = git(directory, "ls-files", "--stage").splitlines()
-        if any(line.startswith("160000 ") for line in entries):
-            raise ValueError("Git submodule requires independent pin verification")
+        verified_submodules = verify_submodules(directory, entries, row.get("submodules", []), fetch)
+        if verified_submodules:
+            result["submodules"] = verified_submodules
         if (directory / ".gitattributes").is_file() and "filter=lfs" in (
             directory / ".gitattributes").read_text(encoding="utf-8"):
             if fetch:
