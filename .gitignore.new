@@ -1,0 +1,46 @@
+# Local toolchains, downloaded upstream trees and build caches
+/madar-upstream/
+/upstream/
+/toolchain/
+/.gradle/
+**/build/
+**/.gradle/
+**/__pycache__/
+*.pyc
+local.properties
+# Signing and credentials — never commit local private keys or tokens
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+!.env.example
+*.apk
+*.aab
+
+# === Secrets and production signing ===
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+release.keystore
+
+# === Local env ===
+.env
+.env.*
+!.env.example
+
+# === Build outputs ===
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# === IDE ===
+.idea/
+*.iml
+.DS_Store

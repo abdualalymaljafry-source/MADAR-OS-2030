@@ -1,0 +1,91 @@
+version: 2.1
+
+orbs:
+  android: circleci/android@3.1.0
+
+executors:
+  android-exec:
+    docker:
+      - image: cimg/android:2024.10
+    resource_class: large
+    environment:
+      GRADLE_OPTS: "-Dorg.gradle.daemon=false -Dorg.gradle.jvmargs=-Xmx4g"
+
+jobs:
+  build-debug:
+    executor: android-exec
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - gradle-v1-{{ checksum "gradle/wrapper/gradle-wrapper.properties" }}
+      - run: chmod +x gradlew
+      - run:
+          name: Assemble Debug APK
+          command: ./gradlew assembleDebug --no-daemon --stacktrace
+      - run:
+          name: Verify catalog in APK
+          command: |
+            APK=$(find app/build/outputs/apk/debug -name '*.apk' | head -1)
+            test -n "$APK" || { echo "No APK produced"; exit 1; }
+            ls -lh "$APK"
+            unzip -l "$APK" | grep -Ei 'assets/.*(catalog|cards|madar)' | head -20 || true
+      - store_artifacts:
+          path: app/build/outputs/apk/debug
+      - save_cache:
+          paths: [~/.gradle/caches, ~/.gradle/wrapper]
+          key: gradle-v1-{{ checksum "gradle/wrapper/gradle-wrapper.properties" }}
+
+  build-release:
+    executor: android-exec
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - gradle-v1-{{ checksum "gradle/wrapper/gradle-wrapper.properties" }}
+      - run: chmod +x gradlew
+      - run:
+          name: Decode release keystore from CI secret
+          command: |
+            set -euo pipefail
+            : "${ANDROID_KEYSTORE_BASE64:?ANDROID_KEYSTORE_BASE64 is required}"
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > /tmp/release.keystore
+            chmod 600 /tmp/release.keystore
+      - run:
+          name: Assemble Release APK
+          command: |
+            set -euo pipefail
+            export ANDROID_KEYSTORE_PATH=/tmp/release.keystore
+            ./gradlew assembleRelease --no-daemon --stacktrace
+      - run:
+          name: Validate APK size <= 100MB and signature
+          command: |
+            set -euo pipefail
+            APK=$(find app/build/outputs/apk/release -name '*.apk' | head -1)
+            test -n "$APK"
+            SIZE=$(stat -c %s "$APK")
+            echo "Release APK size: $SIZE bytes"
+            [ "$SIZE" -le 100000000 ] || { echo "APK exceeds 100MB budget"; exit 1; }
+            ${ANDROID_HOME}/build-tools/$(ls ${ANDROID_HOME}/build-tools | sort -V | tail -1)/apksigner verify --print-certs "$APK"
+            sha256sum "$APK" | tee /tmp/apk.sha256
+      - store_artifacts:
+          path: app/build/outputs/apk/release
+      - store_artifacts:
+          path: /tmp/apk.sha256
+      - run:
+          name: Cleanup keystore
+          command: rm -f /tmp/release.keystore
+          when: always
+
+workflows:
+  version: 2
+  madar:
+    jobs:
+      - build-debug:
+          filters: { branches: { ignore: main } }
+      - build-release:
+          requires: [build-debug]
+          context: madar-release
+          filters:
+            branches:
+              only: [development/v0.5-complete-integration, main]
