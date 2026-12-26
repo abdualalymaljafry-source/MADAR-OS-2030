@@ -16,6 +16,20 @@ class ManifestTests(unittest.TestCase):
         rows = self.entries()
         self.assertEqual(preflight.validate_manifest(rows), rows)
 
+    def test_seven_supplemental_sources(self):
+        rows = self.entries()[:7]
+        self.assertEqual(preflight.validate_manifest(rows, 7), rows)
+        with self.assertRaises(ValueError):
+            preflight.validate_manifest(rows)
+
+    def test_nineteen_combined_sources(self):
+        rows = self.entries() + [{"repository": f"extra/repo{i}", "sha": "b"*40} for i in range(7)]
+        self.assertEqual(preflight.validate_manifest(rows, 19), rows)
+
+    def test_unsupported_count(self):
+        with self.assertRaises(ValueError):
+            preflight.validate_manifest([], 0)
+
     def test_invalid_count(self):
         with self.assertRaises(ValueError):
             preflight.validate_manifest(self.entries()[:-1])
