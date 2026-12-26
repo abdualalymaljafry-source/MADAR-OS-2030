@@ -69,6 +69,7 @@ def process(row, root, fetch):
         if (directory / ".gitattributes").is_file() and "filter=lfs" in (
             directory / ".gitattributes").read_text(encoding="utf-8"):
             if fetch:
+                git(directory, "lfs", "install", "--local", "--skip-repo")
                 git(directory, "lfs", "fetch",
                     "https://github.com/" + name + ".git", sha)
                 git(directory, "lfs", "checkout")
