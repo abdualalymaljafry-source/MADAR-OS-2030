@@ -8,6 +8,9 @@ parameters:
   build_apk:
     type: boolean
     default: false
+  qa_device:
+    type: boolean
+    default: false
 
 executors:
   android:
@@ -40,6 +43,23 @@ jobs:
             sh scripts/test_core.sh
             ./gradlew --no-daemon :app:compileDebugKotlin :app:compileDebugJavaWithJavac :app:compileReleaseKotlin :app:compileReleaseJavaWithJavac
 
+  android_device_qa:
+    machine:
+      image: android:2026.12.1
+    resource_class: large
+    working_directory: ~/madar
+    steps:
+      - prepare_android
+      - run:
+          name: Run host regression tests
+          command: sh scripts/test_core.sh
+      - run:
+          name: Start isolated Android emulator and run instrumentation
+          command: bash scripts/circleci_device_qa.sh
+          no_output_timeout: 10m
+      - store_test_results:
+          path: app/build/outputs/androidTest-results/connected
+
   build_debug:
     executor: android
     steps:
@@ -47,6 +67,9 @@ jobs:
       - run:
           name: Run host regression tests
           command: sh scripts/test_core.sh
+      - run:
+          name: Enforce recovery acceptance gates
+          command: python3 scripts/check_recovery_readiness.py
       - run:
           name: Build test-only debug APK
           command: ./gradlew --no-daemon :app:assembleDebug
@@ -66,3 +89,7 @@ workflows:
     when: << pipeline.parameters.build_apk >>
     jobs:
       - build_debug
+  device_qa_on_request:
+    when: << pipeline.parameters.qa_device >>
+    jobs:
+      - android_device_qa

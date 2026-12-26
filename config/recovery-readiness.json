@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "scope": "Recovery build; guides are not the missing licensed datasets.",
+  "gates": [
+    {
+      "id": "licensed_product_catalog_and_provenance",
+      "passed": false,
+      "evidence": null
+    },
+    {
+      "id": "real_translation_knowledge_and_advanced_workflows",
+      "passed": false,
+      "evidence": null
+    },
+    {
+      "id": "android_offline_ui_storage_upgrade_device_acceptance",
+      "passed": false,
+      "evidence": null
+    },
+    {
+      "id": "privacy_security_and_distribution_review",
+      "passed": false,
+      "evidence": null
+    }
+  ]
+}
