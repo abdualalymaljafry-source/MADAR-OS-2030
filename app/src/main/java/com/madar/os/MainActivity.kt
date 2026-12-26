@@ -30,6 +30,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -139,6 +140,10 @@ private fun MadarApp(context:Context,store:LocalStore) {
     var ready by remember {mutableStateOf(false)}
     var notice by remember {mutableStateOf("")}
     var scanValue by remember {mutableStateOf("")}
+    var productCode by rememberSaveable {mutableStateOf("")}
+    var productConsent by remember {mutableStateOf<String?>(null)}
+    var productBusy by remember {mutableStateOf(false)}
+    var productResult by remember {mutableStateOf<ProductLookup.Result?>(null)}
     var backupMode by remember {mutableStateOf<String?>(null)}
     var pdfConfirm by remember {mutableStateOf(false)}
     var password by remember {mutableStateOf("")}
@@ -179,6 +184,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
             selectedSection=Section.BASIRA.name
             val match=entries.firstOrNull{it.section==Section.BASIRA&&it.value==code}
             scanValue=code
+            productCode=code;productResult=null
             if(match!=null) { query=code; snack.showSnackbar(tr(ar,"وجدنا سجلًا محليًا","Local record found")) }
             else { query=""; editing=null; creating=true }
         }
@@ -278,8 +284,12 @@ private fun MadarApp(context:Context,store:LocalStore) {
                                 }
                             }
                             if(section==Section.BASIRA)item {
-                                Text(tr(ar,"تعرض بصيرة المعلومات التي أدخلتها محليًا فقط. حالة المقاطعة والسلامة الصحية غير معروفة دون مصدر ومراجعة.","Basira shows locally entered records only. Boycott and health suitability remain unknown without verified evidence."))
-                                OutlinedButton(enabled=ready&&!busy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
+                                Text(tr(ar,"سجلات بصيرة خاصة بالجهاز. البحث الخارجي منفصل وبموافقتك؛ حالة المقاطعة والسلامة الصحية غير معروفة دون دليل ومراجعة.","Basira private records stay on device. External lookup is separate and opt-in; boycott and health suitability remain unknown without verified evidence."))
+                                OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
+                                ProductLookupPanel(ar,productCode,{productCode=it.take(14);productResult=null},productBusy,productResult){
+                                    try {productConsent=ProductLookup.normalize(productCode)}
+                                    catch(_:IllegalArgumentException){scope.launch{snack.showSnackbar(tr(ar,"أدخل باركود GTIN صحيحًا.","Enter a valid GTIN barcode."))}}
+                                }
                             }
                             if(visibleStarter.isNotEmpty()) {
                                 item {Text(tr(ar,"مكتبة مدار • محتوى جاهز للعمل دون إنترنت","MADAR library • bundled offline content"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
@@ -297,6 +307,20 @@ private fun MadarApp(context:Context,store:LocalStore) {
                         }
                     }
                 }
+            }
+            productConsent?.let { code ->
+                AlertDialog(onDismissRequest={productConsent=null},title={Text(tr(ar,"بحث عبر Open Food Facts؟","Search Open Food Facts online?"))},
+                    text={Text(tr(ar,"سيُرسل رمز المنتج فقط إلى خدمة خارجية؛ قد ترى عنوان اتصالك بالإنترنت. لا تُرسل صور أو سجلات خاصة ولا تُحفظ النتيجة تلقائيًا.","Only the product code is sent to an external service, which may see your IP address. No photos or private records are sent, and the result is not automatically saved."))},
+                    confirmButton={TextButton(onClick={
+                        productConsent=null;productBusy=true;productResult=null
+                        scope.launch {
+                            try {productResult=withContext(Dispatchers.IO){ProductLookup.find(code)}}
+                            catch(e:CancellationException){throw e}
+                            catch(_:Exception){productResult=ProductLookup.Result.Unavailable}
+                            finally{productBusy=false}
+                        }
+                    }){Text(tr(ar,"أوافق وأبحث","Agree and search"))}},
+                    dismissButton={TextButton(onClick={productConsent=null}){Text(tr(ar,"إلغاء","Cancel"))}})
             }
             if(creating) {
                 val target=editing?.section?:section?:Section.BASIRA
@@ -354,6 +378,33 @@ private fun MadarApp(context:Context,store:LocalStore) {
             Icon(painterResource(sectionIcons.getValue(section)),contentDescription=null,modifier=Modifier.size(30.dp),tint=if(MaterialTheme.colorScheme.background==darkColors.background)accent else MaterialTheme.colorScheme.primary)
             Text(sectionName(section,ar),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
             Text(subtitle(section,ar),style=MaterialTheme.typography.bodySmall,color=MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+@Composable private fun ProductLookupPanel(ar:Boolean,code:String,onChange:(String)->Unit,busy:Boolean,result:ProductLookup.Result?,onSearch:()->Unit){
+    ElevatedCard(Modifier.fillMaxWidth()){
+        Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
+            Text(tr(ar,"البحث عن منتج عبر الإنترنت","Online product lookup"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)
+            Text(tr(ar,"قاعدة غذائية مجتمعية؛ قد لا تتوفر بعض منتجات اليمن. لا تقدم حكمًا طبيًا أو تصنيف مقاطعة.","Community food database; some Yemeni products may be missing. No medical or boycott judgment."))
+            OutlinedTextField(code,onChange,enabled=!busy,singleLine=true,label={Text(tr(ar,"رقم الباركود","Barcode"))},keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Number),modifier=Modifier.fillMaxWidth())
+            Button(onClick=onSearch,enabled=!busy&&code.isNotBlank(),modifier=Modifier.fillMaxWidth()){Text(tr(ar,"بحث بعد الموافقة","Search with consent"))}
+            if(busy)LinearProgressIndicator(Modifier.fillMaxWidth())
+            when(result){
+                is ProductLookup.Result.Found->{
+                    val p=result.product
+                    Text(p.name.ifBlank{tr(ar,"اسم المنتج غير متاح","Product name unavailable")},fontWeight=FontWeight.Bold)
+                    Text(tr(ar,"العلامة: ","Brand: ")+p.brands.ifBlank{tr(ar,"غير معروفة","Unknown")})
+                    Text(tr(ar,"الكمية: ","Quantity: ")+p.quantity.ifBlank{tr(ar,"غير معروفة","Unknown")})
+                    p.modified?.let {Text(tr(ar,"تحديث المصدر: ","Source updated: ")+java.text.DateFormat.getDateInstance().format(java.util.Date(it*1000)))}
+                    Text(tr(ar,"الباركود: ","Barcode: ")+p.code)
+                    Text("Open Food Facts • ODbL / DbCL",style=MaterialTheme.typography.labelMedium)
+                    SelectionContainer {Text("https://world.openfoodfacts.org/product/"+p.code,style=MaterialTheme.typography.bodySmall)}
+                }
+                ProductLookup.Result.NotFound->Text(tr(ar,"لم يُعثر على المنتج في المصدر. حالته غير معروفة.","Product not found in this source. Its status is unknown."))
+                ProductLookup.Result.RateLimited->Text(tr(ar,"الطلب مؤجل بسبب حد الخدمة؛ حاول لاحقًا.","Request limited by the service; try later."))
+                ProductLookup.Result.Unavailable->Text(tr(ar,"تعذر الوصول إلى المصدر؛ جرّب لاحقًا أو استخدم السجل المحلي.","Source unavailable; try later or use a local record."))
+                null->Unit
+            }
         }
     }
 }
