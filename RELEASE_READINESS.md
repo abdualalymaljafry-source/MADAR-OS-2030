@@ -35,3 +35,6 @@ The version name remains 0.4.0-recovery; the v0.5 branch is a development branch
 The authoritative release gate remains config/recovery-readiness.json, all four gates false. Existing 100,000,000 byte ceiling remains; 27,896 bytes is the bundled TSV source size, not APK size. No gate changed or bypassed. Historical v0.3 debug artifact is not a v0.5 production artifact. Do not trigger export until documented acceptance and explicit authorization; no CircleCI costs incurred in P0.
 
 Next: await approval for problem 2. See PROGRESS.md.
+
+## Current v0.6 checkpoint (2026-12-27)
+Host/core/ZXing adapter and catalog checks passed; Android configuration failed resolving AGP 9.3.2, Arabic CLI OCR sample failed, no device attached. New UI not verified. Therefore all four gates remain false, hard limit remains 100000000 bytes, previous 65198689-byte APK is historical only. No APK/AAB generated or distributed in this checkpoint. Do not merge draft until build and acceptance pass.

@@ -3,7 +3,6 @@ package com.madar.os
 import android.os.Bundle
 import android.content.Context
 import android.net.Uri
-import android.graphics.BitmapFactory
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
@@ -40,8 +39,8 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.google.zxing.*
-import com.google.zxing.common.HybridBinarizer
+import com.madar.os.scanner.OfflineBarcode
+import com.madar.os.scanner.readLocalImage
 import com.madar.core.Domain
 import com.madar.core.BackupCrypto
 import com.madar.core.StarterCatalog
@@ -142,6 +141,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
     var ready by remember {mutableStateOf(false)}
     var notice by remember {mutableStateOf("")}
     var scanValue by remember {mutableStateOf("")}
+    var qrText by remember {mutableStateOf<String?>(null)}
     var financeFilter by rememberSaveable { mutableStateOf("all") }
     var productCode by rememberSaveable {mutableStateOf("")}
     var productConsent by remember {mutableStateOf<String?>(null)}
@@ -183,7 +183,16 @@ private fun MadarApp(context:Context,store:LocalStore) {
     }
     val pickPhoto=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri:Uri? ->
         if(uri!=null) work {
-            val code=withContext(Dispatchers.IO){decodeGtin(context,uri)}
+            val scan=withContext(Dispatchers.IO){
+                val bitmap=readLocalImage(context,uri)
+                try {
+                    val pixels=IntArray(bitmap.width*bitmap.height)
+                    bitmap.getPixels(pixels,0,bitmap.width,0,0,bitmap.width,bitmap.height)
+                    OfflineBarcode.decode(bitmap.width,bitmap.height,pixels)
+                } finally { bitmap.recycle() }
+            }
+            if(!scan.product) { qrText=scan.text; return@work }
+            val code=scan.text
             selectedSection=Section.BASIRA.name
             val match=entries.firstOrNull{it.section==Section.BASIRA&&it.value==code}
             scanValue=code
@@ -304,7 +313,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
                             }
                             if(section==Section.BASIRA)item {
                                 Text(tr(ar,"سجلات بصيرة خاصة بالجهاز. البحث الخارجي منفصل وبموافقتك؛ حالة المقاطعة والسلامة الصحية غير معروفة دون دليل ومراجعة.","Basira private records stay on device. External lookup is separate and opt-in; boycott and health suitability remain unknown without verified evidence."))
-                                OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
+                                OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود أو QR من صورة","Read barcode or QR from image"))}
                                 ProductLookupPanel(ar,productCode,{productCode=it.take(14);productResult=null},productBusy,productResult,
                                     canSave=ready&&!busy,
                                     onSave={ p ->
@@ -342,6 +351,11 @@ private fun MadarApp(context:Context,store:LocalStore) {
                         }
                     }
                 }
+            }
+            qrText?.let { payload ->
+                AlertDialog(onDismissRequest={qrText=null},title={Text(tr(ar,"محتوى QR المحلي","Local QR content"))},
+                    text={Column { Text(tr(ar,"لم يُفتح أي رابط ولم تُرسل البيانات.","No link was opened and no data was sent.")); SelectionContainer { Text(payload, maxLines=12) } }},
+                    confirmButton={TextButton(onClick={qrText=null}){Text(tr(ar,"إغلاق","Close"))}})
             }
             productConsent?.let { code ->
                 AlertDialog(onDismissRequest={productConsent=null},title={Text(tr(ar,"بحث عبر Open Food Facts؟","Search Open Food Facts online?"))},
@@ -514,21 +528,4 @@ private fun MadarApp(context:Context,store:LocalStore) {
         try {val row=if(entry==null)Entry.create(section,title,detail,value,tag,state)else Entry(entry.id,section,title,detail,value,tag,state,System.currentTimeMillis());onSave(row)}
         catch(_:IllegalArgumentException){error=true}
     }){Text(tr(ar,"حفظ","Save"))}},dismissButton={TextButton(enabled=enabled,onClick=onDismiss){Text(tr(ar,"إلغاء","Cancel"))}})
-}
-
-private fun decodeGtin(context:Context,uri:Uri):String {
-    val bounds=BitmapFactory.Options().apply{inJustDecodeBounds=true}
-    context.contentResolver.openInputStream(uri)?.use{BitmapFactory.decodeStream(it,null,bounds)}?:Unit
-    if(bounds.outWidth<=0||bounds.outHeight<=0)error("Invalid image")
-    var sample=1;while(bounds.outWidth/sample>2048||bounds.outHeight/sample>2048)sample*=2
-    val options=BitmapFactory.Options().apply{inSampleSize=sample}
-    val bitmap=context.contentResolver.openInputStream(uri)?.use{BitmapFactory.decodeStream(it,null,options)}?:error("Invalid image")
-    try {
-        val data=IntArray(bitmap.width*bitmap.height)
-        bitmap.getPixels(data,0,bitmap.width,0,0,bitmap.width,bitmap.height)
-        val image=BinaryBitmap(HybridBinarizer(RGBLuminanceSource(bitmap.width,bitmap.height,data)))
-        val result=MultiFormatReader().decode(image,mapOf(DecodeHintType.POSSIBLE_FORMATS to listOf(BarcodeFormat.EAN_13,BarcodeFormat.EAN_8,BarcodeFormat.UPC_A),DecodeHintType.TRY_HARDER to true))
-        if(!Domain.validGtin(result.text))error("Unsupported GTIN")
-        return result.text
-    } finally {bitmap.recycle()}
 }

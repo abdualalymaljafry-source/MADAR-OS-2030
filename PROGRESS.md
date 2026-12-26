@@ -28,3 +28,6 @@ Problem 1 only: reconcile descriptions and actual counts. No runtime UI, content
 
 ## Next decision
 Stop before problem 2 (content expansion). Proposed future content targets are not current data. No APK export or CircleCI workflow initiated. Wait for user approval to proceed.
+
+## Current v0.6 checkpoint — 2026-12-27
+See HANDOVER.md, OPEN_SOURCE_INTEGRATION_MATRIX.md and TASKS.md. Verified and restored v0.5.1, created dedicated branch, downloaded 12 sources and recorded pins/legal root files, source-level QR integration and OCR wiring. Host regressions and ZXing adapter pass; Android build blocked at plugin resolution, Arabic OCR host sample not accepted. No claims of completed sections or release. Preserve prior catalog/DB/version/budget.
