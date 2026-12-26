@@ -10,7 +10,8 @@ python3 scripts/check_release_size.py "$apk" | tee verified-artifacts/size-repor
 "$tools/apksigner" verify --verbose --print-certs "$apk" | tee verified-artifacts/signature-report.txt
 "$tools/aapt2" dump badging "$apk" | tee verified-artifacts/package-report.txt
 grep -F "package: name='com.madar.os'" verified-artifacts/package-report.txt
-grep -Fx "sdkVersion:'26'" verified-artifacts/package-report.txt
+# AAPT2 36 emits minSdkVersion; older build tools emit sdkVersion.
+grep -Ex "(minSdkVersion|sdkVersion):'26'" verified-artifacts/package-report.txt
 grep -Fx "targetSdkVersion:'36'" verified-artifacts/package-report.txt
 # Only copy the debug artifact after all checks have returned successfully.
 cp "$apk" verified-artifacts/MADAR-OS-2030-v0.3-debug.apk
