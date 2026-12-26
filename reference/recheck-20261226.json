@@ -1,0 +1,87 @@
+[
+  {
+    "repository": "moneymanagerex/android-money-manager-ex",
+    "expected_sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "actual_sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "tracked_files": 1970,
+    "status": "verified"
+  },
+  {
+    "repository": "oppia/oppia-android",
+    "expected_sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "actual_sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "tracked_files": 3222,
+    "status": "verified"
+  },
+  {
+    "repository": "kiwix/kiwix-android",
+    "expected_sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "actual_sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "tracked_files": 1324,
+    "status": "verified"
+  },
+  {
+    "repository": "getodk/collect",
+    "expected_sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "actual_sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "tracked_files": 2602,
+    "status": "verified"
+  },
+  {
+    "repository": "frappe/erpnext",
+    "expected_sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "actual_sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "tracked_files": 6163,
+    "status": "verified"
+  },
+  {
+    "repository": "decidim/decidim",
+    "expected_sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "actual_sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "tracked_files": 11872,
+    "status": "verified"
+  },
+  {
+    "repository": "learningequality/kolibri",
+    "expected_sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "lfs_objects": 145,
+    "actual_sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "tracked_files": 6474,
+    "status": "verified"
+  },
+  {
+    "repository": "android/nowinandroid",
+    "expected_sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "actual_sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "tracked_files": 715,
+    "status": "verified"
+  },
+  {
+    "repository": "argosopentech/argos-translate",
+    "expected_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "actual_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "tracked_files": 88,
+    "status": "verified"
+  },
+  {
+    "repository": "discourse/discourse",
+    "expected_sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "actual_sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "tracked_files": 29463,
+    "status": "verified"
+  },
+  {
+    "repository": "civicrm/civicrm-core",
+    "expected_sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "actual_sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "tracked_files": 8174,
+    "status": "verified"
+  },
+  {
+    "repository": "civicrm/org.civicrm.volunteer",
+    "expected_sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "actual_sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "tracked_files": 147,
+    "status": "verified"
+  }
+]
