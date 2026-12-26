@@ -1,0 +1,238 @@
+[
+  {
+    "repository": "moneymanagerex/android-money-manager-ex",
+    "branch": "master",
+    "sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "actual_sha": "f6541444726586f0773c4c7bd670901b31e77508",
+    "status": "verified",
+    "tracked_files": 1970,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "License",
+    "license_sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+    "dependencies": {
+      "build.gradle": "af4c5b4ff317a71239c4596bff680014df133d48d71d324123c2a1d3be1441df",
+      "app/build.gradle": "81113f9f0b73215d5a64220a315b00eef4931a537b94c08f23b36f90051ca91f",
+      "gradle/libs.versions.toml": "555a5dd6c65bb27ddfcad50fd188b5736d4741fd05e6fec1874adf93aa30b099",
+      "gradle/wrapper/gradle-wrapper.properties": "8c1d71120704e6db8345d2596592ae6b3b2f1c3ec6768f6f5473251102157502"
+    }
+  },
+  {
+    "repository": "oppia/oppia-android",
+    "branch": "develop",
+    "sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "actual_sha": "7d6b6e2f8c553d4e7cdd7e61622ea0501581c99e",
+    "status": "verified",
+    "tracked_files": 3222,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "dependencies": {
+      "WORKSPACE": "326f8b8ad5de2a64f7cf3528f20a8791343802fbd25dcf121bb4dec5e74c1a3c",
+      "build_vars.bzl": "cb2c7a6b85a368ce8c1740bc7aed614fea5fc050296532776193bd49701bf398",
+      "third_party/versions.bzl": "798bb6bc98d04614323d8330a4dac27938ee6bb8c4b2a4e88afbb70bc605e90a",
+      ".bazelversion": "467b5ecd05aef4657c7d9dbec1976d0a377e072262c46a91a60db2637bd1a4cb"
+    }
+  },
+  {
+    "repository": "kiwix/kiwix-android",
+    "branch": "main",
+    "sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "actual_sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+    "status": "verified",
+    "tracked_files": 1324,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "COPYING",
+    "license_sha256": "fc82ca8b6fdb18d4e3e85cfd8ab58d1bcd3f1b29abe782895abd91d64763f8e7",
+    "dependencies": {
+      "gradle/wrapper/gradle-wrapper.properties": "167684dd5d3408df3a4c62192d50c29f89bb2544cda2c783cfa9713d8a8fd80a",
+      "build.gradle.kts": "aaa8ceb226fd43e0ffb60550d370532f418701f53ce981d97c382594b1484681",
+      "buildSrc/src/main/kotlin/Config.kt": "dc3cd59698ee1bbb03f011936d1291462f0b5ff9ad4ed8bde57eae78083b11fa",
+      "buildSrc/src/main/kotlin/Versions.kt": "acdb98b28e59c2d2be4c50620d66f8d64ba5ef5ad2d88f719ca09fe4479528b1"
+    }
+  },
+  {
+    "repository": "getodk/collect",
+    "branch": "master",
+    "sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "actual_sha": "dce0f30d3a327fd599d92fa624cfc2b56748839b",
+    "status": "verified",
+    "tracked_files": 2602,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE.md",
+    "license_sha256": "d1ee81266b96305cdec883e60fad804aa1d04b4698dccb5942ca51816b10df57",
+    "dependencies": {
+      "gradle/libs.versions.toml": "50cc9d0069120872fd7cf85f924e51a2ef12a4087baa45bd7ab1fd33d0cf31d8",
+      "gradle/wrapper/gradle-wrapper.properties": "e0d27453fe160994494367df980512caf19cd4668848d79f349ee169b66a877b",
+      "build.gradle.kts": "1fbe24c2601b028e1697cdefa4792b7dc394509dd87e8db542ba56f03e3f11e8"
+    }
+  },
+  {
+    "repository": "frappe/erpnext",
+    "branch": "develop",
+    "sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "actual_sha": "d5f4810f81b1250d229af5ae7dd1edcd03afe748",
+    "status": "verified",
+    "tracked_files": 6163,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "license.txt",
+    "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "dependencies": {
+      "pyproject.toml": "cdb463d32cdc5ed89826aea00ed67de024a231ce71bfe752857863230e5b87c8",
+      "package.json": "991af04e43526783fc732b37b45461610623efaa69ed57d0830dda6b3e718c70",
+      "yarn.lock": "8c491da2857511b8eeb806c7922907c9b9d589c8313fe06f72d79ad11e7ad442"
+    }
+  },
+  {
+    "repository": "decidim/decidim",
+    "branch": "develop",
+    "sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "actual_sha": "99bfaa825c375d13597e41cb966474dfbfd9d9af",
+    "status": "verified",
+    "tracked_files": 11872,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE-AGPLv3.txt",
+    "license_sha256": "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182",
+    "dependencies": {
+      "package.json": "a2df8359d6028b9cf7928699e3b4048b7dde1837ef0d49b0c1142b2e4539de66",
+      "package-lock.json": "6d3e05ba97bb8adc8b9d339e1ef3400843f1bc585cf38606c5f0557c3b343602",
+      "Gemfile": "5bea0e4bf60a8d93ef10edbb3499d281377f3d2db43159a07d6b2d319e20ad21",
+      "Gemfile.lock": "f77e9b308970bbeccce47396f826dc52bbee18b1b2bf4823bcbf8d18e07e7917",
+      "decidim.gemspec": "d1f84c06da9eaffd169ea08912e570d0d7b538f4513688bd4bfde04489fac8b3",
+      ".ruby-version": "60e26eb948f555e6dc3f7429e0c138143aa2317591b298e85a7dc1721485d4f2"
+    }
+  },
+  {
+    "repository": "learningequality/kolibri",
+    "branch": "develop",
+    "sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "actual_sha": "193de5bbfd4b6347de057d5bdceb8caad03911c7",
+    "status": "verified",
+    "tracked_files": 6474,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE",
+    "license_sha256": "3c056b34a4762a9a33aad668c5f26ed628186e4435143c00e044c5ebd726c57e",
+    "dependencies": {
+      "pyproject.toml": "a27500bbbd3eba400eb7f65d3a2eb00e40219a9c97ad9beb72ef181b11b12f19",
+      "requirements.txt": "e112b0a9d3f2c5a65cec1c41cdadcc165c7aa4e3f07f54722be78be4803fdbcd",
+      "setup.py": "4763b52841b553d96546ecab783847aed8608fb69639a2f7471d511c578790b9",
+      "package.json": "50943fbfeee9e591d7fce8c7bd1f3d9549d20361f353f3149ba0763662fc9718",
+      "pnpm-lock.yaml": "e851bfdae42c6a3b2e02402ffeae409a0a598a5cf6279543779e31dffeec7d3f"
+    },
+    "lfs_objects": 145,
+    "lfs_materialized": 145
+  },
+  {
+    "repository": "android/nowinandroid",
+    "branch": "main",
+    "sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "actual_sha": "2982e63cb691ad49cd009aab43dc206fee6699c2",
+    "status": "verified",
+    "tracked_files": 715,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE",
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "dependencies": {
+      "gradle/libs.versions.toml": "19fa5f0e821034290b0607c611b9776ae2fadfc6aa0af33057d1fa661f411ef5",
+      "gradle/wrapper/gradle-wrapper.properties": "d0bebe8133babb74ab29a31ee6616c56ef8985fc801e1fd16c61b5ed2189e907",
+      "build.gradle.kts": "6506127cc13f998f0e7fefcab2629f19262132ff5e8b61fb2c1c9e62429c1730"
+    }
+  },
+  {
+    "repository": "argosopentech/argos-translate",
+    "branch": "master",
+    "sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "actual_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
+    "status": "verified",
+    "tracked_files": 88,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE",
+    "license_sha256": "f90866ab74c1b756cc6f7420aed109f598320c9b660aeadbcec6458d0c1a4e1f",
+    "dependencies": {
+      "requirements.txt": "5845b7521332b3a0febe452d2355b0290b0b577a936f269abeeb8269fbe9e89b",
+      "requirements-dev.txt": "ebee5e0d30e77ecb58c3c445937093cb9fc243adcd357da2dac8c666ad4a787b",
+      "setup.py": "025ad9704707a769a04f3e6701aaf95b08d9b954491a6045c74c5bfaadccea84"
+    }
+  },
+  {
+    "repository": "discourse/discourse",
+    "branch": "main",
+    "sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "actual_sha": "0251c030af58829c98771eb4434427f2b7f71fde",
+    "status": "verified",
+    "tracked_files": 29463,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE.txt",
+    "license_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "dependencies": {
+      "package.json": "a05359d8532f162a5b17b848bc5352170e73503768229ac7ce9261efba5106b3",
+      "pnpm-lock.yaml": "da02b8d64ec7e89f68804a3038e9e03fbb23b233d4734840529717fd73992f16",
+      "Gemfile": "029786e3f72c8ee2bcd7ececc95bf25f9336268c5aff8a6d605a0bcf439e1cba",
+      "Gemfile.lock": "79f5a22e1a8e9168f997eef03c1527d9d7653b7e70e9e51f35fcee8087e3646c"
+    }
+  },
+  {
+    "repository": "civicrm/civicrm-core",
+    "branch": "master",
+    "sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "actual_sha": "59ce5022274c9dfd11638fc455d772707274259e",
+    "status": "verified",
+    "tracked_files": 8174,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "LICENSE",
+    "license_sha256": "f581f4525818588b8cced39a5028d311d5403fc9bdaf50f5dbd681eca45ecd84",
+    "dependencies": {
+      "composer.json": "97ca35fb4356f3d652ac9c8a6479f6509e868cbf7a3caa204a2b821c123caccd",
+      "composer.lock": "24d3c8994b388593d6b38217859bfeb38be74041285bef973509832e7114a3de"
+    }
+  },
+  {
+    "repository": "civicrm/org.civicrm.volunteer",
+    "branch": "master",
+    "sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "actual_sha": "7a4814b7ab80bf9f0203920d8bc1607b6c56873a",
+    "status": "verified",
+    "tracked_files": 147,
+    "gitlinks": 0,
+    "tracked_clean": true,
+    "fsck_exit": 0,
+    "fsck_stderr": "",
+    "license_file": "info.xml",
+    "license_sha256": "4089deb15acbc63f93c5edb9b12fdd2765b6984532cb4db0ebc115097890402d",
+    "dependencies": {
+      "info.xml": "4089deb15acbc63f93c5edb9b12fdd2765b6984532cb4db0ebc115097890402d"
+    }
+  }
+]
