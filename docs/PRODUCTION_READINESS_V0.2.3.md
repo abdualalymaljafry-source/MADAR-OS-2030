@@ -1,0 +1,59 @@
+# MADAR OS 2030 — V0.2.3 production preparation
+Scope: user requested all critical/global preparation and one APK below 100 MB, with optional downloads. Continue from V0.2.2. No app or APK is created or built during this phase. Previous source pins remain intact. This is a specification plus tested host tooling; not a product readiness certificate.
+
+## Product and design decisions
+- A single Android Kotlin/Compose shell; Arabic RTL by default, English LTR selectable; no pasted full sample apps, Flutter/WebView duplicate shells, or extra server runtimes.
+- All eight approved sections: أمانة، نهضة، لسان الأمة، اكتفاء، مدرسة، عقل الأمة، وقف المستقبل، صدقة مهارة. Basira is an additional independently toggled feature, not a replacement for any section.
+- Royal Future design tokens in `config/design-system.json`: both themes, semantic foreground/background roles, 34 selected Lucide icons, Noto Sans Arabic, spacing/typography/motion rules, reduced motion, 48dp touch target, explicit labels, dynamic font size and RTL-aware navigation. Use Compose-native animation by default; Lottie only for a few original/licensed nonessential animations. Do not assume upstream sample illustration/animation assets have blanket permission. Use no tracking to play animations.
+- Reuse compatible layout/navigation patterns from Jetsnack, Reply, Jetcaster and related Compose Samples and existing Now in Android. APK never imports their entire applications. Compose Samples v2026.12.00 is pinned and source-verified; its Jetsnack sample uses compile SDK 37 minor 2, Kotlin 2.5.0, min SDK 24, target 36. Installed SDK36 is not sufficient for that exact sample; retain it as reference, pin a mutually compatible stable Android toolchain/dependency set during V0.3. Avoid alpha/RC by default.
+- Material 3, original design system, clear screen tasks, consistent component variants, content descriptions, large text/RTL, TalkBack, focus order, accessible error feedback, no color-only state. Current token contrast tests (4.5:1) pass; actual device accessibility is untested.
+
+## Size: hard universal APK gate
+1 MB = 1,000,000 bytes. Max 100,000,000 bytes for one universal APK, not merely one per-ABI download. Engineering target 80 MB plus 20 MB reserve. Both languages, the eight sections and Basira basic workflow remain in the base app; optional bulky datasets/models don't become required to start. The user-requested cap applies to the initial APK, not total installed storage after opt-in packs. If the user chooses many packs, device storage can exceed 100 MB. No claim of measured APK size.
+| Category | Target MB |
+|---|---:|
+| Runtime/UI/navigation | 20 |
+| Eight section code and resources (both languages) | 16 |
+| Basira minimal barcode/camera | 9 |
+| SQLite/storage/security/PDF | 11 |
+| Design/font/icons/motion | 8 |
+| Small starter data | 8 |
+| Other manifest/resource/native overhead | 8 |
+| Engineering target | 80 |
+| Reserve | 20 |
+| Hard cap | 100 |
+The local staged icon SVGs are 12,877 bytes; selected full/slim variable font 285,000 bytes; Lottie and Lottie-Compose upstream AAR archives total 567,101 bytes, before dependencies, processing, and R8. These are not final APK size measurements. Record every release and compare actual APK vs last accepted release by ZIP entry group. Never remove features or accessibility to hit the budget. R8/resource shrinking, only selected locales/assets, vector icons, WebP where suitable, no maps/models/video/bulk DB bundled. If native code present, proposed universal ABI scope arm64-v8a and armeabi-v7a; verify real support (no claim x86 or Android below chosen minimum). Play AAB may optimize installs separately, but does not replace hard universal APK gate for local distribution.
+
+## Optional download manager — architecture and controls
+- Data catalog types: product catalog, educational/knowledge content/ZIM/PDF, OCR traineddata by language, translation models and vision models that are validated and licensed. No APK, DEX, scripts, JS executable bundles, SO, plugins, or remote code-loading; code updates use signed application release. Models use only precompiled trusted runtimes with isolated parsing, no custom operators or downloaded executable modules.
+- Data packs published via controlled HTTPS host; use static files/object storage or optional Play Asset Delivery if Play-distributed and cost justified. Do not provision paid infrastructure now. No real download URL or production signing key is created. Offline-first local Room database, WorkManager for persistent eligible transfers; user-visible foreground progress where needed and OS allows. Every pack displays exact compressed/installed size, license, version, source, date, minimum app version, free space and network conditions prior to consent.
+- Default no data charges/auto-download; Wi-Fi-only preference, manual cellular override, pause/cancel/resume, validate Range/ETag and server length, reject cross-host redirects or revalidate against allowlist. Disk quota, space for partial + old + new, atomic staging and activation, resumable network interruption, hash verify all bytes, signed Ed25519 catalog with embedded independently provisioned public key, signed key rotation and rollback/replay protection (monotonic persisted catalog sequence and pack version). Trust anchors managed offline; don't log keys or commit private key. 
+- Do not blindly unpack; prefer raw one-file payload per record, enforce expected data format, bounds and MIME independently; reject executables, path traversal, symlinks, ZIP bombs, corrupt or oversized data. Sandbox parsers, disable SQLite extensions, read verified datasets separately, schema validation/integrity_check, no SQL execution from metadata. Explicit atomic replacement/rollback never delete user records; only data-pack caches may be evicted with user control. 
+- Host tool `scripts/verify_data_pack.py` verifies exact signed bytes, allowlisted HTTPS catalog hosts, metadata, sequence floor, minimum app version and exact payload size/hash when requested. It does NOT implement Android downloads, trust-key provisioning/rotation, persistence, full content validation or installation. These are mandatory integration gates. Catalog schema is version 1; all pack sizes are actual measured bytes supplied by the publisher, not fictional placeholders.
+
+## Critical and production acceptance gates
+| Gate | Required outcome | Status |
+|---|---|---|
+| P0 source/provenance | 19 baseline + 4 design pins, licenses and reproducible selected assets recorded | design/reference prepared; transitive license review open |
+| P0 Android core | stable wrapper/plugin/BOM pinned, Gradle dependency verification/locking, local first-run without server/account, eight section navigation; no forced cloud | not implemented |
+| P0 functional quality | each section create/read/update/search/import/export as applicable; validation, transactions, Arabic/English, sane empty/error states; independent domain acceptance | not implemented |
+| P0 offline/data | Room schema, migrations/rollback, crash-safe writes, idempotent queued sync, conflicts, airplane mode first launch, no data loss on offline/relaunch | not implemented |
+| P0 privacy/security | least privilege, camera permission denial fallback, private storage, Android Keystore for keys, encrypted sensitive records and backups, opt-in sync, consent/delete/export, no silent uploads, endpoints & retention documented; dependency SBOM, transitive CVEs, static analysis, OWASP MASVS threat model and controls tested | not implemented |
+| P0 Basira | actual manual/scan product lookup, known/unknown/missing states; distinguish food facts, model output and trade claims; clinician-reviewed health guidance; evidence-dated ownership/claims, separate source/license/provenance and corrections; no ethnicity/religion inference nor barcode-country assumptions; test Yemen data coverage | no licensed production dataset approved |
+| P0 pack safety | actual on-device consent, network resume, signed catalog/pack validation, incompatible schema/expired/rollback cases, atomic install, quota, low disk, tampering, delete offline, no remote code | host verifier tested; Android flow not implemented |
+| P0 release size | actual universal signed APK <=100,000,000 bytes; target 80 MB; check both languages and supported ABI coverage; measure installed/update/storage separately | budget and size guard tested on synthetic ZIP only |
+| P0 release signing | package com.madar.os, versionCode monotonic, release keystore controlled by owner, verify apksigner, no debug signing, install/upgrade prior version, rollback/backup, SHA256, offline distributable user guide | not built |
+| P1 internationalization | RTL mirrored only where appropriate; Arabic shaping/diacritics, Bidi mixed text, locale dates/currencies (YER), no truncation, screen readers, font-scale 200%, 48dp, contrast and reduced motion | static token tests pass; device QA open |
+| P1 performance and resilience | benchmark on representative low-RAM Yemen Android arm64 and 32-bit if supported; cold/warm startup, scroll/jank, memory, battery, long offline, slow network; baseline profile after real app | not measured; set targets after representative device baseline |
+| P1 distribution/operations | reproducible source bundle, changelog, notices/attribution, privacy policy, user/developer docs, data source updates with review, crash telemetry opt-in and scrubbed, offline support, no paid services without authorization | not implemented |
+
+Release checklist is fail-closed: no production claim if any P0 open. P1 device acceptance also required before public distribution. User-visible "unknown" or "not downloaded" replaces guessed/empty results. Do not force account login to access local features. No paid services enabled, no changes to billing/privacy.
+
+## Reproduction and proof
+- `reference/design-source-lock-20261226.json` exact tags, commits, source license digests, icon and selected font hashes, AAR digests.
+- Fetch each source via Git at exact commit in a separate folder named by checkout_folder; verify git fsck and clean checkout. Download named font release archive into artifacts/ and verify local SHA256 against lock. Lottie AARs have Maven published SHA1 matched; SHA256 also recorded locally. Font archive release did not publish digest in API, so recorded local SHA256 is a reproducibility pin, not publisher cryptographic attestation.
+- `python3 scripts/prepare_design_assets.py --sources ../design-upstream --output ../design-staged` validated and staged selected assets plus notices; rerun refuses overwrite. No app code copied.
+- `python3 -m unittest discover -s tests -v` (host tests, no build). 
+- At later authorized release: `python3 scripts/check_release_size.py actual-release.apk`; independent `apksigner verify --verbose --print-certs actual-release.apk` and `aapt2 dump badging actual-release.apk`, compare identity and trusted cert; measure using actual install. Size gate checks file bytes, archive structure, CRC, traversal/duplicate names, optional-data extensions and native ABI set; it cannot detect every content type or validate Android manifest/signature/behavior.
+- Host pack verification command: `python3 scripts/verify_data_pack.py catalog.json catalog.sig trusted-public.pem --host <controlled-host> --min-sequence <last-trusted-sequence> --app-version <version-code> --pack-id <pack-id> --payload <local-data-file>`. A test fixture or ephemeral keys are never production.
+- Reference documentation: https://developer.android.com/topic/architecture/data-layer/offline-first ; https://developer.android.com/topic/performance/app-optimization/enable-app-optimization ; https://developer.android.com/build/configure-apk-splits ; https://developer.android.com/privacy-and-security/risks/dynamic-code-loading .
