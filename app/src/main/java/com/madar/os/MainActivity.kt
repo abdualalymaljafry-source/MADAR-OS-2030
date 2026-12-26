@@ -273,6 +273,11 @@ private fun MadarApp(context:Context,store:LocalStore) {
                             }
                         } else {
                             if(section!=null) item {Text(subtitle(section,ar),color=MaterialTheme.colorScheme.onSurfaceVariant)}
+                            if(section!=null&&query.isBlank()) item(key="offline-tools-"+section.name) {SectionOfflineTools(section,ar)}
+                            if(section==Section.MADRASA&&query.isBlank()) item(key="math-drill") {MathDrill(ar)}
+                            if(section==Section.LISAN&&query.isBlank()) item {
+                                Text(tr(ar,"قاموس عبارات جاهز بالعربية والإنجليزية. ابحث عن عبارة في شريط البحث؛ ليس محرك ترجمة آلية للنصوص الحرة.","Offline Arabic–English phrasebook. Search for a phrase above; this is not a free-text machine translator."))
+                            }
                             if(section==Section.AMANAH) item {
                                 val balances=Domain.balances(entries)
                                 ElevatedCard(Modifier.fillMaxWidth()){

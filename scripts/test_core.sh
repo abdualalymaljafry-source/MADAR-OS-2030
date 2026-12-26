@@ -7,5 +7,6 @@ trap 'rm -rf "$classes"' EXIT HUP INT TERM
 "$JAVA_HOME/bin/javac" --release 17 -d "$classes" core/src/main/java/com/madar/core/*.java core/src/test/java/com/madar/core/*.java
 "$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.CoreSmoke
 "$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.StarterCatalogSmoke
+"$JAVA_HOME/bin/java" -cp "$classes" com.madar.core.SectionToolsSmoke
 python3 scripts/check_starter_content.py
 python3 -m unittest discover -s tests -v

@@ -52,3 +52,93 @@ BASIRA	label	CHECKLIST	تسجيل بيانات المنتج	اقرأ الاسم 
 BASIRA	compare	GUIDE	مقارنة عبوتين	قارن الكمية والوحدة والسعر والمعلومات المكتوبة على العبوتين. استخدم وحدات متماثلة ولا تخمّن التفاصيل الناقصة.	Compare two packages	Compare quantity, unit, price and printed information. Use equivalent units and do not guess missing details.
 BASIRA	evidence	GUIDE	التحقق من ادعاء تجاري	ابحث عن مستند رسمي حديث أو تصريح موثّق، وسجّل مصدره وتاريخه ونطاقه. عند غياب الدليل تكون الحالة غير معروفة.	Verify a commercial claim	Look for recent official documents or documented statements; record source, date and scope. Without evidence the status is unknown.
 BASIRA	unknown	GUIDE	عندما لا يظهر المنتج	عدم العثور على الرمز ليس دليلًا على سلامة المنتج أو عدمها. أضف سجلًا شخصيًا من العبوة حتى تتوفر بيانات موثوقة.	When a product is not found	A missing code is not evidence of suitability or unsuitability. Add a personal record from the package until reliable data is available.
+LISAN	phrase-001	FLASHCARD	صباح الخير	Good morning	Good morning	صباح الخير
+LISAN	phrase-002	FLASHCARD	مساء الخير	Good evening	Good evening	مساء الخير
+LISAN	phrase-003	FLASHCARD	تصبح على خير	Good night	Good night	تصبح على خير
+LISAN	phrase-004	FLASHCARD	كيف حالك؟	How are you?	How are you?	كيف حالك؟
+LISAN	phrase-005	FLASHCARD	أنا بخير	I am fine	I am fine	أنا بخير
+LISAN	phrase-006	FLASHCARD	إلى اللقاء	See you later	See you later	إلى اللقاء
+LISAN	phrase-007	FLASHCARD	مع السلامة	Goodbye	Goodbye	مع السلامة
+LISAN	phrase-008	FLASHCARD	من فضلك	Please	Please	من فضلك
+LISAN	phrase-009	FLASHCARD	عفوًا	You're welcome	You're welcome	عفوًا
+LISAN	phrase-010	FLASHCARD	آسف	I'm sorry	I'm sorry	آسف
+LISAN	phrase-011	FLASHCARD	هل تتحدث الإنجليزية؟	Do you speak English?	Do you speak English?	هل تتحدث الإنجليزية؟
+LISAN	phrase-012	FLASHCARD	هل تتحدث العربية؟	Do you speak Arabic?	Do you speak Arabic?	هل تتحدث العربية؟
+LISAN	phrase-013	FLASHCARD	تحدث ببطء من فضلك	Please speak slowly	Please speak slowly	تحدث ببطء من فضلك
+LISAN	phrase-014	FLASHCARD	اكتبها من فضلك	Please write it down	Please write it down	اكتبها من فضلك
+LISAN	phrase-015	FLASHCARD	ماذا يعني هذا؟	What does this mean?	What does this mean?	ماذا يعني هذا؟
+LISAN	phrase-016	FLASHCARD	كيف تُنطق هذه الكلمة؟	How do you pronounce this word?	How do you pronounce this word?	كيف تُنطق هذه الكلمة؟
+LISAN	phrase-017	FLASHCARD	أين الحمام؟	Where is the restroom?	Where is the restroom?	أين الحمام؟
+LISAN	phrase-018	FLASHCARD	أين المخرج؟	Where is the exit?	Where is the exit?	أين المخرج؟
+LISAN	phrase-019	FLASHCARD	أين المدخل؟	Where is the entrance?	Where is the entrance?	أين المدخل؟
+LISAN	phrase-020	FLASHCARD	أين الفندق؟	Where is the hotel?	Where is the hotel?	أين الفندق؟
+LISAN	phrase-021	FLASHCARD	أين المستشفى؟	Where is the hospital?	Where is the hospital?	أين المستشفى؟
+LISAN	phrase-022	FLASHCARD	أين الصيدلية؟	Where is the pharmacy?	Where is the pharmacy?	أين الصيدلية؟
+LISAN	phrase-023	FLASHCARD	أين السوق؟	Where is the market?	Where is the market?	أين السوق؟
+LISAN	phrase-024	FLASHCARD	أين المطار؟	Where is the airport?	Where is the airport?	أين المطار؟
+LISAN	phrase-025	FLASHCARD	أريد سيارة أجرة	I need a taxi	I need a taxi	أريد سيارة أجرة
+LISAN	phrase-026	FLASHCARD	أين موقف الحافلات؟	Where is the bus stop?	Where is the bus stop?	أين موقف الحافلات؟
+LISAN	phrase-027	FLASHCARD	هل هذه الطريق صحيحة؟	Is this the right way?	Is this the right way?	هل هذه الطريق صحيحة؟
+LISAN	phrase-028	FLASHCARD	انعطف يمينًا	Turn right	Turn right	انعطف يمينًا
+LISAN	phrase-029	FLASHCARD	انعطف يسارًا	Turn left	Turn left	انعطف يسارًا
+LISAN	phrase-030	FLASHCARD	تابع السير مباشرة	Go straight ahead	Go straight ahead	تابع السير مباشرة
+LISAN	phrase-031	FLASHCARD	ما المسافة؟	How far is it?	How far is it?	ما المسافة؟
+LISAN	phrase-032	FLASHCARD	أريد شراء هذا	I want to buy this	I want to buy this	أريد شراء هذا
+LISAN	phrase-033	FLASHCARD	هل تقبل الدفع نقدًا؟	Do you accept cash?	Do you accept cash?	هل تقبل الدفع نقدًا؟
+LISAN	phrase-034	FLASHCARD	هل يوجد مقاس آخر؟	Is there another size?	Is there another size?	هل يوجد مقاس آخر؟
+LISAN	phrase-035	FLASHCARD	هل يوجد لون آخر؟	Is there another color?	Is there another color?	هل يوجد لون آخر؟
+LISAN	phrase-036	FLASHCARD	هذا غالٍ جدًا	This is too expensive	This is too expensive	هذا غالٍ جدًا
+LISAN	phrase-037	FLASHCARD	هل يوجد خصم؟	Is there a discount?	Is there a discount?	هل يوجد خصم؟
+LISAN	phrase-038	FLASHCARD	أريد مقارنة الأسعار	I want to compare prices	I want to compare prices	أريد مقارنة الأسعار
+LISAN	phrase-039	FLASHCARD	هل يمكنني إرجاعه؟	Can I return it?	Can I return it?	هل يمكنني إرجاعه؟
+LISAN	phrase-040	FLASHCARD	هل المنتج متوفر؟	Is the product available?	Is the product available?	هل المنتج متوفر؟
+LISAN	phrase-041	FLASHCARD	أحتاج الماء	I need water	I need water	أحتاج الماء
+LISAN	phrase-042	FLASHCARD	هل يمكنني الحصول على القائمة؟	May I have the menu?	May I have the menu?	هل يمكنني الحصول على القائمة؟
+LISAN	phrase-043	FLASHCARD	ما المكونات؟	What are the ingredients?	What are the ingredients?	ما المكونات؟
+LISAN	phrase-044	FLASHCARD	أريد أن أدفع	I want to pay	I want to pay	أريد أن أدفع
+LISAN	phrase-045	FLASHCARD	هل يوجد مكان للجلوس؟	Is there somewhere to sit?	Is there somewhere to sit?	هل يوجد مكان للجلوس؟
+LISAN	phrase-046	FLASHCARD	أحتاج إلى طبيب	I need a doctor	I need a doctor	أحتاج إلى طبيب
+LISAN	phrase-047	FLASHCARD	اتصل بخدمات الطوارئ	Call emergency services	Call emergency services	اتصل بخدمات الطوارئ
+LISAN	phrase-048	FLASHCARD	لقد فقدت هاتفي	I lost my phone	I lost my phone	لقد فقدت هاتفي
+LISAN	phrase-049	FLASHCARD	هل يمكنني استخدام هاتفك؟	May I use your phone?	May I use your phone?	هل يمكنني استخدام هاتفك؟
+LISAN	phrase-050	FLASHCARD	أحتاج إلى اتصال بالإنترنت	I need internet access	I need internet access	أحتاج إلى اتصال بالإنترنت
+LISAN	phrase-051	FLASHCARD	أين يمكنني الشحن؟	Where can I charge my phone?	Where can I charge my phone?	أين يمكنني الشحن؟
+LISAN	phrase-052	FLASHCARD	ما كلمة مرور الشبكة؟	What is the Wi-Fi password?	What is the Wi-Fi password?	ما كلمة مرور الشبكة؟
+LISAN	phrase-053	FLASHCARD	أعد تشغيل الجهاز	Restart the device	Restart the device	أعد تشغيل الجهاز
+LISAN	phrase-054	FLASHCARD	احفظ الملف	Save the file	Save the file	احفظ الملف
+LISAN	phrase-055	FLASHCARD	افتح الملف	Open the file	Open the file	افتح الملف
+LISAN	phrase-056	FLASHCARD	أنشئ نسخة احتياطية	Create a backup	Create a backup	أنشئ نسخة احتياطية
+LISAN	phrase-057	FLASHCARD	اكتب اسم المستخدم	Enter the username	Enter the username	اكتب اسم المستخدم
+LISAN	phrase-058	FLASHCARD	المشروع قيد العمل	The project is in progress	The project is in progress	المشروع قيد العمل
+LISAN	phrase-059	FLASHCARD	أرسل لي التقرير	Send me the report	Send me the report	أرسل لي التقرير
+LISAN	phrase-060	FLASHCARD	متى ينتهي العمل؟	When will the work be finished?	When will the work be finished?	متى ينتهي العمل؟
+LISAN	phrase-061	FLASHCARD	أريد موعدًا	I would like an appointment	I would like an appointment	أريد موعدًا
+LISAN	phrase-062	FLASHCARD	ما تاريخ اليوم؟	What is today's date?	What is today's date?	ما تاريخ اليوم؟
+LISAN	phrase-063	FLASHCARD	سأعود غدًا	I will return tomorrow	I will return tomorrow	سأعود غدًا
+LISAN	phrase-064	FLASHCARD	أنا مستعد	I am ready	I am ready	أنا مستعد
+LISAN	phrase-065	FLASHCARD	لنبدأ	Let's begin	Let's begin	لنبدأ
+LISAN	phrase-066	FLASHCARD	انتهيت من العمل	I finished the work	I finished the work	انتهيت من العمل
+LISAN	phrase-067	FLASHCARD	أحتاج وقتًا إضافيًا	I need more time	I need more time	أحتاج وقتًا إضافيًا
+LISAN	phrase-068	FLASHCARD	أين يمكنني العثور على المعلومات؟	Where can I find the information?	Where can I find the information?	أين يمكنني العثور على المعلومات؟
+LISAN	phrase-069	FLASHCARD	هل يمكنك شرح ذلك؟	Can you explain that?	Can you explain that?	هل يمكنك شرح ذلك؟
+LISAN	phrase-070	FLASHCARD	هل هذه المعلومات محدثة؟	Is this information up to date?	Is this information up to date?	هل هذه المعلومات محدثة؟
+LISAN	phrase-071	FLASHCARD	هذه فكرة جيدة	That is a good idea	That is a good idea	هذه فكرة جيدة
+LISAN	phrase-072	FLASHCARD	لم أتأكد بعد	I have not confirmed it yet	I have not confirmed it yet	لم أتأكد بعد
+LISAN	phrase-073	FLASHCARD	لا يوجد اتصال	There is no connection	There is no connection	لا يوجد اتصال
+LISAN	phrase-074	FLASHCARD	حاول مرة أخرى	Try again	Try again	حاول مرة أخرى
+LISAN	phrase-075	FLASHCARD	تم حفظ التغييرات	The changes have been saved	The changes have been saved	تم حفظ التغييرات
+AQL	knowledge-001	GUIDE	الفرق بين الملف والمجلد	الملف يحتوي بيانات؛ المجلد ينظم ملفات ومجلدات أخرى.	File vs folder	A file contains data; a folder organizes files and other folders.
+AQL	knowledge-002	GUIDE	النسخ الاحتياطي والاستعادة	النسخ الاحتياطي يحفظ نسخة مستقلة، والاستعادة تعيد محتواها عند الحاجة. اختبر الاستعادة قبل الاعتماد عليها.	Backup vs restore	A backup preserves a separate copy; restoration recovers its contents. Test restoration before relying on it.
+AQL	knowledge-003	GUIDE	الفارق بين البايت والبت	البايت يتكون من ثمانية بتات. البت يمثل قيمة ثنائية.	Byte vs bit	A byte consists of eight bits. A bit represents a binary value.
+AQL	knowledge-004	GUIDE	البحث بالكلمات المفتاحية	استخدم كلمات تميز الموضوع، وأضف اسم المصدر أو التاريخ عند توفره.	Keyword search	Use distinctive terms and add the source name or date when available.
+AQL	knowledge-005	GUIDE	البيانات والمعلومات	البيانات عناصر خام؛ تفسيرها في سياق معين يحولها إلى معلومات ذات معنى.	Data and information	Data are raw elements; interpretation in context turns them into meaningful information.
+AQL	knowledge-006	GUIDE	النسخة والإصدار	النسخة تحدد حالة محددة من العمل. احفظ رقم الإصدار وسجل التغييرات لتسهيل المقارنة.	Version and release	A version identifies a particular state. Keep a version number and change log for comparison.
+AQL	knowledge-007	GUIDE	النسبة المئوية	النسبة المئوية تعبر عن جزء من مئة؛ لحسابها اقسم الجزء على الكل واضرب بمئة.	Percentage	A percentage represents parts per hundred; divide the part by the whole and multiply by one hundred.
+AQL	knowledge-008	GUIDE	المتوسط الحسابي	اجمع القيم ثم اقسم على عددها. لا تحسبه عند غياب جميع القيم.	Arithmetic mean	Add the values and divide by their count. It is undefined for an empty collection.
+AQL	knowledge-009	GUIDE	التكرار في البيانات	المدخلات المتكررة قد تتسبب في نتائج مضللة؛ تحقق من الهوية والمصدر قبل دمجها.	Duplicate data	Repeated entries may distort results; verify identity and source before merging.
+AQL	knowledge-010	GUIDE	التحقق من المدخلات	تحقق من النوع والطول والنطاق قبل قبول البيانات؛ لا تعالج القيم الناقصة على أنها صفر تلقائيًا.	Input validation	Check type, length and range before accepting data; do not silently treat missing values as zero.
+AQL	knowledge-011	GUIDE	العمل دون اتصال	يحفظ التطبيق معلوماته اللازمة محليًا، وتظل الخدمات المعتمدة على خادم خارجي غير متاحة دون اتصال.	Offline operation	An offline app stores required information locally; server-dependent features remain unavailable without a connection.
+AQL	knowledge-012	GUIDE	التشفير وكلمة المرور	التشفير يحول البيانات إلى صيغة لا تقرأ دون مفتاح مناسب. لا تشارك كلمة مرور النسخة الاحتياطية.	Encryption and passwords	Encryption transforms data into a form that requires a suitable key to read. Do not share backup passwords.
+AQL	knowledge-013	GUIDE	المصادر المفتوحة	شيفرة المصدر المتاحة قد تخضع لشروط ترخيص متنوعة. افحص الترخيص قبل إعادة التوزيع.	Open source	Available source code can have different license terms. Check the license before redistribution.
+AQL	knowledge-014	GUIDE	الفرق بين الرمز الشريطي وQR	الرمز الشريطي الخطي يستخدم خطوطًا متوازية، بينما QR يمثل المعلومات في شبكة ثنائية الأبعاد.	Barcode vs QR	A linear barcode uses parallel lines, while QR encodes information in a two-dimensional grid.
+AQL	knowledge-015	GUIDE	مبدأ أقل صلاحية	اطلب فقط الصلاحيات اللازمة للوظيفة المحددة، وتجنب الوصول غير الضروري.	Least privilege	Request only permissions needed for the specific function and avoid unnecessary access.
