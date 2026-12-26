@@ -1,0 +1,65 @@
+{
+  "java_zxing": {
+    "repository": "zxing/zxing",
+    "tag": "zxing-3.6.0",
+    "sha": "438c36208697bc18759c287beab582d2288ebc21",
+    "license": "Apache-2.0",
+    "license_sha256": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f",
+    "javac_release": 8,
+    "host_smoke": [
+      "EAN_13 encode/decode PASS",
+      "QR_CODE encode/decode PASS"
+    ],
+    "android_runtime": "not tested"
+  },
+  "zxing_cpp": {
+    "sha": "16f1d281f280700abb73ea14b16f6af197a98a09",
+    "license": "Apache-2.0",
+    "git_fsck": "pass",
+    "aar_fetch": "artifact downloaded, SHA256 sidecar HTTP 404; Maven SHA1 verified, ZIP test passed",
+    "decision": "native alternative staged; Java core remains default until runtime and transitive dependency QA",
+    "aar_sha1": "d79e629768a074dce7a3d12f5407e82a2b589f4f",
+    "aar_sha256": "49e564701dd828aecc5e30b3b332369cf90f0de4a1dd84ccf4da32aff5e01c2c",
+    "aar_bytes": 1949827,
+    "native_abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "min_sdk": 21,
+    "pom_dependencies": [
+      "androidx.camera:camera-core:1.6.2",
+      "org.jetbrains.kotlin:kotlin-stdlib:2.4.20"
+    ]
+  },
+  "wikidata_toolkit": {
+    "sha": "8bf376f6e41668d5f3b633c57500205be8bfe2c6",
+    "git_fsck": "pass",
+    "license": "Apache-2.0",
+    "decision": "metadata reference only; no classification or data import"
+  },
+  "argos": {
+    "wheel": "argostranslate-1.11.1-py3-none-any.whl",
+    "sha256": "9e4f7dc661f53afc96a2776c6990354aee1e25c49b73260dd00d6e660a5c28f5",
+    "build": "pass (prior phase)",
+    "runtime": "not tested"
+  },
+  "osv_exact_package_queries": [
+    {
+      "ecosystem": "Maven",
+      "name": "com.google.zxing:core",
+      "version": "3.6.0",
+      "http_status": 200,
+      "response": {}
+    },
+    {
+      "ecosystem": "PyPI",
+      "name": "argostranslate",
+      "version": "1.11.1",
+      "http_status": 200,
+      "response": {}
+    }
+  ],
+  "osv_scope": "Two exact package versions only; empty response is not proof of security, no transitive dependencies scanned."
+}
