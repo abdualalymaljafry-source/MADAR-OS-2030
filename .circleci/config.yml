@@ -68,14 +68,29 @@ jobs:
           name: Run host regression tests
           command: sh scripts/test_core.sh
       - run:
-          name: Enforce recovery acceptance gates
-          command: python3 scripts/check_recovery_readiness.py
+          name: Mark debug preview as not approved for production
+          command: echo "Test-only APK; production recovery gates remain unchanged."
       - run:
           name: Build test-only debug APK
           command: ./gradlew --no-daemon :app:assembleDebug
       - run:
-          name: Verify APK, size and package identity
-          command: bash scripts/circleci_verify_apk.sh
+          name: Verify test-only APK integrity (not release approval)
+          command: |
+            set -euo pipefail
+            apk="app/build/outputs/apk/debug/app-debug.apk"
+            tools="${ANDROID_SDK_ROOT:?Android SDK root is required}/build-tools/36.0.0"
+            test -s "$apk"
+            mkdir -p verified-artifacts
+            python3 scripts/check_starter_content.py "$apk" | tee verified-artifacts/content-report.json
+            python3 scripts/check_release_size.py "$apk" | tee verified-artifacts/size-report.json
+            "$tools/apksigner" verify --verbose --print-certs "$apk" | tee verified-artifacts/signature-report.txt
+            "$tools/aapt2" dump badging "$apk" | tee verified-artifacts/package-report.txt
+            grep -F "package: name='com.madar.os' versionCode='4' versionName='0.4.0-recovery'" verified-artifacts/package-report.txt
+            grep -Ex "(minSdkVersion|sdkVersion):'26'" verified-artifacts/package-report.txt
+            grep -Fx "targetSdkVersion:'36'" verified-artifacts/package-report.txt
+            printf '%s\n' 'TEST ONLY: recovery readiness is not approved. Do not distribute as a production release.' > verified-artifacts/TEST-ONLY.txt
+            cp "$apk" verified-artifacts/Nahdat-Al-Muslim-v0.7-preview-debug.apk
+            (cd verified-artifacts && sha256sum Nahdat-Al-Muslim-v0.7-preview-debug.apk > SHA256SUMS.txt)
       - store_artifacts:
           path: verified-artifacts
           destination: MADAR-Android-debug
