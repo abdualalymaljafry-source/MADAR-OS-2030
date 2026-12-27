@@ -25,6 +25,7 @@ fun TranslationPanel(
     var input by remember { mutableStateOf("") }
     var output by remember { mutableStateOf<String?>(null) }
     var busy by remember { mutableStateOf(false) }
+    var ocrBusy by remember { mutableStateOf(false) }
     var ready by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf("") }
     var saved by remember { mutableStateOf(false) }
@@ -49,18 +50,21 @@ fun TranslationPanel(
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(tr("ترجمة النصوص", "Text translation"), style = MaterialTheme.typography.titleMedium)
             Text(tr("ترجمة على الجهاز بعد تنزيل النماذج. التنزيل عبر Wi-Fi فقط؛ قد تبلغ الحزمة نحو 30 ميغابايت لكل لغة. ترجمة آلية من Google ML Kit وقد تحتاج مراجعة.", "On-device translation after downloading models. Wi-Fi only; a language model may be about 30 MB. Machine translation by Google ML Kit; verify important text."))
-            LanguageChoice(tr("من", "From"), source, languages, !busy) {
+            LanguageChoice(tr("من", "From"), source, languages, !busy && !ocrBusy) {
                 source = it; ready = false; resetResult()
             }
-            LanguageChoice(tr("إلى", "To"), target, languages, !busy) {
+            LanguageChoice(tr("إلى", "To"), target, languages, !busy && !ocrBusy) {
                 target = it; ready = false; resetResult()
             }
+            OcrInputPanel(arabic, enabled && !busy, { ocrBusy = it }) { extracted, language ->
+                input = extracted; source = language; resetResult()
+            }
             OutlinedTextField(input, { input = it.take(2000); resetResult() },
-                enabled = !busy, label = { Text(tr("النص", "Text")) },
+                enabled = !busy && !ocrBusy, label = { Text(tr("النص", "Text")) },
                 modifier = Modifier.fillMaxWidth(), minLines = 2)
             if (source == target) Text(tr("اختر لغتين مختلفتين", "Choose different languages"))
             else if (!ready) {
-                OutlinedButton(enabled = enabled && !busy, onClick = {
+                OutlinedButton(enabled = enabled && !busy && !ocrBusy, onClick = {
                     busy = true; resetResult()
                     scope.launch {
                         try {
@@ -73,7 +77,7 @@ fun TranslationPanel(
                     }
                 }, modifier = Modifier.fillMaxWidth()) { Text(tr("تنزيل النموذج عبر Wi-Fi", "Download model over Wi-Fi")) }
             }
-            Button(enabled = enabled && ready && !busy && source != target && input.isNotBlank(), onClick = {
+            Button(enabled = enabled && ready && !busy && !ocrBusy && source != target && input.isNotBlank(), onClick = {
                 busy = true; resetResult()
                 scope.launch {
                     try {
@@ -90,7 +94,7 @@ fun TranslationPanel(
             if (busy) LinearProgressIndicator(Modifier.fillMaxWidth())
             output?.let { translated ->
                 SelectionContainer { Text(translated, style = MaterialTheme.typography.bodyLarge) }
-                OutlinedButton(enabled = enabled && !busy && !saved, onClick = {
+                OutlinedButton(enabled = enabled && !busy && !ocrBusy && !saved, onClick = {
                     busy = true
                     scope.launch {
                         try {

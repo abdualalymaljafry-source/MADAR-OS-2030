@@ -37,6 +37,8 @@ public class LocalStoreDeviceTest {
             second.save(changed);
             assertEquals(0,second.restore(encrypted,password));
             assertEquals("keep me",second.all().get(0).detail);
+            assertEquals(0,second.insertMissing(java.util.Collections.singletonList(original)));
+            assertEquals("keep me",second.all().get(0).detail);
             second.delete(original.id);
             assertEquals(1,second.restore(encrypted,password));
             assertEquals("private-test-note",second.all().get(0).detail);

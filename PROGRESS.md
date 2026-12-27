@@ -28,3 +28,13 @@ Problem 1 only: reconcile descriptions and actual counts. No runtime UI, content
 
 ## Next decision
 Stop before problem 2 (content expansion). Proposed future content targets are not current data. No APK export or CircleCI workflow initiated. Wait for user approval to proceed.
+
+## Current v0.6 checkpoint — 2026-12-27
+See HANDOVER.md, OPEN_SOURCE_INTEGRATION_MATRIX.md and TASKS.md. Verified and restored v0.5.1, created dedicated branch, downloaded 12 sources and recorded pins/legal root files, source-level QR integration and OCR wiring. Host regressions and ZXing adapter pass; Android build blocked at plugin resolution, Arabic OCR host sample not accepted. No claims of completed sections or release. Preserve prior catalog/DB/version/budget.
+- Follow-up verified 2 exact synthetic host OCR samples (English/Arabic) and limited OSV direct dependency screening (19 queries, zero returned vulnerabilities; not full CVE acceptance). Existing OCR failures retained as accuracy limitations.
+- Latest: all four requested non-device Gradle tasks succeeded (80 tasks); 9 JUnit tests passed; debug APK 65039418 bytes with all size, package, ABI, debug-signature and catalog checks passed. Instrumentation APK assembled; no connected device test. Evidence in reference/v06-debug-build-verification.json. Initial failure is historical, superseded by actual build success.
+- Resolved debug runtime CycloneDX graph and limited OSV results persisted; native and all remaining security/release checks pending. Seven of eleven checklist groups checked; not a product-completion estimate.
+
+### v0.6 advanced functions round
+Implemented three active integration panels: recurring tasks (dmfs), finance CSV (Commons CSV), Grocy local JSON stock snapshot (official schema subset). Added 9 host adapter JUnit tests plus 4 host JSON checks, 68 Python, 28 Java core and 309 SectionTools regressions passed. Added device test cases but no Android device attached. See TEST_REPORT.md for build status and OPEN_SOURCE_INTEGRATION_MATRIX.md for scope.
+Android compilation/unit/build completed successfully, 18 Gradle tests, 65,731,756-byte debug APK, all four ABIs, signature and content verification. Device tests not run.

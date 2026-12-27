@@ -3,7 +3,6 @@ package com.madar.os
 import android.os.Bundle
 import android.content.Context
 import android.net.Uri
-import android.graphics.BitmapFactory
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.compose.BackHandler
@@ -40,8 +39,8 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.google.zxing.*
-import com.google.zxing.common.HybridBinarizer
+import com.madar.os.scanner.OfflineBarcode
+import com.madar.os.scanner.readLocalImage
 import com.madar.core.Domain
 import com.madar.core.BackupCrypto
 import com.madar.core.StarterCatalog
@@ -142,6 +141,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
     var ready by remember {mutableStateOf(false)}
     var notice by remember {mutableStateOf("")}
     var scanValue by remember {mutableStateOf("")}
+    var qrText by remember {mutableStateOf<String?>(null)}
     var financeFilter by rememberSaveable { mutableStateOf("all") }
     var productCode by rememberSaveable {mutableStateOf("")}
     var productConsent by remember {mutableStateOf<String?>(null)}
@@ -183,13 +183,48 @@ private fun MadarApp(context:Context,store:LocalStore) {
     }
     val pickPhoto=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri:Uri? ->
         if(uri!=null) work {
-            val code=withContext(Dispatchers.IO){decodeGtin(context,uri)}
+            val scan=withContext(Dispatchers.IO){
+                val bitmap=readLocalImage(context,uri)
+                try {
+                    val pixels=IntArray(bitmap.width*bitmap.height)
+                    bitmap.getPixels(pixels,0,bitmap.width,0,0,bitmap.width,bitmap.height)
+                    OfflineBarcode.decode(bitmap.width,bitmap.height,pixels)
+                } finally { bitmap.recycle() }
+            }
+            if(!scan.product) { qrText=scan.text; return@work }
+            val code=scan.text
             selectedSection=Section.BASIRA.name
             val match=entries.firstOrNull{it.section==Section.BASIRA&&it.value==code}
             scanValue=code
             productCode=code;productResult=null
             if(match!=null) { query=code; snack.showSnackbar(tr(ar,"وجدنا سجلًا محليًا","Local record found")) }
             else { query=""; editing=null; creating=true }
+        }
+    }
+    var csvConfirm by remember { mutableStateOf(false) }
+    var csvImport by remember { mutableStateOf<List<Entry>?>(null) }
+    val createCsv=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")){uri ->
+        if(uri!=null) work {
+            withContext(Dispatchers.IO) {
+                val bytes=com.madar.os.advanced.FinanceCsv.exportRows(store.all())
+                context.contentResolver.openOutputStream(uri,"wt")?.use {it.write(bytes)} ?: error("CSV output")
+            }
+            snack.showSnackbar(tr(ar,"تم تصدير الملف","CSV exported"))
+        }
+    }
+    val pickCsv=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()){uri ->
+        if(uri!=null) work {
+            csvImport=withContext(Dispatchers.IO) {
+                context.contentResolver.openInputStream(uri)?.use {com.madar.os.advanced.FinanceCsv.importRows(it)} ?: error("CSV input")
+            }
+        }
+    }
+    var grocyRows by remember { mutableStateOf<List<com.madar.os.advanced.GrocyStock.Row>?>(null) }
+    val pickGrocy=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()){uri ->
+        if(uri!=null) work {
+            grocyRows=withContext(Dispatchers.IO) {
+                context.contentResolver.openInputStream(uri)?.use {com.madar.os.advanced.GrocyStock.read(it)} ?: error("Stock input")
+            }
         }
     }
     val createBackup=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")){uri ->
@@ -277,6 +312,18 @@ private fun MadarApp(context:Context,store:LocalStore) {
                         } else {
                             if(section!=null) item {Text(subtitle(section,ar),color=MaterialTheme.colorScheme.onSurfaceVariant)}
                             if(section!=null&&query.isBlank()) item(key="offline-tools-"+section.name) {SectionOfflineTools(section,ar)}
+                            if(section==Section.NAHDA&&query.isBlank()) item(key="recurrence") {
+                                RecurrencePanel(ar,ready&&!busy,entries,
+                                    { row->work { withContext(Dispatchers.IO){store.save(row)} } },
+                                    { rows->work { val count=withContext(Dispatchers.IO){store.insertMissing(rows)}
+                                        snack.showSnackbar(tr(ar,"أضيفت $count مهمة","Inserted $count tasks")) } })
+                            }
+                            if(section==Section.AMANAH&&query.isBlank()) item(key="finance-csv") {
+                                FinanceCsvPanel(ar,ready&&!busy,{csvConfirm=true},{pickCsv.launch(arrayOf("text/csv","text/comma-separated-values","text/plain","application/octet-stream"))})
+                            }
+                            if(section==Section.IKTIFA&&query.isBlank()) item(key="grocy-preview") {
+                                GrocySnapshotPanel(ar,ready&&!busy,grocyRows,{pickGrocy.launch(arrayOf("application/json","text/plain","application/octet-stream"))},{grocyRows=null})
+                            }
                             if(section==Section.MADRASA&&query.isBlank()) item(key="math-drill") {MathDrill(ar)}
                             if(section==Section.LISAN&&query.isBlank()) item {
                                 TranslationPanel(arabic=ar, enabled=ready&&!busy) { sourceText, translatedText, from, to ->
@@ -304,7 +351,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
                             }
                             if(section==Section.BASIRA)item {
                                 Text(tr(ar,"سجلات بصيرة خاصة بالجهاز. البحث الخارجي منفصل وبموافقتك؛ حالة المقاطعة والسلامة الصحية غير معروفة دون دليل ومراجعة.","Basira private records stay on device. External lookup is separate and opt-in; boycott and health suitability remain unknown without verified evidence."))
-                                OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود من صورة","Read barcode from image"))}
+                                OutlinedButton(enabled=ready&&!busy&&!productBusy,onClick={pickPhoto.launch("image/*")},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"قراءة باركود أو QR من صورة","Read barcode or QR from image"))}
                                 ProductLookupPanel(ar,productCode,{productCode=it.take(14);productResult=null},productBusy,productResult,
                                     canSave=ready&&!busy,
                                     onSave={ p ->
@@ -343,6 +390,11 @@ private fun MadarApp(context:Context,store:LocalStore) {
                     }
                 }
             }
+            qrText?.let { payload ->
+                AlertDialog(onDismissRequest={qrText=null},title={Text(tr(ar,"محتوى QR المحلي","Local QR content"))},
+                    text={Column { Text(tr(ar,"لم يُفتح أي رابط ولم تُرسل البيانات.","No link was opened and no data was sent.")); SelectionContainer { Text(payload, maxLines=12) } }},
+                    confirmButton={TextButton(onClick={qrText=null}){Text(tr(ar,"إغلاق","Close"))}})
+            }
             productConsent?.let { code ->
                 AlertDialog(onDismissRequest={productConsent=null},title={Text(tr(ar,"بحث عبر Open Food Facts؟","Search Open Food Facts online?"))},
                     text={Text(tr(ar,"سيُرسل رمز المنتج فقط إلى خدمة خارجية؛ قد ترى عنوان اتصالك بالإنترنت. لا تُرسل صور أو سجلات خاصة ولا تُحفظ النتيجة إلا بطلبك.","Only the product code is sent to an external service, which may see your IP address. No photos or private records are sent, and the result is saved only at your request."))},
@@ -366,6 +418,17 @@ private fun MadarApp(context:Context,store:LocalStore) {
             deleting?.let{entry ->
                 AlertDialog(onDismissRequest={deleting=null},title={Text(tr(ar,"حذف السجل؟","Delete record?"))},text={Text(entry.title)},confirmButton={TextButton(onClick={deleting=null;work{withContext(Dispatchers.IO){store.delete(entry.id)}}}){Text(tr(ar,"حذف","Delete"))}},dismissButton={TextButton(onClick={deleting=null}){Text(tr(ar,"إلغاء","Cancel"))}})
             }
+            if(csvConfirm) AlertDialog(onDismissRequest={csvConfirm=false}, title={Text(tr(ar,"تصدير غير مشفر","Unencrypted export"))},
+                text={Text(tr(ar,"يمكن قراءة بياناتك المالية خارج مدار. هل تريد المتابعة؟","Your financial data can be read outside MADAR. Continue?"))},
+                confirmButton={TextButton(onClick={csvConfirm=false;createCsv.launch("madar-finance.csv")}){Text(tr(ar,"متابعة","Continue"))}},
+                dismissButton={TextButton(onClick={csvConfirm=false}){Text(tr(ar,"إلغاء","Cancel"))}})
+            csvImport?.let { rows -> AlertDialog(onDismissRequest={csvImport=null},title={Text(tr(ar,"معاينة الاستيراد","Import preview"))},
+                text={Text(tr(ar,"عدد المعاملات: ${rows.size}. ستُضاف المعاملات الجديدة فقط دون تعديل الموجودة.","Transactions: ${rows.size}. Only new IDs will be inserted; existing records remain unchanged."))},
+                confirmButton={TextButton(enabled=ready&&!busy,onClick={csvImport=null;work {
+                    val count=withContext(Dispatchers.IO){store.insertMissing(rows)}
+                    snack.showSnackbar(tr(ar,"أضيفت $count معاملة","Inserted $count transactions"))
+                }}){Text(tr(ar,"استيراد","Import"))}},
+                dismissButton={TextButton(onClick={csvImport=null}){Text(tr(ar,"إلغاء","Cancel"))}}) }
             if(pdfConfirm)AlertDialog(onDismissRequest={pdfConfirm=false},title={Text(tr(ar,"تصدير ملخص غير مشفر؟","Export unencrypted summary?"))},text={Text(tr(ar,"يتضمن أعداد السجلات والأرصدة. اختر مكانًا آمنًا للحفظ.","Includes record counts and balances. Choose a safe location."))},confirmButton={TextButton(onClick={pdfConfirm=false;createPdf.launch("MADAR-summary.pdf")}){Text(tr(ar,"تصدير","Export"))}},dismissButton={TextButton(onClick={pdfConfirm=false}){Text(tr(ar,"إلغاء","Cancel"))}})
             backupMode?.let{mode->
                 AlertDialog(onDismissRequest={password="";backupMode=null},title={Text(tr(ar,"كلمة مرور النسخة","Backup password"))},text={
@@ -514,21 +577,4 @@ private fun MadarApp(context:Context,store:LocalStore) {
         try {val row=if(entry==null)Entry.create(section,title,detail,value,tag,state)else Entry(entry.id,section,title,detail,value,tag,state,System.currentTimeMillis());onSave(row)}
         catch(_:IllegalArgumentException){error=true}
     }){Text(tr(ar,"حفظ","Save"))}},dismissButton={TextButton(enabled=enabled,onClick=onDismiss){Text(tr(ar,"إلغاء","Cancel"))}})
-}
-
-private fun decodeGtin(context:Context,uri:Uri):String {
-    val bounds=BitmapFactory.Options().apply{inJustDecodeBounds=true}
-    context.contentResolver.openInputStream(uri)?.use{BitmapFactory.decodeStream(it,null,bounds)}?:Unit
-    if(bounds.outWidth<=0||bounds.outHeight<=0)error("Invalid image")
-    var sample=1;while(bounds.outWidth/sample>2048||bounds.outHeight/sample>2048)sample*=2
-    val options=BitmapFactory.Options().apply{inSampleSize=sample}
-    val bitmap=context.contentResolver.openInputStream(uri)?.use{BitmapFactory.decodeStream(it,null,options)}?:error("Invalid image")
-    try {
-        val data=IntArray(bitmap.width*bitmap.height)
-        bitmap.getPixels(data,0,bitmap.width,0,0,bitmap.width,bitmap.height)
-        val image=BinaryBitmap(HybridBinarizer(RGBLuminanceSource(bitmap.width,bitmap.height,data)))
-        val result=MultiFormatReader().decode(image,mapOf(DecodeHintType.POSSIBLE_FORMATS to listOf(BarcodeFormat.EAN_13,BarcodeFormat.EAN_8,BarcodeFormat.UPC_A),DecodeHintType.TRY_HARDER to true))
-        if(!Domain.validGtin(result.text))error("Unsupported GTIN")
-        return result.text
-    } finally {bitmap.recycle()}
 }

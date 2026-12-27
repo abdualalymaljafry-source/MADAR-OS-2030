@@ -35,3 +35,15 @@ The version name remains 0.4.0-recovery; the v0.5 branch is a development branch
 The authoritative release gate remains config/recovery-readiness.json, all four gates false. Existing 100,000,000 byte ceiling remains; 27,896 bytes is the bundled TSV source size, not APK size. No gate changed or bypassed. Historical v0.3 debug artifact is not a v0.5 production artifact. Do not trigger export until documented acceptance and explicit authorization; no CircleCI costs incurred in P0.
 
 Next: await approval for problem 2. See PROGRESS.md.
+
+## Current v0.6 checkpoint (2026-12-27)
+Host/core/ZXing adapter and catalog checks passed; Android configuration failed resolving AGP 9.3.2, Arabic CLI OCR sample failed, no device attached. New UI not verified. Therefore all four gates remain false, hard limit remains 100000000 bytes, previous 65198689-byte APK is historical only. No APK/AAB generated or distributed in this checkpoint. Do not merge draft until build and acceptance pass.
+
+Follow-up: Arabic and English now pass two exact synthetic host CLI tests, but prior failures at other sample sizes and absent device acceptance remain blockers; OSV direct query is preliminary, not full security clearance.
+
+### Latest build status (supersedes earlier failed attempt)
+Debug build and instrumentation build now succeeded; 9 Gradle unit tests passed. Actual APK 65039418 bytes, target and hard ceiling achieved, signature scheme v2 debug, all four ABIs and exact 940 cards verified. No attached Android target, no connected tests or commercial release. Existing release gates remain false: product data, advanced workflows, device/upgrade, privacy/security. New debug acceptance evidence: reference/v06-debug-build-verification.json. Native strip and page-size compatibility remain pending; do not export or merge to prior approved branch.
+
+### Advanced round
+Release remains blocked: new recurrence/CSV/Grocy host tests pass, but no device or emulator attached. No production approval, no changed gate, no new schema or permissions. Verify Android UI, SAF, offline behavior, upgrade/restore, and native compatibility before release.
+Advanced debug build passes size, package identity, catalog, signature and four-ABI checks; Android test APK assembled. No release gate promoted due to missing device acceptance and owner approval.

@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "name": "civicrm",
+      "repository": "https://github.com/civicrm/civicrm-core.git",
+      "ref": "6.21.3",
+      "sha": "0d4b48aca21e03cb11916b3a4ddca9a4ef4ed958",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 58746097,
+      "tracked_entries": 8095,
+      "root_license": "AGPL-3.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "f581f4525818588b8cced39a5028d311d5403fc9bdaf50f5dbd681eca45ecd84",
+          "bytes": 34524
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "decidim",
+      "repository": "https://github.com/decidim/decidim.git",
+      "ref": "v0.32.3",
+      "sha": "3f3c20683d32562dc2c4aa88ec7076f16ceeea77",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 59658468,
+      "tracked_entries": 11607,
+      "root_license": "AGPL-3.0",
+      "root_notices": [
+        {
+          "path": "LICENSE-AGPLv3.txt",
+          "sha256": "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182",
+          "bytes": 34520
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "grocy",
+      "repository": "https://github.com/grocy/grocy.git",
+      "ref": "v4.8.1",
+      "sha": "6f3a1f6dd1ed5e1822a057600373c3e2d530cc7e",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 6850540,
+      "tracked_entries": 973,
+      "root_license": "MIT",
+      "root_notices": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "8ed5277fef47c50c718ec0816cbe79fc4ec0a751b9983745069a272060c63177",
+          "bytes": 1096
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "kiwix",
+      "repository": "https://github.com/kiwix/kiwix-android.git",
+      "ref": "4.1.0",
+      "sha": "ec5c4f58221dbd61f857e4eec963f81a3e46f1eb",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 34008656,
+      "tracked_entries": 1324,
+      "root_license": "GPL-3.0",
+      "root_notices": [
+        {
+          "path": "COPYING",
+          "sha256": "fc82ca8b6fdb18d4e3e85cfd8ab58d1bcd3f1b29abe782895abd91d64763f8e7",
+          "bytes": 35068
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "kolibri",
+      "repository": "https://github.com/learningequality/kolibri.git",
+      "ref": "v0.19.5",
+      "sha": "f7cafd40f5c339b0ffadc36aa8de10ea79a9175b",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 42734881,
+      "tracked_entries": 4866,
+      "root_license": "MIT",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "3c056b34a4762a9a33aad668c5f26ed628186e4435143c00e044c5ebd726c57e",
+          "bytes": 1097
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "mmex",
+      "repository": "https://github.com/moneymanagerex/android-money-manager-ex.git",
+      "ref": "5.6.3",
+      "sha": "f6541444726586f0773c4c7bd670901b31e77508",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 23275242,
+      "tracked_entries": 1970,
+      "root_license": "GPL-3.0",
+      "root_notices": [
+        {
+          "path": "License",
+          "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+          "bytes": 35141
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "off-kotlin",
+      "repository": "https://github.com/openfoodfacts/openfoodfacts-kotlin.git",
+      "ref": "v1.0.0",
+      "sha": "6e2dbe4a231284c057929ccbc933a9d40bfb0071",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 1043653,
+      "tracked_entries": 102,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "opentasks",
+      "repository": "https://github.com/dmfs/opentasks.git",
+      "ref": "3ccb6f9",
+      "sha": "3ccb6f9d0195795bd461c3e634bbb8b22c72932c",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 66868785,
+      "tracked_entries": 1080,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "b3924a24048540eef0c31eb3af21c542c9a8e4bbd9de64dcbdea5e29261d037d",
+          "bytes": 77
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "oppia",
+      "repository": "https://github.com/oppia/oppia-android.git",
+      "ref": "v0.20",
+      "sha": "dc51c82b4a0fbc990f87aa476e996c3343c711ca",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 25598604,
+      "tracked_entries": 3217,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "17726d628b2304b8c12ba28261c566a90693d07e1649fa2e389f8695be459a3a",
+          "bytes": 146
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "tesseract",
+      "repository": "https://github.com/tesseract-ocr/tesseract.git",
+      "ref": "5.5.6",
+      "sha": "fd17c671c51d6f752f5497345b8cd789297042a6",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 9272645,
+      "tracked_entries": 791,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "tesseract4android",
+      "repository": "https://github.com/adaptech-cz/Tesseract4Android.git",
+      "ref": "4.7.0",
+      "sha": "f19e6d378c9695f0357258d5875f0dd40e011c24",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 93631021,
+      "tracked_entries": 2527,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    },
+    {
+      "name": "zxing",
+      "repository": "https://github.com/zxing/zxing.git",
+      "ref": "zxing-3.6.0",
+      "sha": "438c36208697bc18759c287beab582d2288ebc21",
+      "clean": true,
+      "git_connectivity_exit": 0,
+      "tracked_blob_bytes": 146496074,
+      "tracked_entries": 3812,
+      "root_license": "Apache-2.0",
+      "root_notices": [
+        {
+          "path": "LICENSE",
+          "sha256": "3f62881f0566227a24b12e5a754cc79f39aaa94883038e95c94812e1f50af42f",
+          "bytes": 13320
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "4db4b60aace29ec6c5c4f13ca9cac1930d3c0c54bcc67dceead0c10771120e66",
+          "bytes": 664
+        }
+      ],
+      "scope": "shallow checkout; not full history; submodules/LFS and transitive licensing not independently verified"
+    }
+  ]
+}
