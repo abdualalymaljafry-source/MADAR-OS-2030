@@ -104,3 +104,9 @@ V0.3 النواة؛ V0.4 أمانة ومدرسة وعقل الأمة؛ V0.5 لس
 ### Advanced integration checkpoint (2026-12-27)
 Branch remains development/v0.6-open-source-integration, based on 9b00584d44a7a97ba0278f9f53c76d09a2a9a460. New code: AdvancedTools.kt, advanced/RecurringTasks.java, FinanceCsv.java, GrocyStock.java, transactional LocalStore.insertMissing and section wiring in MainActivity. Exact source/artifact evidence in reference/v06-advanced-source-lock.json. No migration, new permissions, catalog change or production release. Device verification still blocked. Next: complete verified build, then actual device run and expand remaining advanced features according to TASKS.md.
 Advanced debug APK verified: 65731756 bytes; 18 Gradle unit tests pass, both APKs assembled, four ABIs and signature pass. Next device acceptance, not production distribution. Evidence reference/v06-advanced-build-verification.json.
+
+## 2026-12-27 — v0.7 / هوية نهضة المسلم
+- الفرع development/v0.7-nahda-royal-experience من 2651b2074aacea270b92c1b9e7987bbdb2d7f224. الاسم الظاهر نهضة المسلم / Nahdat Al-Muslim. شعار هندسي أصلي، أيقونة Adaptive، تسعة أقسام بألوان وأيقونات Lucide مثبتة وحركة Compose محدودة مع خيار تقليل الحركة؛ خط Noto السابق باقٍ. راجع docs/NAHDA_ROYAL_V0.7.md.
+- المعرّف com.madar.os وversionCode/versionName وقواعد البيانات والوظائف والبيانات السابقة وبوابات الأمان باقية. 940 بطاقة مرفقة، 164060 بايت، البصمة الأصلية متطابقة؛ لم تُضف تبعيات تشغيل أو أذونات.
+- BUILD SUCCESSFUL: 4 Gradle tasks, 18 JUnit tests, 74 Python tests, 28 Core and 309 SectionTools checks; debug APK 65760867 bytes، المعماريات الأربع والتوقيع التجريبي والمحتوى والاسم متحققة. سبق ذلك إخفاق offline لنقص تبعية KSP في cache وتم حله بالاتصال الموثوق. الأدلة reference/v07-design-build-verification.json.
+- اختبارات الجهاز والتصميم الفعلي والتوقيع الإنتاجي غير منفذة؛ بوابات الإنتاج الأربع مغلقة. الخطوة التالية: تحقق مرئي ووظيفي على Android ثم وظائف v0.6 المتبقية. لا إصدار APK للتوزيع.

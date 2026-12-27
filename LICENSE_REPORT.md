@@ -23,3 +23,6 @@ Twelve official repository root license/notice files inspected and hashed (refer
 - Apache Commons CSV 1.14.1 (Apache-2.0) exact source SHA e14ef86d34211f9d1b9b6040c5f6dbafc93ba907; Commons IO 2.20.0 and Codec 1.19.0 Apache-2.0, artifact LICENSE/NOTICE bundled.
 - Grocy MIT license included for schema attribution; no PHP/database/content redistributed. Pinned schema SHA and upstream Git SHA recorded.
 - Added app-owned bridge classes (original integration code), no library code modifications. No GPL/AGPL code added, no fee required. Full commercial distribution review remains pending.
+
+## v0.7 — Nahda Royal Experience
+Reused the pinned Lucide 1.96.0 checkout, commit 92e9f3192b35c5ef10375626234e68bf29afde52. Ten upstream SVGs were converted into Android VectorDrawable path geometry; original SVG and converted resource SHA-256 recorded in reference/v07-lucide-assets.json. Existing assets/licenses/lucide.txt is byte-identical to upstream LICENSE (ISC and retained Feather MIT notices). No new third-party runtime dependencies or external datasets, no removal of notices. Original geometric emblem and visual composition are app-owned design additions; no third-party brand mark copied. Full distribution and trademark review remain open.

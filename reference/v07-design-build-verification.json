@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-27",
+  "branch": "development/v0.7-nahda-royal-experience",
+  "base_commit": "2651b2074aacea270b92c1b9e7987bbdb2d7f224",
+  "gradle": "9.7.1",
+  "initial_offline_attempt": "FAILED: KSP 2.3.16 plugin artifact absent from then-local cache; retry used configured trusted HTTPS proxy and unchanged Gradle settings.",
+  "build": [
+    "BUILD SUCCESSFUL in 2m 40s",
+    "80 actionable tasks: 80 executed"
+  ],
+  "tasks": [
+    ":app:compileDebugKotlin",
+    ":app:testDebugUnitTest",
+    ":app:assembleDebug",
+    ":app:assembleDebugAndroidTest"
+  ],
+  "unit_tests": [
+    {
+      "name": "com.madar.os.IntegrationRecordsTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.madar.os.advanced.AdvancedIntegrationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.madar.os.scanner.OfflineBarcodeTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "host_results": {
+    "python": 74,
+    "core_checks": 28,
+    "sectiontools_checks": 309,
+    "catalog_smoke": "passed"
+  },
+  "apk_sha256": "0fcb17875526efb4f2cf7dfc1e68379181412546c7e3815f0fc27d77aec67f2e",
+  "apk_size": {
+    "bytes": 65760867,
+    "target_bytes": 80000000,
+    "hard_limit_bytes": 100000000,
+    "target_met": true,
+    "uncompressed_bytes": 146041899,
+    "native_abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "compressed_entry_groups": {
+      "META-INF": 22063,
+      "dex": 15537834,
+      "lib": 48670059,
+      "assets": 94452,
+      "AndroidManifest.xml": 2528,
+      "res": 324974,
+      "resources.arsc": 823112,
+      "DebugProbesKt.bin": 782,
+      "barcode-scanning-common.properties": 55,
+      "common.properties": 38,
+      "firebase-annotations.properties": 51,
+      "firebase-components.properties": 50,
+      "firebase-encoders-json.properties": 53,
+      "firebase-encoders.properties": 48,
+      "image.properties": 41,
+      "kotlin": 12342,
+      "okhttp3": 41543,
+      "org": 99419,
+      "play-services-base.properties": 50,
+      "play-services-basement.properties": 53,
+      "play-services-mlkit-barcode-scanning.properties": 68,
+      "play-services-mlkit-text-recognition-common.properties": 74,
+      "play-services-mlkit-text-recognition.properties": 67,
+      "play-services-tasks.properties": 51,
+      "translate.properties": 40,
+      "transport-api.properties": 44,
+      "transport-backend-cct.properties": 52,
+      "transport-runtime.properties": 48,
+      "vision-common.properties": 42,
+      "vision-interfaces.properties": 47
+    },
+    "errors": [],
+    "passed": true,
+    "scope": "size and archive structure only; signature, package id, compatibility and device QA are separate release gates"
+  },
+  "content_verification": {
+    "apk_verified": true,
+    "bytes": 164060,
+    "cards": 940,
+    "header_bytes": 17,
+    "inventory_generated": false,
+    "inventory_verified": true,
+    "kinds": {
+      "CHECKLIST": 16,
+      "FLASHCARD": 649,
+      "GUIDE": 275
+    },
+    "runtime_verified": false,
+    "section_bytes": {
+      "AMANAH": 8420,
+      "AQL": 24753,
+      "BASIRA": 10737,
+      "IKTIFA": 9917,
+      "LISAN": 71502,
+      "MADRASA": 18538,
+      "NAHDA": 7555,
+      "SADAQA": 6377,
+      "WAQF": 6244
+    },
+    "section_kinds": {
+      "AMANAH": {
+        "CHECKLIST": 2,
+        "FLASHCARD": 0,
+        "GUIDE": 28
+      },
+      "AQL": {
+        "CHECKLIST": 1,
+        "FLASHCARD": 0,
+        "GUIDE": 99
+      },
+      "BASIRA": {
+        "CHECKLIST": 1,
+        "FLASHCARD": 0,
+        "GUIDE": 39
+      },
+      "IKTIFA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 37
+      },
+      "LISAN": {
+        "CHECKLIST": 0,
+        "FLASHCARD": 500,
+        "GUIDE": 0
+      },
+      "MADRASA": {
+        "CHECKLIST": 0,
+        "FLASHCARD": 149,
+        "GUIDE": 1
+      },
+      "NAHDA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 27
+      },
+      "SADAQA": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 22
+      },
+      "WAQF": {
+        "CHECKLIST": 3,
+        "FLASHCARD": 0,
+        "GUIDE": 22
+      }
+    },
+    "sections": {
+      "AMANAH": 30,
+      "AQL": 100,
+      "BASIRA": 40,
+      "IKTIFA": 40,
+      "LISAN": 500,
+      "MADRASA": 150,
+      "NAHDA": 30,
+      "SADAQA": 25,
+      "WAQF": 25
+    },
+    "sha256": "8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e"
+  },
+  "apk_badging": [
+    "package: name='com.madar.os' versionCode='4' versionName='0.4.0-recovery' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "minSdkVersion:'26'",
+    "targetSdkVersion:'36'",
+    "application-label:'نهضة المسلم'",
+    "application-label-en:'Nahdat Al-Muslim'",
+    "application-icon-160:'res/mipmap-anydpi-v26/ic_nahda_launcher.xml'",
+    "native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'"
+  ],
+  "debug_signature": [
+    "Verifies",
+    "Verified using v1 scheme (JAR signing): false",
+    "Verified using v2 scheme (APK Signature Scheme v2): true",
+    "Verified using v3 scheme (APK Signature Scheme v3): false",
+    "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+    "Verified using v4 scheme (APK Signature Scheme v4): false",
+    "Signer #1 certificate DN: C=US, O=Android, CN=Android Debug",
+    "Signer #1 certificate SHA-256 digest: d8427d1aeb2c6edac597737c120b473e7e0d13ba21b41202a3d367601fdb5fe8"
+  ],
+  "instrumentation_apk_bytes": 1103297,
+  "instrumentation_apk_sha256": "f239c092966b9ca46ad39e5c938dec4ae60f2fa6e66b93f4cb0b747913b3b86b",
+  "device_tests": "NOT RUN — adb devices -l returned no devices; instrumented tests compiled only.",
+  "release_readiness": "BLOCKED (check_recovery_readiness.py exit 1; no gates changed)",
+  "warnings": [
+    "Existing deprecated TabRow usage in inactive SectionScreens.kt.",
+    "Debug packaging could not strip listed native libraries; no new native dependencies."
+  ],
+  "distribution": "No signed release built; no artifact exported, published or uploaded."
+}

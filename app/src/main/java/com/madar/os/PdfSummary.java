@@ -21,7 +21,7 @@ public final class PdfSummary {
         try {
             PdfDocument.Page page=document.startPage(new PdfDocument.PageInfo.Builder(595,842,1).create());
             String[] arabic={"أمانة","نهضة","لسان الأمة","اكتفاء","مدرسة","عقل الأمة","وقف المستقبل","صدقة مهارة","بصيرة"};
-            StringBuilder text=new StringBuilder(ar?"مدار 2030 — ملخص السجلات\n\n":"MADAR 2030 — record summary\n\n");
+            StringBuilder text=new StringBuilder(ar?"نهضة المسلم — ملخص السجلات\n\n":"Nahdat Al-Muslim — record summary\n\n");
             text.append(ar?"إجمالي السجلات: ":"Total records: ").append(entries.size()).append("\n\n");
             for(Domain.Section s:Domain.Section.values()) {
                 long count=0;for(Domain.Entry row:entries)if(row.section==s)count++;

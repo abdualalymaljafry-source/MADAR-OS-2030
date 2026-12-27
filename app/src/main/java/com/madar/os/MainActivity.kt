@@ -9,26 +9,28 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.core.snap
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.Font
@@ -70,34 +72,42 @@ class MainActivity : ComponentActivity() {
 }
 
 private val darkColors = darkColorScheme(
-    primary=Color(0xFFD9B56D), onPrimary=Color(0xFF0B1120), background=Color(0xFF0B1120),
-    surface=Color(0xFF172333), onSurface=Color(0xFFF6E9D4), onBackground=Color(0xFFF6E9D4),
-    onSurfaceVariant=Color(0xFFB9C6D5), surfaceVariant=Color(0xFF233247), error=Color(0xFFFFABAB)
+    primary=NahdaGold, onPrimary=NahdaNight, background=NahdaNight,
+    secondary=Color(0xFF8ED8BE), onSecondary=NahdaNight,
+    primaryContainer=NahdaEmerald, onPrimaryContainer=NahdaIvory,
+    secondaryContainer=NahdaEmerald, onSecondaryContainer=NahdaIvory,
+    surface=Color(0xFF142D33), onSurface=NahdaIvory, onBackground=NahdaIvory,
+    onSurfaceVariant=Color(0xFFBDCFCE), surfaceVariant=Color(0xFF234047),
+    outline=Color(0xFF799795), error=Color(0xFFFFABAB)
 )
 private val lightColors = lightColorScheme(
-    primary=Color(0xFF826022), onPrimary=Color.White, background=Color(0xFFFAF8F3),
-    surface=Color.White, onSurface=Color(0xFF142030), onBackground=Color(0xFF142030),
-    surfaceVariant=Color(0xFFF0ECE2), onSurfaceVariant=Color(0xFF45566C), error=Color(0xFFAB2222)
+    primary=Color(0xFF765619), onPrimary=Color.White, background=NahdaIvory,
+    secondary=NahdaEmerald, onSecondary=Color.White,
+    primaryContainer=Color(0xFFF0DCA9), onPrimaryContainer=NahdaNight,
+    secondaryContainer=Color(0xFFD4E8DF), onSecondaryContainer=NahdaEmerald,
+    surface=Color.White, onSurface=NahdaNight, onBackground=NahdaNight,
+    surfaceVariant=Color(0xFFE9E5DA), onSurfaceVariant=Color(0xFF385154),
+    outline=Color(0xFF6B7E7D), error=Color(0xFFAB2222)
 )
 private fun tr(ar:Boolean,a:String,e:String)=if(ar)a else e
-private data class SectionLabel(val ar:String,val en:String,val glyph:String,val color:Long)
+private data class SectionLabel(val ar:String,val en:String,val color:Long)
 private val labels=mapOf(
-    Section.AMANAH to SectionLabel("أمانة","Amanah","◈",0xFFE7C57E),
-    Section.NAHDA to SectionLabel("نهضة","Nahda","↗",0xFFE1A96D),
-    Section.LISAN to SectionLabel("لسان الأمة","Lisan","文",0xFF60C9BE),
-    Section.IKTIFA to SectionLabel("اكتفاء","Iktifa","✳",0xFF9ACC85),
-    Section.MADRASA to SectionLabel("مدرسة","Madrasa","▤",0xFF85ACFF),
-    Section.AQL to SectionLabel("عقل الأمة","Aql","✦",0xFFB5A3FF),
-    Section.WAQF to SectionLabel("وقف المستقبل","Waqf","◇",0xFFF1B4A2),
-    Section.SADAQA to SectionLabel("صدقة مهارة","Skills","◎",0xFF91C7EA),
-    Section.BASIRA to SectionLabel("بصيرة","Basira","▥",0xFFE7C57E)
+    Section.AMANAH to SectionLabel("أمانة","Amanah",0xFFE6BE65),
+    Section.NAHDA to SectionLabel("نهضة","Nahda",0xFF69C5A5),
+    Section.LISAN to SectionLabel("لسان الأمة","Lisan",0xFF85BFFF),
+    Section.IKTIFA to SectionLabel("اكتفاء","Iktifa",0xFFF2A66C),
+    Section.MADRASA to SectionLabel("مدرسة","Madrasa",0xFFB7A1F7),
+    Section.AQL to SectionLabel("عقل الأمة","Aql",0xFF65D7DF),
+    Section.WAQF to SectionLabel("وقف المستقبل","Waqf",0xFF8CCB7C),
+    Section.SADAQA to SectionLabel("صدقة مهارة","Skills",0xFFF19BAA),
+    Section.BASIRA to SectionLabel("بصيرة","Basira",0xFFE6D28D)
 )
 private val sectionIcons=mapOf(
-    Section.AMANAH to R.drawable.ic_wallet, Section.NAHDA to R.drawable.ic_trending_up,
-    Section.LISAN to R.drawable.ic_languages, Section.IKTIFA to R.drawable.ic_sprout,
-    Section.MADRASA to R.drawable.ic_graduation_cap, Section.AQL to R.drawable.ic_brain,
-    Section.WAQF to R.drawable.ic_heart_handshake, Section.SADAQA to R.drawable.ic_users,
-    Section.BASIRA to R.drawable.ic_scan_barcode
+    Section.AMANAH to R.drawable.ic_wallet, Section.NAHDA to R.drawable.ic_rocket,
+    Section.LISAN to R.drawable.ic_languages, Section.IKTIFA to R.drawable.ic_package,
+    Section.MADRASA to R.drawable.ic_graduation_cap, Section.AQL to R.drawable.ic_brain_circuit,
+    Section.WAQF to R.drawable.ic_sprout, Section.SADAQA to R.drawable.ic_hand_heart,
+    Section.BASIRA to R.drawable.ic_scan_eye
 )
 private fun sectionName(s:Section,ar:Boolean)=labels.getValue(s).let {tr(ar,it.ar,it.en)}
 private fun subtitle(s:Section,ar:Boolean)= when(s) {
@@ -125,6 +135,8 @@ private fun MadarApp(context:Context,store:LocalStore) {
     val prefs=remember {context.getSharedPreferences("madar-ui",Context.MODE_PRIVATE)}
     var ar by rememberSaveable { mutableStateOf(prefs.getBoolean("arabic",true)) }
     var dark by rememberSaveable { mutableStateOf(prefs.getBoolean("dark",true)) }
+    var reduceMotion by rememberSaveable { mutableStateOf(prefs.getBoolean("reduce-motion",false)) }
+    val singleColumn = LocalConfiguration.current.screenWidthDp < 360 || LocalDensity.current.fontScale >= 1.3f
     var selectedSection by rememberSaveable { mutableStateOf<String?>(null) }
     val section=selectedSection?.let { Section.valueOf(it) }
     var query by rememberSaveable { mutableStateOf("") }
@@ -271,42 +283,43 @@ private fun MadarApp(context:Context,store:LocalStore) {
     val visibleEntries=remember(entries,query,section) {Domain.search(entries,query,section)}
     val visibleStarter=remember(starter,query,section) {StarterCatalog.search(starter,query,section)}
     MaterialTheme(colorScheme=if(dark)darkColors else lightColors,typography=typography) {
-        CompositionLocalProvider(LocalLayoutDirection provides if(ar)LayoutDirection.Rtl else LayoutDirection.Ltr) {
+        CompositionLocalProvider(LocalLayoutDirection provides if(ar)LayoutDirection.Rtl else LayoutDirection.Ltr, LocalReduceNahdaMotion provides reduceMotion) {
             Scaffold(
                 snackbarHost={SnackbarHost(snack)},
                 bottomBar={
                     NavigationBar(containerColor=MaterialTheme.colorScheme.surface) {
-                        NavigationBarItem(selected=!settings&&section==null,onClick={settings=false;selectedSection=null;query=""},icon={Text("⌂",fontSize=24.sp)},label={Text(tr(ar,"الرئيسية","Home"))})
-                        NavigationBarItem(selected=!settings&&section==Section.BASIRA,onClick={settings=false;selectedSection=Section.BASIRA.name;query=""},icon={Text("▥",fontSize=24.sp)},label={Text(tr(ar,"بصيرة","Basira"))})
-                        NavigationBarItem(selected=settings,onClick={settings=true;query=""},icon={Text("⚙",fontSize=24.sp)},label={Text(tr(ar,"الإعدادات","Settings"))})
+                        NavigationBarItem(modifier=Modifier.testTag("nahda-nav-home"),selected=!settings&&section==null,onClick={settings=false;selectedSection=null;query=""},icon={Icon(painterResource(R.drawable.ic_house),contentDescription=null)},label={Text(tr(ar,"الرئيسية","Home"))})
+                        NavigationBarItem(selected=!settings&&section==Section.BASIRA,onClick={settings=false;selectedSection=Section.BASIRA.name;query=""},icon={Icon(painterResource(R.drawable.ic_scan_eye),contentDescription=null)},label={Text(tr(ar,"بصيرة","Basira"))})
+                        NavigationBarItem(modifier=Modifier.testTag("nahda-nav-settings"),selected=settings,onClick={settings=true;query=""},icon={Icon(painterResource(R.drawable.ic_settings),contentDescription=null)},label={Text(tr(ar,"الإعدادات","Settings"))})
                     }
                 },
                 floatingActionButton={
-                    if(!settings&&section!=null&&ready&&!busy) FloatingActionButton(onClick={editing=null;scanValue="";creating=true}) {Text("+",fontSize=28.sp)}
+                    if(!settings&&section!=null&&ready&&!busy) FloatingActionButton(onClick={editing=null;scanValue="";creating=true}) {Icon(painterResource(R.drawable.ic_plus),contentDescription=tr(ar,"إضافة سجل","Add record"))}
                 }
             ){padding ->
                 LazyColumn(Modifier.fillMaxSize().padding(padding).background(MaterialTheme.colorScheme.background),contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
-                    item { Header(ar,if(settings)tr(ar,"الإعدادات","Settings")else section?.let{sectionName(it,ar)}?:tr(ar,"مدار 2030","MADAR 2030")) }
+                    item { Header(ar,if(settings)tr(ar,"الإعدادات","Settings")else section?.let{sectionName(it,ar)}?:tr(ar,"نهضة المسلم","Nahdat Al-Muslim")) }
                     if(busy)item{LinearProgressIndicator(Modifier.fillMaxWidth())}
                     if(settings) {
                         item { SettingLine(tr(ar,"العربية","Arabic"),ar){ar=it;prefs.edit().putBoolean("arabic",it).apply()} }
                         item { SettingLine(tr(ar,"المظهر الليلي","Dark appearance"),dark){dark=it;prefs.edit().putBoolean("dark",it).apply()} }
+                        item { SettingLine(tr(ar,"تقليل الحركة","Reduce motion"),reduceMotion,"nahda-reduce-motion"){reduceMotion=it;prefs.edit().putBoolean("reduce-motion",it).apply()} }
                         item { Text(tr(ar,"البيانات والنسخ الاحتياطي","Data and backups"),style=MaterialTheme.typography.titleMedium) }
                         item { OutlinedButton(enabled=ready&&!busy,onClick={password="";backupMode="export"},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"حفظ نسخة احتياطية مشفرة","Export encrypted backup"))} }
                         item { OutlinedButton(enabled=!busy,onClick={password="";backupMode="import"},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"استعادة - إضافة السجلات الناقصة فقط","Restore missing records only"))} }
                         item { OutlinedButton(enabled=ready&&!busy,onClick={pdfConfirm=true},modifier=Modifier.fillMaxWidth()){Text(tr(ar,"تصدير ملخص PDF","Export PDF summary"))} }
-                        item { Text(tr(ar,"مكتبة مدار المرفقة منفصلة عن سجلاتك. النسخ الاحتياطية تخص سجلاتك فقط، ولا توجد بعد قواعد منتجات أو نماذج ذكاء اصطناعي مرخّصة في هذا الإصدار.","The bundled library is separate from your records. Backups include private records only; licensed product databases and AI models are not yet enabled.")) }
+                        item { Text(tr(ar,"مكتبة نهضة المسلم المرفقة منفصلة عن سجلاتك. النسخ الاحتياطية تخص سجلاتك فقط، ولا توجد بعد قواعد منتجات أو نماذج ذكاء اصطناعي مرخّصة في هذا الإصدار.","The bundled library is separate from your records. Backups include private records only; licensed product databases and AI models are not yet enabled.")) }
                     } else {
                         if(!ready&&!busy)item {Text(notice,color=MaterialTheme.colorScheme.error);Button(onClick={refresh()}){Text(tr(ar,"أعد المحاولة","Retry"))}}
                         if(starterLoading)item {LinearProgressIndicator(Modifier.fillMaxWidth())}
                         if(starterError)item {Text(tr(ar,"تعذر فتح المحتوى المرفق؛ أعد المحاولة.","Unable to load bundled content; retry."),color=MaterialTheme.colorScheme.error);Button(onClick={starterRetry++}){Text(tr(ar,"أعد المحاولة","Retry"))}}
                         item { OutlinedTextField(query,{query=it.take(120)},label={Text(tr(ar,"بحث في المكتبة والسجلات","Search library and records"))},singleLine=true,modifier=Modifier.fillMaxWidth()) }
                         if(section==null&&query.isBlank()) {
-                            item { Hero(ar,entries.size,starter.size,ready) }
-                            items(Section.values().toList().chunked(2)){ row ->
+                            item { NahdaHero(ar,entries.size,starter.size,ready,starterLoading,starterError) }
+                            items(Section.values().toList().chunked(if(singleColumn)1 else 2)){ row ->
                                 Row(Modifier.fillMaxWidth(),horizontalArrangement=Arrangement.spacedBy(12.dp)){
                                     row.forEach{s->SectionTile(s,ar,Modifier.weight(1f)){selectedSection=s.name;query=""}}
-                                    if(row.size==1)Spacer(Modifier.weight(1f))
+                                    if(row.size==1&&!singleColumn)Spacer(Modifier.weight(1f))
                                 }
                             }
                         } else {
@@ -372,7 +385,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
                                 }
                             }
                             if(visibleStarter.isNotEmpty()) {
-                                item {Text(tr(ar,"مكتبة مدار • محتوى جاهز للعمل دون إنترنت","MADAR library • bundled offline content"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
+                                item {Text(tr(ar,"مكتبة نهضة المسلم • محتوى جاهز للعمل دون إنترنت","Nahdat Al-Muslim library • bundled offline content"),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.Bold)}
                                 items(visibleStarter,key={"starter:"+it.section.name+":"+it.id}){card -> StarterCardView(card,ar)}
                             }
                             if(query.isNotBlank()&&visibleStarter.isEmpty()&&!starterLoading&&!starterError)item{Text(tr(ar,"لا توجد نتائج مطابقة في المكتبة.","No matching library content."))}
@@ -419,7 +432,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
                 AlertDialog(onDismissRequest={deleting=null},title={Text(tr(ar,"حذف السجل؟","Delete record?"))},text={Text(entry.title)},confirmButton={TextButton(onClick={deleting=null;work{withContext(Dispatchers.IO){store.delete(entry.id)}}}){Text(tr(ar,"حذف","Delete"))}},dismissButton={TextButton(onClick={deleting=null}){Text(tr(ar,"إلغاء","Cancel"))}})
             }
             if(csvConfirm) AlertDialog(onDismissRequest={csvConfirm=false}, title={Text(tr(ar,"تصدير غير مشفر","Unencrypted export"))},
-                text={Text(tr(ar,"يمكن قراءة بياناتك المالية خارج مدار. هل تريد المتابعة؟","Your financial data can be read outside MADAR. Continue?"))},
+                text={Text(tr(ar,"يمكن قراءة بياناتك المالية خارج التطبيق. هل تريد المتابعة؟","Your financial data can be read outside the app. Continue?"))},
                 confirmButton={TextButton(onClick={csvConfirm=false;createCsv.launch("madar-finance.csv")}){Text(tr(ar,"متابعة","Continue"))}},
                 dismissButton={TextButton(onClick={csvConfirm=false}){Text(tr(ar,"إلغاء","Cancel"))}})
             csvImport?.let { rows -> AlertDialog(onDismissRequest={csvImport=null},title={Text(tr(ar,"معاينة الاستيراد","Import preview"))},
@@ -447,37 +460,18 @@ private fun MadarApp(context:Context,store:LocalStore) {
 }
 
 @Composable private fun Header(ar:Boolean,title:String) {
-    Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(10.dp)){
-        OrbitSymbol(Modifier.size(42.dp))
-        Column {Text("MADAR OS",fontWeight=FontWeight.Bold,color=MaterialTheme.colorScheme.primary,letterSpacing=2.sp);Text(title,style=MaterialTheme.typography.titleLarge)}
-    }
-}
-@Composable private fun OrbitSymbol(modifier:Modifier) {
-    val color=MaterialTheme.colorScheme.primary
-    Canvas(modifier){val r=size.minDimension/2;drawCircle(color,r*.70f,style=Stroke(width=2.dp.toPx()));drawLine(color,Offset(size.width*.1f,size.height*.8f),Offset(size.width*.9f,size.height*.2f),strokeWidth=2.dp.toPx(),cap=StrokeCap.Round);drawCircle(color,r*.16f,center=Offset(size.width*.84f,size.height*.25f))}
-}
-@Composable private fun Hero(ar:Boolean,count:Int,starterCount:Int,personalReady:Boolean) {
-    val color=MaterialTheme.colorScheme.primary
-    Card(shape=RoundedCornerShape(24.dp),modifier=Modifier.fillMaxWidth()){
-        Column(Modifier.fillMaxWidth().background(Brush.linearGradient(listOf(MaterialTheme.colorScheme.surface,MaterialTheme.colorScheme.surfaceVariant))).padding(22.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
-            Text(tr(ar,"عالمك الرقمي في مكان واحد","Your digital world in one place"),style=MaterialTheme.typography.headlineSmall,fontWeight=FontWeight.Bold)
-            Text(tr(ar,"مساحة خاصة تعمل دون اتصال","Your private offline workspace"),color=color)
-            Text(tr(ar,"مكتبة مدار الجاهزة: ","Bundled MADAR library: ")+starterCount)
-            if(personalReady)Text(tr(ar,"سجلاتك الخاصة: ","Your private records: ")+count)
-            else Text(tr(ar,"السجلات الشخصية غير متاحة حاليًا","Private records currently unavailable"))
+    val brand=tr(ar,"نهضة المسلم","Nahdat Al-Muslim")
+    Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically,horizontalArrangement=Arrangement.spacedBy(12.dp)){
+        NahdaEmblem(Modifier.size(48.dp))
+        Column(Modifier.weight(1f)) {
+            if(title!=brand) Text(brand,style=MaterialTheme.typography.labelMedium,color=MaterialTheme.colorScheme.primary)
+            Text(title,style=MaterialTheme.typography.titleLarge,fontWeight=FontWeight.Bold)
         }
     }
 }
 @Composable private fun SectionTile(section:Section,ar:Boolean,modifier:Modifier,onClick:()->Unit) {
-    val label=labels.getValue(section)
-    val accent=Color(label.color)
-    Card(onClick=onClick,modifier=modifier.heightIn(min=112.dp),shape=RoundedCornerShape(20.dp)){
-        Column(Modifier.fillMaxWidth().padding(16.dp),verticalArrangement=Arrangement.spacedBy(7.dp)){
-            Icon(painterResource(sectionIcons.getValue(section)),contentDescription=null,modifier=Modifier.size(30.dp),tint=if(MaterialTheme.colorScheme.background==darkColors.background)accent else MaterialTheme.colorScheme.primary)
-            Text(sectionName(section,ar),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
-            Text(subtitle(section,ar),style=MaterialTheme.typography.bodySmall,color=MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-    }
+    NahdaSectionCard(sectionName(section,ar),subtitle(section,ar),sectionIcons.getValue(section),
+        Color(labels.getValue(section).color),section.ordinal,ar,modifier.testTag("nahda-section-"+section.name),onClick)
 }
 @Composable private fun ProductLookupPanel(ar:Boolean,code:String,onChange:(String)->Unit,busy:Boolean,result:ProductLookup.Result?,canSave:Boolean,onSave:(ProductLookup.Product)->Unit,onSearch:()->Unit){
     ElevatedCard(Modifier.fillMaxWidth()){
@@ -519,19 +513,19 @@ private fun MadarApp(context:Context,store:LocalStore) {
                 else->tr(ar,"دليل عملي","Guide")
             },style=MaterialTheme.typography.labelMedium,color=MaterialTheme.colorScheme.primary)
             Text(card.title(ar),style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
-            AnimatedVisibility(expanded){Text(card.body(ar),style=MaterialTheme.typography.bodyMedium)}
+            AnimatedVisibility(expanded, enter=if(LocalReduceNahdaMotion.current) EnterTransition.None else expandVertically(), exit=if(LocalReduceNahdaMotion.current) ExitTransition.None else shrinkVertically()){Text(card.body(ar),style=MaterialTheme.typography.bodyMedium)}
             Text(if(expanded)tr(ar,"إخفاء","Hide")else if(card.kind=="FLASHCARD")tr(ar,"إظهار الإجابة","Reveal answer")else tr(ar,"قراءة المزيد","Read more"),color=MaterialTheme.colorScheme.primary,style=MaterialTheme.typography.labelMedium)
         }
     }
 }
-@Composable private fun SettingLine(label:String,checked:Boolean,onChange:(Boolean)->Unit){
+@Composable private fun SettingLine(label:String,checked:Boolean,tag:String?=null,onChange:(Boolean)->Unit){
     Row(Modifier.fillMaxWidth(),verticalAlignment=Alignment.CenterVertically){
-        Text(label,Modifier.weight(1f));Switch(checked,onChange)
+        Text(label,Modifier.weight(1f));Switch(checked,onChange,modifier=if(tag==null)Modifier else Modifier.testTag(tag))
     }
 }
 @Composable private fun RecordCard(entry:Entry,ar:Boolean,enabled:Boolean,onEdit:()->Unit,onDelete:()->Unit,onToggle:()->Unit) {
     var expanded by remember(entry.id){mutableStateOf(false)}
-    val color by animateColorAsState(if(expanded)MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface,tween(220),label="record")
+    val color by animateColorAsState(if(expanded)MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.surface,if(LocalReduceNahdaMotion.current)snap() else tween(220),label="record")
     Card(onClick={expanded=!expanded},modifier=Modifier.fillMaxWidth(),colors=CardDefaults.cardColors(containerColor=color)){
         Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(6.dp)){
             Text(entry.title,style=MaterialTheme.typography.titleMedium,fontWeight=FontWeight.SemiBold)
@@ -540,7 +534,7 @@ private fun MadarApp(context:Context,store:LocalStore) {
             if(entry.value.isNotEmpty()&&!hideAnswer)Text(entry.value+(if(entry.section==Section.AMANAH)" "+entry.tag else ""))
             if(entry.section==Section.AMANAH)Text(if(entry.state==EntryState.INCOME)tr(ar,"دخل","Income")else tr(ar,"مصروف","Expense"))
             else if(entry.state==EntryState.DONE)Text(tr(ar,"مكتمل","Done"),color=MaterialTheme.colorScheme.primary)
-            AnimatedVisibility(expanded){
+            AnimatedVisibility(expanded, enter=if(LocalReduceNahdaMotion.current) EnterTransition.None else expandVertically(), exit=if(LocalReduceNahdaMotion.current) ExitTransition.None else shrinkVertically()){
                 Column(verticalArrangement=Arrangement.spacedBy(4.dp)){
                     if(entry.detail.isNotEmpty())Text(entry.detail)
                     if(hideAnswer&&entry.value.isNotEmpty())Text(entry.value,fontWeight=FontWeight.Bold)

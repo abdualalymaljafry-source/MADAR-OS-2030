@@ -1,29 +1,149 @@
 {
-  "name": "MADAR Royal Future",
+  "name": "Nahda Royal Experience",
   "default_locale": "ar",
-  "supported_locales": ["ar", "en"],
-  "direction": {"ar": "RTL", "en": "LTR"},
+  "supported_locales": [
+    "ar",
+    "en"
+  ],
+  "direction": {
+    "ar": "RTL",
+    "en": "LTR"
+  },
   "themes": {
-    "dark": {"surface": "#0B1120", "card": "#172333", "text": "#F6E9D4", "muted_text": "#B9C6D5", "accent": "#D9B56D", "on_accent": "#0B1120", "success": "#77D9B5", "warning": "#F5C66E", "error": "#FFABAB"},
-    "light": {"surface": "#FAF8F3", "card": "#FFFFFF", "text": "#142030", "muted_text": "#45566C", "accent": "#826022", "on_accent": "#FFFFFF", "success": "#13664E", "warning": "#795000", "error": "#AB2222"}
+    "dark": {
+      "surface": "#091B20",
+      "card": "#142D33",
+      "text": "#F4EBDD",
+      "muted_text": "#BDCFCE",
+      "accent": "#D5AD59",
+      "on_accent": "#091B20",
+      "success": "#77D9B5",
+      "warning": "#F5C66E",
+      "error": "#FFABAB"
+    },
+    "light": {
+      "surface": "#F4EBDD",
+      "card": "#FFFFFF",
+      "text": "#091B20",
+      "muted_text": "#385154",
+      "accent": "#765619",
+      "on_accent": "#FFFFFF",
+      "success": "#13664E",
+      "warning": "#795000",
+      "error": "#AB2222"
+    }
   },
   "contrast_text_minimum": 4.5,
   "minimum_touch_target_dp": 48,
-  "type_scale_sp": {"caption": 12, "body": 16, "title": 20, "headline": 28},
+  "type_scale_sp": {
+    "caption": 12,
+    "body": 16,
+    "title": 20,
+    "headline": 28
+  },
   "font": "Noto Sans Arabic; subset only after verifying Arabic shaping and Latin glyph coverage",
-  "motion_ms": {"press": 100, "transition": 220, "section_enter": 260, "maximum_nonessential": 350},
-  "reduced_motion": "disable decorative motion and animated backgrounds; respect system animator duration scale",
+  "motion_ms": {
+    "press": 100,
+    "transition": 220,
+    "section_enter": 260,
+    "maximum_nonessential": 350
+  },
+  "reduced_motion": "Respect Compose platform animator duration scale; user preference disables custom emblem, tile press/tilt and record/card expansion animations; no perpetual decoration.",
   "sections": [
-    {"id":"amanah","ar":"أمانة","icon":"wallet"},
-    {"id":"nahda","ar":"نهضة","icon":"trending-up"},
-    {"id":"lisan","ar":"لسان الأمة","icon":"languages"},
-    {"id":"iktifa","ar":"اكتفاء","icon":"sprout"},
-    {"id":"madrasa","ar":"مدرسة","icon":"graduation-cap"},
-    {"id":"aql","ar":"عقل الأمة","icon":"brain"},
-    {"id":"waqf","ar":"وقف المستقبل","icon":"heart-handshake"},
-    {"id":"sadaqa","ar":"صدقة مهارة","icon":"users"},
-    {"id":"basira","ar":"بصيرة","icon":"scan-barcode"}
+    {
+      "id": "amanah",
+      "ar": "أمانة",
+      "icon": "wallet",
+      "accent": "#E6BE65"
+    },
+    {
+      "id": "nahda",
+      "ar": "نهضة",
+      "icon": "rocket",
+      "accent": "#69C5A5"
+    },
+    {
+      "id": "lisan",
+      "ar": "لسان الأمة",
+      "icon": "languages",
+      "accent": "#85BFFF"
+    },
+    {
+      "id": "iktifa",
+      "ar": "اكتفاء",
+      "icon": "package",
+      "accent": "#F2A66C"
+    },
+    {
+      "id": "madrasa",
+      "ar": "مدرسة",
+      "icon": "graduation-cap",
+      "accent": "#B7A1F7"
+    },
+    {
+      "id": "aql",
+      "ar": "عقل الأمة",
+      "icon": "brain-circuit",
+      "accent": "#65D7DF"
+    },
+    {
+      "id": "waqf",
+      "ar": "وقف المستقبل",
+      "icon": "sprout",
+      "accent": "#8CCB7C"
+    },
+    {
+      "id": "sadaqa",
+      "ar": "صدقة مهارة",
+      "icon": "hand-heart",
+      "accent": "#F19BAA"
+    },
+    {
+      "id": "basira",
+      "ar": "بصيرة",
+      "icon": "scan-eye",
+      "accent": "#E6D28D"
+    }
   ],
-  "navigation_icons": ["house","compass","user-round","bell","search","settings","arrow-left","chevron-left","check","x","info","wifi-off","download","shield-check","lock","camera","file-text","book-open","circle-exclamation-point","refresh-cw","trash","calendar","moon","sun","orbit"],
-  "implementation": "Material 3 and Compose; select only reviewed reusable components, no complete example app or unreviewed animation assets; icon labels and RTL semantics required."
+  "navigation_icons": [
+    "house",
+    "compass",
+    "user-round",
+    "bell",
+    "search",
+    "settings",
+    "arrow-left",
+    "chevron-left",
+    "check",
+    "x",
+    "info",
+    "wifi-off",
+    "download",
+    "shield-check",
+    "lock",
+    "camera",
+    "file-text",
+    "book-open",
+    "circle-exclamation-point",
+    "refresh-cw",
+    "trash",
+    "calendar",
+    "moon",
+    "sun",
+    "orbit",
+    "chevron-right",
+    "plus"
+  ],
+  "implementation": "Material 3 and native Compose animations; pinned Lucide vector geometry, retained notices, original geometric emblem and Noto Sans Arabic. One column below 360dp or font scale >= 1.3; two otherwise. No new runtime dependencies.",
+  "brand": {
+    "ar": "نهضة المسلم",
+    "en": "Nahdat Al-Muslim",
+    "slogan_ar": "علمٌ يرتقي بك، وعملٌ يصنع مستقبلك",
+    "slogan_en": "Knowledge lifts you. Action shapes your future.",
+    "gold": "#D5AD59",
+    "emerald": "#12483F",
+    "night": "#091B20",
+    "ivory": "#F4EBDD",
+    "sapphire": "#234267"
+  }
 }
