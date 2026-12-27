@@ -30,7 +30,7 @@ val sections = listOf(
 @Composable
 fun HomeScreen(nav: NavController) {
     Scaffold(
-        topBar = { TopAppBar(title = { Text("MADAR OS 2030") }) }
+        topBar = { TopAppBar(title = { Text("Nahdat Al-Muslim") }) }
     ) { pad ->
         LazyVerticalGrid(
             columns = GridCells.Fixed(2),

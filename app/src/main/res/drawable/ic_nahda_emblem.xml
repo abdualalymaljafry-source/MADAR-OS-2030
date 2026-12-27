@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <!-- Original Nahda emblem: eight-point geometric frame; open book and rising light. -->
+    <path android:fillColor="#12483F" android:pathData="M48,3L67,21L75,21L75,29L93,48L75,67L75,75L67,75L48,93L29,75L21,75L21,67L3,48L21,29L21,21L29,21Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#D5AD59" android:strokeWidth="2.2" android:strokeLineJoin="round" android:pathData="M48,5L66,23L73,23L73,30L91,48L73,66L73,73L66,73L48,91L30,73L23,73L23,66L5,48L23,30L23,23L30,23Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#9D8247" android:strokeWidth="1" android:pathData="M48,14L82,48L48,82L14,48Z" />
+    <path android:fillColor="#F4EBDD" android:pathData="M26,47Q38,44 47,54L47,72Q36,61 26,64ZM70,47Q58,44 49,54L49,72Q60,61 70,64Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#D5AD59" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M48,49V27M39,36L48,27L57,36M26,70Q38,66 48,76Q58,66 70,70" />
+    <path android:fillColor="#FFE3A5" android:pathData="M48,17L50,22L48,25L46,22ZM31,34L33,38L31,40L29,38ZM65,34L67,38L65,40L63,38Z" />
+</vector>

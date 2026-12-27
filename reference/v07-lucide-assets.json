@@ -1,0 +1,70 @@
+{
+  "repository": "https://github.com/lucide-icons/lucide",
+  "tag": "1.96.0",
+  "commit": "92e9f3192b35c5ef10375626234e68bf29afde52",
+  "license": "ISC / retained Feather MIT notices",
+  "license_asset": "app/src/main/assets/licenses/lucide.txt",
+  "conversion": "SVG paths, circles and polylines to Android VectorDrawable; original geometry retained",
+  "assets": [
+    {
+      "upstream": "icons/rocket.svg",
+      "upstream_sha256": "2b7887d9a5623f2e5e4a5d32716f93829d61b458e03b6eae33a6df648b9eb855",
+      "resource": "app/src/main/res/drawable/ic_rocket.xml",
+      "resource_sha256": "7e9343bed447b0e775723a8d7ba9ac6a0185b3dfc5d62fdabfffb27050ef77d9"
+    },
+    {
+      "upstream": "icons/package.svg",
+      "upstream_sha256": "69d6bc7650d26c4d24dd55eb22791607b982ce7637073944c256f1f61575509d",
+      "resource": "app/src/main/res/drawable/ic_package.xml",
+      "resource_sha256": "a0e623f5dbbd472451c914fe7064ecbaefebc0360487f21760ba2cf71c8789b6"
+    },
+    {
+      "upstream": "icons/brain-circuit.svg",
+      "upstream_sha256": "b27a98758728a784a25617ea26ce75d8762e96dfe6a7b064c59f4adb7d547d91",
+      "resource": "app/src/main/res/drawable/ic_brain_circuit.xml",
+      "resource_sha256": "4a609b1ed9b334d11dfde0d209f93d614bc35df7a3f9ead6e6a40c94ece49a99"
+    },
+    {
+      "upstream": "icons/hand-heart.svg",
+      "upstream_sha256": "3b771b097487bf83f5f6d5a07845eb7e4fd3bad8e5dc0bfbfee08c6cd045868a",
+      "resource": "app/src/main/res/drawable/ic_hand_heart.xml",
+      "resource_sha256": "a209f399c336e93955c5170ac5bb67d5bf0e49f49dc704110effdf292e7bddb6"
+    },
+    {
+      "upstream": "icons/scan-eye.svg",
+      "upstream_sha256": "343741486dfe4188a80628e3b8ae7a71f6ac63e0de5fbf474674b053c8f80721",
+      "resource": "app/src/main/res/drawable/ic_scan_eye.xml",
+      "resource_sha256": "d6d8ea634f12a0042dd7dcd03929f71b99dbb62d18ddd5110fdce4e0dec8068e"
+    },
+    {
+      "upstream": "icons/house.svg",
+      "upstream_sha256": "28216c479005731ef5e382e7d8627eda2b129b019eb1f3d9de9f5915576d448e",
+      "resource": "app/src/main/res/drawable/ic_house.xml",
+      "resource_sha256": "dff30dafaaadf565bf7dd84466df436e7bc37818bee78f6487ac438c9b9f59de"
+    },
+    {
+      "upstream": "icons/settings.svg",
+      "upstream_sha256": "0ae27fd0f81999229e3127ac96c5b32edfea448e291d509e76212b917551d66b",
+      "resource": "app/src/main/res/drawable/ic_settings.xml",
+      "resource_sha256": "ed502c7e429e0f5fa02489c3f2a229404ed0218ac09808d156f0b66a2387ed22"
+    },
+    {
+      "upstream": "icons/chevron-left.svg",
+      "upstream_sha256": "83b0681aa38bf55e9d52a1e4b4cced624abe1fe7678ecafda133a574f1161d93",
+      "resource": "app/src/main/res/drawable/ic_chevron_left.xml",
+      "resource_sha256": "29cb70dcf53f98ef1cf7e7871dea4ab7fbd36c9243d25fefc79597f44b2e3c66"
+    },
+    {
+      "upstream": "icons/chevron-right.svg",
+      "upstream_sha256": "2758143d7b2434e4aa7307dfd34405c87909ff4052f21b5f3f40d45224b4f19b",
+      "resource": "app/src/main/res/drawable/ic_chevron_right.xml",
+      "resource_sha256": "c1802cba9d094c69527db8fef2e9a4c83bb27e059be18cb97f1c6d76da0a0776"
+    },
+    {
+      "upstream": "icons/plus.svg",
+      "upstream_sha256": "7f6af73bf1ff6c4bca3f18351c8d1bdec6749c0c2530c4de5da85d520c21df17",
+      "resource": "app/src/main/res/drawable/ic_plus.xml",
+      "resource_sha256": "feacd72f390018c2400e19e3248ebd0d153a461aa732956a8c6d979eba245df3"
+    }
+  ]
+}

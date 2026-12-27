@@ -1,8 +1,9 @@
 <resources>
-    <string name="app_name">مدار | MADAR</string>
+    <string name="app_name">نهضة المسلم</string>
+    <color name="nahda_launcher_background">#091B20</color>
     <style name="Theme.Madar" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:windowBackground">#0B1120</item>
+        <item name="android:windowBackground">#091B20</item>
     </style>
 </resources>

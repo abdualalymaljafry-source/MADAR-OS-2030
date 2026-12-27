@@ -47,3 +47,6 @@ Debug build and instrumentation build now succeeded; 9 Gradle unit tests passed.
 ### Advanced round
 Release remains blocked: new recurrence/CSV/Grocy host tests pass, but no device or emulator attached. No production approval, no changed gate, no new schema or permissions. Verify Android UI, SAF, offline behavior, upgrade/restore, and native compatibility before release.
 Advanced debug build passes size, package identity, catalog, signature and four-ABI checks; Android test APK assembled. No release gate promoted due to missing device acceptance and owner approval.
+
+## v0.7 design checkpoint
+Debug compilation, unit tests, debug APK and instrumentation APK builds passed; actual debug APK 65,760,867 bytes (four ABIs, 940 cards, verified package and debug signature). The four pre-existing readiness gates remain unchanged and blocked. Visual device acceptance, accessibility, motion behavior, upgrade/backup/restore and security/distribution acceptance still required. No production APK, AAB, signing or publication. See reference/v07-design-build-verification.json.

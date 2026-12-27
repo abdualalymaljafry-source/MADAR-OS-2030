@@ -73,7 +73,7 @@ internal fun FinanceCsvPanel(ar:Boolean, enabled:Boolean, onExport:()->Unit,onIm
     ElevatedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text(label(ar,"استيراد وتصدير المعاملات CSV","CSV transaction exchange"),style=MaterialTheme.typography.titleMedium)
-            Text(label(ar,"صيغة مدار (حتى 1000 معاملة و2 ميغابايت). ملف CSV غير مشفر؛ استخدم النسخ المشفرة للبيانات الحساسة.","MADAR format (up to 1000 transactions and 2 MB). CSV is unencrypted; use encrypted backups for sensitive data."))
+            Text(label(ar,"صيغة نهضة المسلم المتوافقة مع مدار (حتى 1000 معاملة و2 ميغابايت). ملف CSV غير مشفر؛ استخدم النسخ المشفرة للبيانات الحساسة.","Nahdat Al-Muslim (MADAR-compatible) format (up to 1000 transactions and 2 MB). CSV is unencrypted; use encrypted backups for sensitive data."))
             OutlinedButton(enabled=enabled,onClick=onExport,modifier=Modifier.fillMaxWidth()){Text(label(ar,"تصدير CSV غير مشفر","Export unencrypted CSV"))}
             OutlinedButton(enabled=enabled,onClick=onImport,modifier=Modifier.fillMaxWidth()){Text(label(ar,"استيراد CSV — إضافة الناقص فقط","Import CSV — missing records only"))}
         }
@@ -88,7 +88,7 @@ internal fun GrocySnapshotPanel(ar:Boolean, enabled:Boolean, rows:List<com.madar
     ElevatedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
             Text(label(ar,"مخزون Grocy — معاينة محلية","Grocy stock — local preview"),style=MaterialTheme.typography.titleMedium)
-            Text(label(ar,"افتح JSON من GET /api/stock. المعاينة مؤقتة ولا تتصل بالخادم ولا تغير مخزون مدار.","Open JSON from GET /api/stock. Temporary preview only; no server contact or changes to MADAR stock."))
+            Text(label(ar,"افتح JSON من GET /api/stock. المعاينة مؤقتة ولا تتصل بالخادم ولا تغير مخزون التطبيق.","Open JSON from GET /api/stock. Temporary preview only; no server contact or changes to app stock."))
             OutlinedButton(enabled=enabled,onClick=onPick,modifier=Modifier.fillMaxWidth()){Text(label(ar,"فتح ملف مخزون JSON","Open stock JSON"))}
             if(rows!=null) {
                 Text(label(ar,"المنتجات: ${rows.size} · دون الحد: ${rows.count{it.low}}","Products: ${rows.size} · below minimum: ${rows.count{it.low}}"))

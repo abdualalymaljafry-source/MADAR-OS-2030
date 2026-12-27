@@ -38,3 +38,6 @@ See HANDOVER.md, OPEN_SOURCE_INTEGRATION_MATRIX.md and TASKS.md. Verified and re
 ### v0.6 advanced functions round
 Implemented three active integration panels: recurring tasks (dmfs), finance CSV (Commons CSV), Grocy local JSON stock snapshot (official schema subset). Added 9 host adapter JUnit tests plus 4 host JSON checks, 68 Python, 28 Java core and 309 SectionTools regressions passed. Added device test cases but no Android device attached. See TEST_REPORT.md for build status and OPEN_SOURCE_INTEGRATION_MATRIX.md for scope.
 Android compilation/unit/build completed successfully, 18 Gradle tests, 65,731,756-byte debug APK, all four ABIs, signature and content verification. Device tests not run.
+
+### v0.7 — Nahda Royal Experience (2026-12-27)
+Identity implementation and host/build verification completed: Arabic/English name, adaptive emblem, nine Lucide-based section cards and native motion, reduced-motion setting and responsive layout. 74 Python, 28 Core, 309 SectionTools, 18 Gradle unit checks; all four Gradle build tasks succeeded. Actual debug APK 65,760,867 bytes, 940 cards preserved. Device QA remains pending; not a production release.

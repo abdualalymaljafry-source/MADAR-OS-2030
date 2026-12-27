@@ -10,7 +10,7 @@ class RecoveryUiDeviceTest {
     @get:Rule val rule=createAndroidComposeRule<MainActivity>()
     @Test fun firstLaunchAndMathDrill(){
         rule.waitUntil(15_000) {
-            rule.onAllNodesWithText("مدار 2030",substring=false).fetchSemanticsNodes().isNotEmpty()
+            rule.onAllNodesWithText("نهضة المسلم",substring=false).fetchSemanticsNodes().isNotEmpty()
         }
         rule.onNode(hasScrollAction()).performScrollToNode(hasText("مدرسة"))
         rule.onNodeWithText("مدرسة",substring=false).performClick()

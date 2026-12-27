@@ -18,3 +18,8 @@ See V051_INTEGRATION_VERIFICATION.md and PROJECT_STATE.md for detailed original 
 - Added Apache Commons CSV MADAR-format transaction export/import with explicit unencrypted-file consent and atomic missing-only insertion.
 - Added temporary Grocy stock JSON preview with search, minimum stock status and next due date.
 - Preserved vault and catalog, bundled library notices and new source/security evidence.
+
+## v0.7 — Nahda Royal Experience (development)
+- Approved name نهضة المسلم / Nahdat Al-Muslim; original adaptive launcher emblem, bilingual UI, gold/emerald/ivory/sapphire palette.
+- Reused pinned Lucide icon geometry for nine active destinations and navigation, native motion, persistent reduce-motion setting, adaptive columns for text scaling.
+- Existing search, counters, workflows, storage, app ID, version and catalog preserved. No new SDK, data or production release.
