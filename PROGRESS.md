@@ -41,3 +41,6 @@ Android compilation/unit/build completed successfully, 18 Gradle tests, 65,731,7
 
 ### v0.7 — Nahda Royal Experience (2026-12-27)
 Identity implementation and host/build verification completed: Arabic/English name, adaptive emblem, nine Lucide-based section cards and native motion, reduced-motion setting and responsive layout. 74 Python, 28 Core, 309 SectionTools, 18 Gradle unit checks; all four Gradle build tasks succeeded. Actual debug APK 65,760,867 bytes, 940 cards preserved. Device QA remains pending; not a production release.
+
+### v0.7 CircleCI #34 follow-up
+14 of 15 Android device tests passed; arithmetic feedback assertion failed. Follow-up targets input focus, feedback visibility and test coverage, with local build and regression checks passing. Await fresh CircleCI instrumentation result; no export or readiness promotion.

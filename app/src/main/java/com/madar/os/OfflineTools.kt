@@ -1,13 +1,19 @@
 package com.madar.os
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import com.madar.core.Domain
 import com.madar.core.SectionTools
@@ -80,6 +86,14 @@ private fun copy(t:Tool,ar:Boolean):ToolCopy {
     var checked by rememberSaveable{mutableStateOf(false)}
     var correct by rememberSaveable{mutableStateOf(false)}
     val questions=remember(level){SectionTools.drill(level)}
+    val focus=LocalFocusManager.current
+    fun verify(){
+        if(checked || input.isBlank() || index>=questions.size)return
+        correct=SectionTools.checkAnswer(questions[index],input)
+        if(correct)score++
+        checked=true
+        focus.clearFocus()
+    }
     fun reset(newLevel:Int){level=newLevel;index=0;score=0;input="";checked=false;correct=false}
     ElevatedCard(Modifier.fillMaxWidth()){
         Column(Modifier.padding(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)){
@@ -95,12 +109,14 @@ private fun copy(t:Tool,ar:Boolean):ToolCopy {
             } else {
                 val question=questions[index]
                 Text("${index+1} / ${questions.size}")
-                Text(question.prompt,style=MaterialTheme.typography.headlineMedium)
-                OutlinedTextField(input,{input=it.take(6)},label={Text(loc(ar,"الإجابة","Answer"))},singleLine=true,enabled=!checked,keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Number),modifier=Modifier.fillMaxWidth())
+                Text(question.prompt,modifier=Modifier.testTag("math-question"),style=MaterialTheme.typography.headlineMedium)
+                OutlinedTextField(input,{input=it.take(6)},label={Text(loc(ar,"الإجابة","Answer"))},singleLine=true,enabled=!checked,keyboardOptions=KeyboardOptions(keyboardType=KeyboardType.Number,imeAction=ImeAction.Done),keyboardActions=KeyboardActions(onDone={verify()}),modifier=Modifier.fillMaxWidth().testTag("math-answer"))
                 if(checked){
-                    Text(if(correct)loc(ar,"إجابة صحيحة","Correct")else loc(ar,"الإجابة الصحيحة: ${question.answer}","Correct answer: ${question.answer}"),color=if(correct)MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error)
-                    Button(onClick={index++;input="";checked=false;correct=false}){Text(loc(ar,"السؤال التالي","Next question"))}
-                } else Button(enabled=input.isNotBlank(),onClick={correct=SectionTools.checkAnswer(question,input);if(correct)score++;checked=true}){Text(loc(ar,"تحقق","Check"))}
+                    val feedback=remember{BringIntoViewRequester()}
+                    LaunchedEffect(question){feedback.bringIntoView()}
+                    Text(if(correct)loc(ar,"إجابة صحيحة","Correct")else loc(ar,"الإجابة الصحيحة: ${question.answer}","Correct answer: ${question.answer}"),modifier=Modifier.testTag("math-feedback").bringIntoViewRequester(feedback),color=if(correct)MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error)
+                    Button(modifier=Modifier.fillMaxWidth().testTag("math-next"),onClick={index++;input="";checked=false;correct=false}){Text(loc(ar,"السؤال التالي","Next question"))}
+                } else Button(modifier=Modifier.fillMaxWidth().testTag("math-check"),enabled=input.isNotBlank(),onClick={verify()}){Text(loc(ar,"تحقق","Check"))}
             }
         }
     }

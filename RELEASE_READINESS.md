@@ -50,3 +50,6 @@ Advanced debug build passes size, package identity, catalog, signature and four-
 
 ## v0.7 design checkpoint
 Debug compilation, unit tests, debug APK and instrumentation APK builds passed; actual debug APK 65,760,867 bytes (four ABIs, 940 cards, verified package and debug signature). The four pre-existing readiness gates remain unchanged and blocked. Visual device acceptance, accessibility, motion behavior, upgrade/backup/restore and security/distribution acceptance still required. No production APK, AAB, signing or publication. See reference/v07-design-build-verification.json.
+
+### v0.7 CircleCI #34
+Actual device test failure supersedes the initial pending-device status: 14/15 passed, 1 failed (arithmetic feedback). Follow-up local compile, unit, debug APK and instrumentation APK build passed; new debug APK 65,762,895 bytes, content/ABI/identity/debug signature verified. Device re-test pending. All four gates remain false; no production signing or artifact export.
