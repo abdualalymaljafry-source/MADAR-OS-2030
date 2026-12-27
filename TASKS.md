@@ -16,3 +16,10 @@ Progress count applies only to these eleven checkpoint groups, not to overall pr
 Follow-up: both calibrated synthetic host OCR samples now pass; failed large-font samples still demonstrate recognition limitations. OSV direct query (19 declarations) recorded, full SBOM remains pending.
 
 Latest checkpoint: 7 of 11 checklist groups fulfilled (63.6% of this checkpoint list, not total product functionality). Runtime SBOM/OSV subtask completed but full security group still unchecked due native/plugin/test/SDK/content review. No section is asserted fully accepted.
+
+### Advanced round follow-up
+- [x] Select and download pinned lib-recur and Commons CSV sources; implement active screens and adapters; run 9 host JUnit tests.
+- [x] Map Grocy stock API response to offline local snapshot preview; 4 host JSON tests (not Android).
+- [ ] Verify device SAF, recurrence UI, duplicate insert/backup restore, Android Grocy parsing and offline behavior.
+- [ ] Add notifications/recurrence edit controls, live Grocy integration only after opt-in authenticated service and actual server validation, finance accounts/import formats and recurring transactions.
+- [ ] Finish all other master section features, content licensing and release/security/device gates.

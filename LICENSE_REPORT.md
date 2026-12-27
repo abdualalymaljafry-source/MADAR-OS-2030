@@ -17,3 +17,9 @@ No external candidate was cleared for bundling or distribution in this phase. Al
 
 ## v0.6 checkpoint 1
 Twelve official repository root license/notice files inspected and hashed (reference/v06-source-lock.json). ZXing Apache-2.0 and Tesseract4Android Apache-2.0 notices additionally preserved in app assets; previous notices unchanged. Existing library dependencies reused through MADAR adapters, no GPL/AGPL source copied. MMEX/Kiwix direct GPL integration deferred; CiviCRM/Decidim AGPL separate service candidates only. Grocy MIT and OpenTasks/Oppia Apache-2.0, Kolibri MIT are candidates, not completed integrations. Review exact transitive licenses/data terms and CVEs before distribution; this is not legal clearance. No content licenses changed and no new external data imported.
+
+### Advanced integrations
+- lib-recur 0.17.1 (Apache-2.0), exact source SHA 5ba0c83529d47e8020fa3b6411689841edca6242, source LICENSE/NOTICE bundled in APK assets; rfc5545-datetime 0.3 and jems2 2.23.1 Apache-2.0 per Maven POM, jems2 JAR LICENSE/NOTICE preserved. datetime artifact has no embedded notice; Apache text plus POM attribution in source lock.
+- Apache Commons CSV 1.14.1 (Apache-2.0) exact source SHA e14ef86d34211f9d1b9b6040c5f6dbafc93ba907; Commons IO 2.20.0 and Codec 1.19.0 Apache-2.0, artifact LICENSE/NOTICE bundled.
+- Grocy MIT license included for schema attribution; no PHP/database/content redistributed. Pinned schema SHA and upstream Git SHA recorded.
+- Added app-owned bridge classes (original integration code), no library code modifications. No GPL/AGPL code added, no fee required. Full commercial distribution review remains pending.

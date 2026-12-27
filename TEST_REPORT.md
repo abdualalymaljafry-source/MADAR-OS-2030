@@ -92,3 +92,19 @@ Using the exact SHA-256-verified Gradle 9.7.1/JDK 21/SDK36 with dynamic trusted 
 - Instrumentation APK assembled successfully; **no Android device or emulator attached, no connected tests run**, no app install, UI, translation inference on Android, OCR on Android or migration acceptance claimed. Native strip warning due to missing NDK strip tools; page-size/device/native compatibility remain open.
 - Machine-readable evidence in reference/v06-debug-build-verification.json; no APK/AAB exported/published or production sign. `check_recovery_readiness.py` still returns exit 1; no release gate changed.
 - `gradle --offline -I scripts/runtime_sbom.init.gradle :app:madarResolvedRuntimeInventory`: BUILD SUCCESSFUL in 34s, 162 components/163 graph nodes; 161 external Maven resolved runtime coordinates queried via OSV HTTP 200, no vulnerability IDs returned. Separate graph and scan evidence files (see DEPENDENCY_INVENTORY.md); no broad security certification.
+
+### Advanced integrations round — host evidence
+- JUnit 4.13.2, JDK 21: 9 new tests against actual lib-recur/Commons CSV artifacts (3 recurrence, 6 CSV), zero failures after correcting the expected fast-forward date (2024-02-29, not 2024-02-28).
+- Four additional Grocy snapshot tests against org.json JVM 20250517, all passed after fixing string/numeric field compatibility. These test sources also reside in androidTest; they have NOT been run on Android.
+- scripts/test_core.sh: 68 Python, 28 Java core, 309 SectionTools checks passed; 940 starter cards byte-identical (164060 bytes, SHA-256 8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e).
+- scripts/test_offline_barcode.sh: 6 checks passed against pinned ZXing source; scripts/test_ocr_host.py: 2 exact synthetic English/Arabic OCR samples passed. No broad accuracy or Android inference claim.
+- adb devices returned empty; no connected test executed. New Android vault insert-only test extends isolated device DB test without touching actual user data.
+- Two additional repository connectivity checks passed. Six pinned Maven artifacts queried via OSV; no IDs returned; not a safety certification.
+
+### Advanced build acceptance (debug only)
+- Exact toolchain Gradle 9.7.1/JDK 21/SDK 36: **BUILD SUCCESSFUL in 8m 13s (80 actionable tasks: 25 executed, 55 up-to-date)** for :app:compileDebugKotlin, :app:testDebugUnitTest, :app:assembleDebug, :app:assembleDebugAndroidTest.
+- JUnit XML: 18 tests (8 IntegrationRecords, 1 OfflineBarcode, 9 AdvancedIntegration); zero failures/errors/skips. Nine new tests overlap the independent host run; not counted twice.
+- Debug APK **65,731,756 bytes** (692,338 bytes more than previous verified debug APK), SHA-256 c170a0ad130077186a808e920d3bb2c95f88cd464c44382be8054a0d429e47eb. Size target, hard limit, ZIP CRC/structure, exact 940-card content, debug v2 signature, identity and all 4 ABIs verified. Instrumentation APK 1,102,109 bytes assembled but not executed.
+- Machine-readable evidence: reference/v06-advanced-build-verification.json. Reproducible independent host check: scripts/test_advanced_host.sh with six SHA-pinned runtime jars plus JUnit/Hamcrest/org.json host tooling. No production artifact published or exported. No device available.
+- Runtime SBOM actual task :app:madarResolvedRuntimeInventory: BUILD SUCCESSFUL in 55s. 168 components, 169 graph nodes; 167 external Maven queries OSV returned zero vulnerability IDs.
+- Recovery readiness gate still exits 1 (licensed product catalog/provenance, real translation/knowledge/advanced workflows, Android offline/storage/upgrade/device acceptance, privacy/security/distribution review). No gate modification.

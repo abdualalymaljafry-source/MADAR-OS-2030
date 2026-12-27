@@ -12,3 +12,9 @@ See V051_INTEGRATION_VERIFICATION.md and PROJECT_STATE.md for detailed original 
 - Reproducible host OCR smoke for Arabic/English with pinned model SHA checks, plus bounded OSV direct dependency query report. Earlier OCR failures remain documented; no claim of broad accuracy or Android acceptance.
 - Recovered build transport and completed all four requested non-device Gradle tasks; debug APK 65,039,418 B and 9 Gradle unit tests verified. Device tests, native QA, release gates still open. No version or schema change.
 - Resolve debug runtime dependency graph and persist CycloneDX inventory/OSV query coverage of 161 Maven coordinates; no returned vulnerability IDs, with explicit remaining security scope.
+
+### v0.6 advanced integration (development)
+- Added actual RFC 5545 recurrence via dmfs lib-recur, all-day preview and idempotent local task generation.
+- Added Apache Commons CSV MADAR-format transaction export/import with explicit unencrypted-file consent and atomic missing-only insertion.
+- Added temporary Grocy stock JSON preview with search, minimum stock status and next due date.
+- Preserved vault and catalog, bundled library notices and new source/security evidence.

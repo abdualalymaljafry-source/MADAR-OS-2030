@@ -16,3 +16,11 @@ Exact downloaded refs, byte counts, root license/notice hashes and Git connectiv
 No GPL/AGPL source is incorporated in MADAR in this checkpoint. Commercial use is not prohibited merely because a project is copyleft; distribution/source obligations need owner/legal acceptance. No external datasets, content media, or ZIM packs added. The direct app build remains unverified for new Kotlin wiring; no PR merge.
 
 Latest follow-up: Android code compiles, 9 Gradle unit tests passed and both APK builds succeeded; new OCR panel and QR routing are included in the compiled app. No device inference/UI behavior tested. English and Arabic synthetic host samples passed with accuracy limitations documented. All other section integration methods remain candidates unless explicitly marked otherwise.
+
+### Advanced functions round (2026-12-27)
+| Section | Integration | Verification boundary |
+|---|---|---|
+| Nahda | Library Dependency: OpenTasks' recurrence engine family, lib-recur 0.17.1 (OpenTasks snapshot uses 0.12.2). RFC 5545 all-day daily/weekly/monthly/yearly, interval, upcoming preview and deterministic insert-only occurrences; no copied OpenTasks provider/UI. | 3 new host tests; no device UI or notification acceptance. |
+| Amanah | Library Dependency: Apache Commons CSV 1.14.1; MADAR v1 CSV exchange, exact Domain decimals, Arabic multiline quoting, formula escaping, bounded import, explicit preview and insert-only transaction. | 6 new host tests; no MMEX-format claim or automatic sync; SAF and vault device acceptance pending. |
+| Iktifa | API Integration (offline response-format subset only): official Grocy GET /api/stock JSON snapshot; temporary local preview, search, below-minimum quantity, next due date. No server, network, writes, or credentials. | 4 synthetic host tests against org.json JVM implementation; Android parser/SAF acceptance pending; no live Grocy API verification. |
+Other sections retain the previous integrations. Two additional upstream source checkouts with exact pins and six new runtime artifact hashes in reference/v06-advanced-source-lock.json. No new content packs.

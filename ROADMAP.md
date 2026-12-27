@@ -6,3 +6,6 @@ Authoritative scope: MADAR_V06_MASTER_HANDOVER.md. Prior history in PROJECT_STAT
 4. P3 actual Android tests (device/emulator), upgrade/offline/restore, APK max 100000000 bytes and four ABIs, no production export before all gates and owner authorization.
 
 Latest: P0 Android debug compilation/assembly and host/unit tests now verified; move to device QA and actual next component integration, while retaining all remaining gate checks.
+
+### v0.6 advanced delivery
+Nahda RFC recurrence, Amanah versioned CSV and Iktifa stock JSON preview are implemented in development. Pending full device verification, alarms, advanced account/report/stock write workflows and other section integrations; production gates unchanged.

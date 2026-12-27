@@ -40,3 +40,6 @@ Official licensing references and conditions in LICENSE_REPORT.md. Future packs 
 
 ## v0.6 checkpoint 1
 Source catalog is unchanged: 940 cards / 164060 bytes / SHA-256 `8f7a17ec25aa1fc8a4faea272e93d230711c929fdcacb80fa180e32141b7223e`; runtime inventory and generator rechecked. No new external product records, curriculum, ZIM, model binary or database was added. Original two OCR file hashes unchanged; OCR model download still explicit. Downloaded upstream code trees outside APK are documented in reference/v06-source-lock.json; no content license is inferred from code license.
+
+### Advanced round
+No new bundled data or externally sourced personal records. Imported CSV and Grocy snapshots are user-selected local files; Grocy source schema reference is v4.8.1, no database or server embedded. 940-card catalog remains unchanged (164060 bytes, exact previous SHA-256).

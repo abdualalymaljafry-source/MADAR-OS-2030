@@ -134,6 +134,13 @@ public final class LocalStore extends SQLiteOpenHelper {
                 rows.add(e);
             }
         } finally { Arrays.fill(plain,(byte)0); }
+        return insertMissing(rows);
+    }
+    /** Shared atomic insert-only operation for import and recurring task generation. */
+    public synchronized int insertMissing(List<Domain.Entry> rows) throws Exception {
+        if(rows.size()>MAX_ROWS) throw new IllegalArgumentException("Record count");
+        Set<String> ids=new HashSet<>();
+        for(Domain.Entry entry:rows) if(!ids.add(entry.id)) throw new IllegalArgumentException("Duplicate record");
         SQLiteDatabase db=getWritableDatabase(); SecretKey k=key(db); int added=0;
         db.beginTransaction();
         try {

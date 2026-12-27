@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "name": "lib-recur",
+      "repository": "https://github.com/dmfs/lib-recur",
+      "ref": "0.17.1",
+      "sha": "5ba0c83529d47e8020fa3b6411689841edca6242",
+      "status": "",
+      "licenses": [
+        {
+          "path": "LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "1a1e3dae1c794e5502d2ef43c996c68111a1261d9a1bea86b3e620a1e9b99ae6"
+        }
+      ],
+      "integration": "Library Dependency"
+    },
+    {
+      "name": "commons-csv",
+      "repository": "https://github.com/apache/commons-csv",
+      "ref": "rel/commons-csv-1.14.1",
+      "sha": "e14ef86d34211f9d1b9b6040c5f6dbafc93ba907",
+      "status": "",
+      "licenses": [
+        {
+          "path": "LICENSE.txt",
+          "sha256": "b1d2870f1a00e4d7f56576e5f0870cba109e041f8af66866cf5b499478e654e7"
+        },
+        {
+          "path": "NOTICE.txt",
+          "sha256": "a9118eadc1011eb8358bb0bb76b5eca09b3adcdc70e93ea958d531e55e45bc91"
+        }
+      ],
+      "integration": "Library Dependency"
+    }
+  ],
+  "artifacts": [
+    {
+      "coordinate": "org.dmfs:lib-recur",
+      "version": "0.17.1",
+      "bytes": 164789,
+      "sha256": "358a34cdbe565db1c9dabf51049a2b46c4dc082fde968d8ae951d90e001ed231",
+      "license": "Apache-2.0"
+    },
+    {
+      "coordinate": "org.dmfs:rfc5545-datetime",
+      "version": "0.3",
+      "bytes": 32721,
+      "sha256": "e56018f200b51eb900679e2ccb175a698f4a83686c99617ccd84065d415dd3db",
+      "license": "Apache-2.0"
+    },
+    {
+      "coordinate": "org.dmfs:jems2",
+      "version": "2.23.1",
+      "bytes": 143173,
+      "sha256": "9dc0a13964e80f1429e0f698542e2717d0795130ccfbbf33edae4a6a3050cbc9",
+      "license": "Apache-2.0"
+    },
+    {
+      "coordinate": "org.apache.commons:commons-csv",
+      "version": "1.14.1",
+      "bytes": 60964,
+      "sha256": "32be0e1e76673092f5d12cb790bd2acb6c2ab04c4ea6efc69ea5ee17911c24fe",
+      "license": "Apache-2.0"
+    },
+    {
+      "coordinate": "commons-io:commons-io",
+      "version": "2.20.0",
+      "bytes": 563971,
+      "sha256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72",
+      "license": "Apache-2.0"
+    },
+    {
+      "coordinate": "commons-codec:commons-codec",
+      "version": "1.19.0",
+      "bytes": 374716,
+      "sha256": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f",
+      "license": "Apache-2.0"
+    }
+  ],
+  "grocy": {
+    "sha": "6f3a1f6dd1ed5e1822a057600373c3e2d530cc7e",
+    "schema": "grocy.openapi.json#/components/schemas/CurrentStockResponse",
+    "schema_sha256": "f9970db9be2505cfb31324d340c7203f0defd724b23844875770acc5479c42a1",
+    "integration": "API response format / offline read-only snapshot; no server code embedded"
+  }
+}

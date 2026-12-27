@@ -43,3 +43,7 @@ Follow-up: Arabic and English now pass two exact synthetic host CLI tests, but p
 
 ### Latest build status (supersedes earlier failed attempt)
 Debug build and instrumentation build now succeeded; 9 Gradle unit tests passed. Actual APK 65039418 bytes, target and hard ceiling achieved, signature scheme v2 debug, all four ABIs and exact 940 cards verified. No attached Android target, no connected tests or commercial release. Existing release gates remain false: product data, advanced workflows, device/upgrade, privacy/security. New debug acceptance evidence: reference/v06-debug-build-verification.json. Native strip and page-size compatibility remain pending; do not export or merge to prior approved branch.
+
+### Advanced round
+Release remains blocked: new recurrence/CSV/Grocy host tests pass, but no device or emulator attached. No production approval, no changed gate, no new schema or permissions. Verify Android UI, SAF, offline behavior, upgrade/restore, and native compatibility before release.
+Advanced debug build passes size, package identity, catalog, signature and four-ABI checks; Android test APK assembled. No release gate promoted due to missing device acceptance and owner approval.

@@ -201,6 +201,32 @@ private fun MadarApp(context:Context,store:LocalStore) {
             else { query=""; editing=null; creating=true }
         }
     }
+    var csvConfirm by remember { mutableStateOf(false) }
+    var csvImport by remember { mutableStateOf<List<Entry>?>(null) }
+    val createCsv=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("text/csv")){uri ->
+        if(uri!=null) work {
+            withContext(Dispatchers.IO) {
+                val bytes=com.madar.os.advanced.FinanceCsv.exportRows(store.all())
+                context.contentResolver.openOutputStream(uri,"wt")?.use {it.write(bytes)} ?: error("CSV output")
+            }
+            snack.showSnackbar(tr(ar,"تم تصدير الملف","CSV exported"))
+        }
+    }
+    val pickCsv=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()){uri ->
+        if(uri!=null) work {
+            csvImport=withContext(Dispatchers.IO) {
+                context.contentResolver.openInputStream(uri)?.use {com.madar.os.advanced.FinanceCsv.importRows(it)} ?: error("CSV input")
+            }
+        }
+    }
+    var grocyRows by remember { mutableStateOf<List<com.madar.os.advanced.GrocyStock.Row>?>(null) }
+    val pickGrocy=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()){uri ->
+        if(uri!=null) work {
+            grocyRows=withContext(Dispatchers.IO) {
+                context.contentResolver.openInputStream(uri)?.use {com.madar.os.advanced.GrocyStock.read(it)} ?: error("Stock input")
+            }
+        }
+    }
     val createBackup=rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")){uri ->
         val pass=password.toCharArray();password="";backupMode=null
         if(uri==null) pass.fill('\u0000') else work {
@@ -286,6 +312,18 @@ private fun MadarApp(context:Context,store:LocalStore) {
                         } else {
                             if(section!=null) item {Text(subtitle(section,ar),color=MaterialTheme.colorScheme.onSurfaceVariant)}
                             if(section!=null&&query.isBlank()) item(key="offline-tools-"+section.name) {SectionOfflineTools(section,ar)}
+                            if(section==Section.NAHDA&&query.isBlank()) item(key="recurrence") {
+                                RecurrencePanel(ar,ready&&!busy,entries,
+                                    { row->work { withContext(Dispatchers.IO){store.save(row)} } },
+                                    { rows->work { val count=withContext(Dispatchers.IO){store.insertMissing(rows)}
+                                        snack.showSnackbar(tr(ar,"أضيفت $count مهمة","Inserted $count tasks")) } })
+                            }
+                            if(section==Section.AMANAH&&query.isBlank()) item(key="finance-csv") {
+                                FinanceCsvPanel(ar,ready&&!busy,{csvConfirm=true},{pickCsv.launch(arrayOf("text/csv","text/comma-separated-values","text/plain","application/octet-stream"))})
+                            }
+                            if(section==Section.IKTIFA&&query.isBlank()) item(key="grocy-preview") {
+                                GrocySnapshotPanel(ar,ready&&!busy,grocyRows,{pickGrocy.launch(arrayOf("application/json","text/plain","application/octet-stream"))},{grocyRows=null})
+                            }
                             if(section==Section.MADRASA&&query.isBlank()) item(key="math-drill") {MathDrill(ar)}
                             if(section==Section.LISAN&&query.isBlank()) item {
                                 TranslationPanel(arabic=ar, enabled=ready&&!busy) { sourceText, translatedText, from, to ->
@@ -380,6 +418,17 @@ private fun MadarApp(context:Context,store:LocalStore) {
             deleting?.let{entry ->
                 AlertDialog(onDismissRequest={deleting=null},title={Text(tr(ar,"حذف السجل؟","Delete record?"))},text={Text(entry.title)},confirmButton={TextButton(onClick={deleting=null;work{withContext(Dispatchers.IO){store.delete(entry.id)}}}){Text(tr(ar,"حذف","Delete"))}},dismissButton={TextButton(onClick={deleting=null}){Text(tr(ar,"إلغاء","Cancel"))}})
             }
+            if(csvConfirm) AlertDialog(onDismissRequest={csvConfirm=false}, title={Text(tr(ar,"تصدير غير مشفر","Unencrypted export"))},
+                text={Text(tr(ar,"يمكن قراءة بياناتك المالية خارج مدار. هل تريد المتابعة؟","Your financial data can be read outside MADAR. Continue?"))},
+                confirmButton={TextButton(onClick={csvConfirm=false;createCsv.launch("madar-finance.csv")}){Text(tr(ar,"متابعة","Continue"))}},
+                dismissButton={TextButton(onClick={csvConfirm=false}){Text(tr(ar,"إلغاء","Cancel"))}})
+            csvImport?.let { rows -> AlertDialog(onDismissRequest={csvImport=null},title={Text(tr(ar,"معاينة الاستيراد","Import preview"))},
+                text={Text(tr(ar,"عدد المعاملات: ${rows.size}. ستُضاف المعاملات الجديدة فقط دون تعديل الموجودة.","Transactions: ${rows.size}. Only new IDs will be inserted; existing records remain unchanged."))},
+                confirmButton={TextButton(enabled=ready&&!busy,onClick={csvImport=null;work {
+                    val count=withContext(Dispatchers.IO){store.insertMissing(rows)}
+                    snack.showSnackbar(tr(ar,"أضيفت $count معاملة","Inserted $count transactions"))
+                }}){Text(tr(ar,"استيراد","Import"))}},
+                dismissButton={TextButton(onClick={csvImport=null}){Text(tr(ar,"إلغاء","Cancel"))}}) }
             if(pdfConfirm)AlertDialog(onDismissRequest={pdfConfirm=false},title={Text(tr(ar,"تصدير ملخص غير مشفر؟","Export unencrypted summary?"))},text={Text(tr(ar,"يتضمن أعداد السجلات والأرصدة. اختر مكانًا آمنًا للحفظ.","Includes record counts and balances. Choose a safe location."))},confirmButton={TextButton(onClick={pdfConfirm=false;createPdf.launch("MADAR-summary.pdf")}){Text(tr(ar,"تصدير","Export"))}},dismissButton={TextButton(onClick={pdfConfirm=false}){Text(tr(ar,"إلغاء","Cancel"))}})
             backupMode?.let{mode->
                 AlertDialog(onDismissRequest={password="";backupMode=null},title={Text(tr(ar,"كلمة مرور النسخة","Backup password"))},text={

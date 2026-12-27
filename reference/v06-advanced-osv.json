@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-27",
+  "scope": "six newly introduced pinned Maven artifacts only; not a full new resolved runtime scan",
+  "results": [
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.dmfs:lib-recur"
+        },
+        "version": "0.17.1"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.dmfs:rfc5545-datetime"
+        },
+        "version": "0.3"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.dmfs:jems2"
+        },
+        "version": "2.23.1"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "org.apache.commons:commons-csv"
+        },
+        "version": "1.14.1"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "commons-io:commons-io"
+        },
+        "version": "2.20.0"
+      },
+      "vulnerability_ids": []
+    },
+    {
+      "query": {
+        "package": {
+          "ecosystem": "Maven",
+          "name": "commons-codec:commons-codec"
+        },
+        "version": "1.19.0"
+      },
+      "vulnerability_ids": []
+    }
+  ]
+}
